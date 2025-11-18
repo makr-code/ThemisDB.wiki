@@ -13,6 +13,14 @@
 
 ### Security
 
+### Search
+
+### Performance
+
+### Time Series
+
+### Admin Tools
+
 ### Observability
 
 ### Ingestion
