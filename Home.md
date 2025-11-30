@@ -110,7 +110,7 @@ Weitere Beispiele: [AQL Syntax](aql/syntax.md) | [Hybrid Queries](aql/hybrid-que
 - ✅ Audit Logging & Change Data Capture
 
 ### 🔄 In Arbeit
-- 🔄 TSStore Stabilisierung (Time Series Aggregationen)
+- ✅ **TSStore Stabilisierung (Time Series Aggregationen) - ABGESCHLOSSEN** (siehe [Report](reports/TSSTORE_STABILIZATION.md))
 - ✅ **Tracing/Observability Erweiterungen - ABGESCHLOSSEN**
 - ✅ **OpenAPI Updates (Keys, Classification, Reports) - ABGESCHLOSSEN**
 - 🔄 Sharding Phase 2-3 (Automatic Rebalancing)
