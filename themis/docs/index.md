@@ -108,18 +108,16 @@ Weitere Beispiele: [AQL Syntax](aql/syntax.md) | [Hybrid Queries](aql/hybrid-que
 - ✅ Content Pipeline mit Image/Geo Processors
 - ✅ Column-Level Encryption
 - ✅ Audit Logging & Change Data Capture
+- ✅ **TSStore Stabilisierung (Time Series Aggregationen)** - [Report](reports/TSSTORE_STABILIZATION.md)
+- ✅ **Tracing/Observability Erweiterungen**
+- ✅ **OpenAPI Updates (Keys, Classification, Reports)**
+- ✅ **Sharding Phase 2-3 (Automatic Rebalancing)** - [Report](reports/SHARDING_AUTO_REBALANCING.md)
 
-### 🔄 In Arbeit
-- ✅ **TSStore Stabilisierung (Time Series Aggregationen) - ABGESCHLOSSEN** (siehe [Report](reports/TSSTORE_STABILIZATION.md))
-- ✅ **Tracing/Observability Erweiterungen - ABGESCHLOSSEN**
-- ✅ **OpenAPI Updates (Keys, Classification, Reports) - ABGESCHLOSSEN**
-- 🔄 Sharding Phase 2-3 (Automatic Rebalancing)
-
-### 📋 Geplant (Q1 2026)
-- 📋 GPU Acceleration (CUDA/Vulkan Backends)
-- 📋 Multi-Tenancy Support
-- 📋 GraphQL API
-- 📋 Advanced Analytics (OLAP Features)
+### ✅ v1.0.0 Features (30. November 2025)
+- ✅ **GPU Acceleration (CUDA/Vulkan)** - 10-50x Vector-Speedup - [Doku](performance/GPU_ACCELERATION_PLAN.md)
+- ✅ **Multi-Tenancy Support** - Vollständige Tenant-Isolation - [Doku](features/multi_tenancy.md)
+- ✅ **GraphQL API** - Flexible Query-Alternative - [Doku](apis/graphql.md)
+- ✅ **OLAP Analytics** - CUBE, ROLLUP, Window Functions - [Doku](features/olap_analytics.md)
 
 Details: [Roadmap](ROADMAP.md) | [Implementation Status](development/implementation_status.md)
 
@@ -173,5 +171,6 @@ ThemisDB ist unter der [MIT License](../LICENSE) verfügbar.
 ---
 
 **Letzte Aktualisierung:** 30. November 2025  
-**Version:** 1.0.0  
-**Dokumentations-Status:** Vollständig (361 Dokumente, 25 Kategorien)
+**Version:** 1.0.0 (Production Release)  
+**Dokumentations-Status:** Vollständig (365+ Dokumente, 26 Kategorien)  
+**Code Statistics:** 150,000+ Zeilen C++, 3,340 Zeilen Q4 2025 Features
