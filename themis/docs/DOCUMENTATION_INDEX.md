@@ -6,7 +6,7 @@
 
 ### Für Entwickler
 1. [README.md](../README.md) - Projektübersicht & Quick Start
-2. [BUILD_STRATEGY.md](../BUILD_STRATEGY.md) - Build-Toolchain (Windows/Linux/Docker)
+2. [BUILD_STRATEGY.md](BUILD_STRATEGY.md) - Build-Toolchain (Windows/Linux/Docker)
 3. [docs/BUILD_GUIDE.md](BUILD_GUIDE.md) - Detaillierte Build-Anleitung
 4. [DEVELOPMENT_AUDITLOG.md](../DEVELOPMENT_AUDITLOG.md) - Aktueller Entwicklungsstand
 5. [Enterprise Features](enterprise/README.md) - Enterprise Scalability Features
@@ -14,8 +14,8 @@
 ### Für Stakeholder
 1. [THEMIS_SACHSTANDSBERICHT_2025.md](THEMIS_SACHSTANDSBERICHT_2025.md) - Executive Summary
 2. [THEMIS_PROJECT_VALUATION.md](THEMIS_PROJECT_VALUATION.md) - Wirtschaftliche Bewertung
-3. [FEATURES.md](../FEATURES.md) - Feature-Übersicht mit Status
-4. [ROADMAP.md](../ROADMAP.md) - Entwicklungs-Roadmap
+3. [FEATURES.md](FEATURES.md) - Feature-Übersicht mit Status
+4. [ROADMAP.md](ROADMAP.md) - Entwicklungs-Roadmap
 
 ### Für Compliance & Audits
 1. [COMPLIANCE_DASHBOARD.md](COMPLIANCE_DASHBOARD.md) - Executive Compliance Summary
@@ -62,7 +62,7 @@ docs/
 | [HTTP_CLIENT_POOL_COMPLETE.md](HTTP_CLIENT_POOL_COMPLETE.md) | HTTP Client Implementation | Entwickler |
 | [ENTERPRISE_BUILD_GUIDE.md](ENTERPRISE_BUILD_GUIDE.md) | Build & Deployment | DevOps |
 | [ENTERPRISE_FINAL_REPORT.md](ENTERPRISE_FINAL_REPORT.md) | Implementation Summary | Stakeholder |
-| [INTEGRATION_ANALYSIS.md](../INTEGRATION_ANALYSIS.md) | Legacy Integration | Entwickler |
+| [INTEGRATION_ANALYSIS.md](reports/INTEGRATION_ANALYSIS.md) | Legacy Integration | Entwickler |
 
 ### Status
 - ✅ **Token Bucket Rate Limiter** - Production Ready (5/5 Tests)
@@ -111,13 +111,13 @@ docs/
 ## 🛠️ Build & Deployment
 
 ### Build-Dokumentation
-- [BUILD_STRATEGY.md](../BUILD_STRATEGY.md) - Build-Strategie & Plattformen
+- [BUILD_STRATEGY.md](BUILD_STRATEGY.md) - Build-Strategie & Plattformen
 - [BUILD_GUIDE.md](BUILD_GUIDE.md) - Detaillierte Build-Anleitung
 - [ENTERPRISE_BUILD_GUIDE.md](ENTERPRISE_BUILD_GUIDE.md) - Enterprise Build Guide
 
 ### Deployment
 - [deployment.md](deployment.md) - Deployment-Strategien
-- [DOCKER_BUILD.md](../DOCKER_BUILD.md) - Docker Build
+- [DOCKER_MULTI_ARCH_STRATEGY.md](DOCKER_MULTI_ARCH_STRATEGY.md) - Multi-Arch Docker
 - [docs/CI_CD_MULTIARCH.md](CI_CD_MULTIARCH.md) - Multi-Arch CI/CD
 
 ### Platform-Specific

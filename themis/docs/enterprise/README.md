@@ -60,7 +60,7 @@ Die Enterprise-Features koexistieren sicher mit der bestehenden Implementation:
 - **Keine Konflikte**: Separate Namespaces, unterschiedliche Klassennamen
 - **Migration**: Feature-Flag-basiert, graduell über 2-3 Monate
 
-📖 [Integration Analysis](../INTEGRATION_ANALYSIS.md)
+📋 [Integration Analysis](../reports/INTEGRATION_ANALYSIS.md)
 
 ## Build & Deployment
 
@@ -172,7 +172,7 @@ build-msvc-ninja-debug\themis_tests.exe --gtest_filter="*Enterprise*"
 
 ### Architektur & Strategie
 - [Enterprise Scalability Strategy](../performance/ENTERPRISE_SCALABILITY_STRATEGY.md) - Ursprüngliche Strategie und Design
-- [Integration Analysis](../INTEGRATION_ANALYSIS.md) - Koexistenz mit Legacy-Code
+- [Integration Analysis](../reports/INTEGRATION_ANALYSIS.md) - Koexistenz mit Legacy-Code
 
 ### Status & Reports
 - [Enterprise Implementation Status](../ENTERPRISE_IMPLEMENTATION_STATUS.md) - Detaillierter Implementierungs-Status
