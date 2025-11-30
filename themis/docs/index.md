@@ -112,7 +112,7 @@ Weitere Beispiele: [AQL Syntax](aql/syntax.md) | [Hybrid Queries](aql/hybrid-que
 ### 🔄 In Arbeit
 - 🔄 TSStore Stabilisierung (Time Series Aggregationen)
 - 🔄 Tracing/Observability Erweiterungen
-- 🔄 OpenAPI Updates (Keys, Classification, Reports)
+- ✅ **OpenAPI Updates (Keys, Classification, Reports) - ABGESCHLOSSEN**
 - 🔄 Sharding Phase 2-3 (Automatic Rebalancing)
 
 ### 📋 Geplant (Q1 2026)
