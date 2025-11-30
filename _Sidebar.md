@@ -1,5 +1,7 @@
 ﻿## Navigation
 * [[Home]]
+* [[FEATURES]]
+* [[DOCS_QUICKREF]]
 
 ### Overview
 
@@ -7,7 +9,7 @@
 
 ### API
 
-### Query Engine
+### Query Language (AQL)
 
 ### Storage & Indexes
 
@@ -19,7 +21,7 @@
 
 ### Enterprise Features
 
-### Time Series
+### Features
 
 ### Admin Tools
 
@@ -31,4 +33,4 @@
 
 ### Development
 
-### Source Docs
+### Source Code Docs
