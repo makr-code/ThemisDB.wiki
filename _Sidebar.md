@@ -227,4 +227,4 @@
 * [[Publishing Guide|guides-publishing]]
 
 ---
-_Updated: 2025-11-30_
+_Updated: 2025-12-02_
