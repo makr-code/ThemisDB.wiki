@@ -1,200 +1,224 @@
-# Welcome to ThemisDB
+# ThemisDB Documentation
 
-**A high-performance multi-model database with ACID guarantees**
+**Version:** 1.3.0  
+**Last Updated:** December 20, 2025
 
-[![Version](https://img.shields.io/badge/version-1.3.0-blue)](https://github.com/makr-code/ThemisDB/releases/tag/v1.3.0)
-[![CI](https://github.com/makr-code/ThemisDB/actions/workflows/ci.yml/badge.svg)](https://github.com/makr-code/ThemisDB/actions/workflows/ci.yml)
-[![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/makr-code/ThemisDB/blob/main/LICENSE)
-
----
-
-## Overview
-
-ThemisDB is a production-ready multi-model database that combines **relational, graph, vector, and document** models in a single system with full ACID transaction support. Built on RocksDB with advanced security and compliance features.
-
-**Key Capabilities:**
-- 🔒 **ACID Transactions** - Full snapshot isolation with MVCC
-- 🔍 **Multi-Model** - One database for relational, graph, vector, and documents
-- 🚀 **High Performance** - 45K writes/s, 120K reads/s
-- 🛡️ **Enterprise Security** - TLS 1.3, RBAC, encryption, audit logging
-- 🌐 **Distributed** - Horizontal sharding, replication, Kubernetes-ready
-- 🧠 **AI-Ready** - Hybrid search, embedding cache, GPU-accelerated
+Welcome to the ThemisDB documentation! This guide will help you find the information you need.
 
 ---
 
-## Quick Links
+## 📚 Quick Navigation
 
-### 🚀 Getting Started
-- **[Quick Start Guide](guides-QUICK_START)** - Get running in 5 minutes
-- **[Installation](guides-INSTALLATION)** - Install on Linux, Windows, macOS, or Docker
-- **[Configuration](operations-CONFIGURATION)** - Configure for your needs
-- **[First Query](guides-FIRST_QUERY)** - Write your first AQL query
+**New to ThemisDB?**
+- [Quick Start Guide](guides/QUICK_START.md) - Get up and running in 5 minutes
+- [Installation Guide](guides/INSTALLATION.md) - Complete installation instructions
+- [Architecture Overview](architecture/OVERVIEW.md) - Understand how ThemisDB works
 
-### 📖 Learn ThemisDB
-- **[Architecture Overview](architecture-OVERVIEW)** - Understand the design
-- **[AQL Query Language](aql-aql_syntax)** - Learn the query syntax
-- **[Feature Overview](features-features_overview)** - Explore all features
-- **[REST API](api-REST_API)** - HTTP API reference
+**Using ThemisDB:**
+- [AQL Query Language](aql/aql_syntax.md) - Learn the query language
+- [REST API Reference](api/REST_API.md) - HTTP API documentation
+- [Client SDKs](../clients/README.md) - SDK documentation for 7 languages
 
-### 🚀 Deploy to Production
-- **[Deployment Guide](operations-DEPLOYMENT)** - Production deployment
-- **[Docker Guide](DOCKER_DEPLOYMENT)** - Run with Docker/Kubernetes
-- **[Monitoring](operations-MONITORING)** - Monitor with Prometheus
-- **[Security Hardening](security-security_implementation)** - Secure your deployment
+**Operating ThemisDB:**
+- [Configuration](operations/CONFIGURATION.md) - Configure your database
+- [Monitoring](operations/MONITORING.md) - Monitor performance and health
+- [Backup & Recovery](operations/BACKUP.md) - Protect your data
 
 ---
 
+## 📖 Documentation Structure
 
-## Core Features
+### Getting Started
 
-### Multi-Model Database
+| Document | Description |
+|----------|-------------|
+| [Quick Start](guides/QUICK_START.md) | 5-minute tutorial to get started |
+| [Installation](guides/INSTALLATION.md) | Installation on Linux, Windows, macOS, Docker |
+| [Configuration](operations/CONFIGURATION.md) | Configure ThemisDB for your needs |
+| [First Query](guides/FIRST_QUERY.md) | Write your first AQL query |
 
-**Relational:**
-- Secondary indexes (equality, composite, range)
-- SQL-like AQL queries
-- ACID transactions
+### Core Concepts
 
-**Graph:**
-- Native graph storage
-- BFS, Dijkstra, A* traversals
-- Path constraints and pruning
+| Document | Description |
+|----------|-------------|
+| [Architecture Overview](architecture/OVERVIEW.md) | High-level system architecture |
+| [Multi-Model Design](architecture/architecture_base_entity.md) | How ThemisDB handles multiple data models |
+| [Transaction Model](features/features_transactions.md) | ACID transactions with MVCC |
+| [Storage Layer](architecture/architecture_storage.md) | RocksDB LSM-Tree storage |
 
-**Vector:**
-- HNSW and FAISS indexes
-- GPU-accelerated similarity search
-- Hybrid search for RAG workflows
+### Features
 
-**Document:**
-- JSON storage with flexible schema
-- Fast field extraction
-- Schema-based encryption
+| Document | Description |
+|----------|-------------|
+| [Feature Overview](features/features_overview.md) | Complete feature catalog |
+| [Vector Search](features/features_vector_ops.md) | Similarity search with HNSW/FAISS |
+| [Graph Operations](features/features_graph.md) | Graph traversal and pathfinding |
+| [Time-Series](features/features_time_series.md) | Time-series data and compression |
+| [Hypertables](features/features_hypertables.md) | TimescaleDB-compatible time-series (v1.2+) |
+| [Hybrid Search](features/features_hybrid_search.md) | RAG-optimized BM25+Vector search (v1.2+) |
+| [Analytics](analytics/CEP_STREAMING_ANALYTICS.md) | CEP and OLAP analytics |
 
-### Advanced Analytics
+### Query Language (AQL)
 
-- **CEP Engine** - Complex Event Processing with pattern matching
-- **OLAP** - CUBE, ROLLUP, window functions  
-- **Time-Series** - Gorilla compression, continuous aggregates
-- **Streaming** - Real-time data processing
+| Document | Description |
+|----------|-------------|
+| [AQL Syntax](aql/aql_syntax.md) | Complete AQL language reference |
+| [AQL Examples](aql/aql_examples.md) | Common query patterns |
+| [Query Optimization](aql/aql_explain_profile.md) | EXPLAIN and PROFILE commands |
 
-### Enterprise Security
+### API Reference
 
-- **Authentication** - RBAC with 4-tier hierarchy, mTLS
-- **Encryption** - AES-256-GCM at rest, TLS 1.3 in transit
-- **Audit** - 65+ event types, SIEM integration
-- **Compliance** - GDPR, SOC 2, HIPAA ready
-- **Secrets** - HashiCorp Vault integration
+| Document | Description |
+|----------|-------------|
+| [REST API](api/REST_API.md) | HTTP API endpoints |
+| [GraphQL API](api/api_graphql.md) | GraphQL interface |
+| [Client SDKs](../clients/README.md) | SDKs for Python, JS, Rust, Go, Java, C#, Swift |
 
-### Distributed Capabilities
+### Security & Compliance
 
-- **Sharding** - Consistent hashing, 150 virtual nodes
-- **Replication** - Leader-follower and multi-master
-- **Redundancy** - RAID-like modes (MIRROR, STRIPE, PARITY)
-- **Kubernetes** - Operator with CRDs
-- **Monitoring** - 44 Prometheus metrics, Grafana dashboards
+| Document | Description |
+|----------|-------------|
+| [Security Overview](security/security_implementation.md) | Enterprise security features |
+| [TLS Setup](guides/guides_tls_setup.md) | Configure TLS 1.3 and mTLS |
+| [RBAC Configuration](guides/guides_rbac.md) | Role-based access control |
+| [Encryption](security/security_encryption_strategy.md) | Data encryption at rest and in transit |
+| [Audit Logging](features/features_audit_logging.md) | Security event logging |
+| [Compliance](compliance/compliance_dashboard.md) | GDPR, SOC 2, HIPAA compliance |
 
----
+### Operations
 
-## Performance Benchmarks
+| Document | Description |
+|----------|-------------|
+| [Deployment Guide](operations/DEPLOYMENT.md) | Production deployment strategies |
+| [Docker Deployment](deployment/DOCKER_DEPLOYMENT.md) | Docker and Kubernetes deployment |
+| [Configuration](operations/CONFIGURATION.md) | Configuration reference |
+| [Monitoring](operations/MONITORING.md) | Prometheus metrics and alerting |
+| [Backup & Recovery](operations/BACKUP.md) | Backup strategies and disaster recovery |
+| [Troubleshooting](operations/TROUBLESHOOTING.md) | Common issues and solutions |
+| [Performance Tuning](performance/performance_memory.md) | Optimize for your workload |
 
-| Operation | Throughput | Latency (p50) |
-|-----------|------------|---------------|
-| Entity PUT | 45,000 ops/s | 0.02 ms |
-| Entity GET | 120,000 ops/s | 0.008 ms |
-| Indexed Query | 8,500 queries/s | 0.12 ms |
-| Graph Traverse | 3,200 ops/s | 0.31 ms |
-| Vector ANN (k=10) | 1,800 queries/s | 0.55 ms |
+### Development
 
-**[Full Benchmarks →](benchmarks-README)**
+| Document | Description |
+|----------|-------------|
+| [Contributing](../CONTRIBUTING.md) | How to contribute to ThemisDB |
+| [Build Guide](guides/guides_build_strategy.md) | Build from source |
+| [Development Setup](development/SETUP.md) | Setup development environment |
+| [Testing Guide](development/TESTING.md) | Run and write tests |
+| [Code Style](development/CODE_STYLE.md) | Coding standards |
+| [Architecture](architecture/ARCHITECTURE_OVERVIEW.md) | Deep-dive into internals |
 
----
+### Advanced Topics
 
-## Documentation Structure
+| Document | Description |
+|----------|-------------|
+| [Sharding](sharding/sharding_overview.md) | Horizontal sharding and routing |
+| [Replication](sharding/sharding_replication.md) | Leader-follower and multi-master |
+| [GPU Acceleration](performance/performance_gpu_plan.md) | CUDA, Vulkan, HIP backends |
+| [vLLM Co-Location](analysis/VARIANT_STRATEGY_v1.1.0.md) | AI/ML workload optimization |
+| [Content Processing](content/content_architecture.md) | Process PDFs, images, videos, etc. |
 
-This wiki is organized into the following sections:
+### Release Notes
 
-### For Users
-- **Getting Started** - Installation, quick start, configuration
-- **Features** - Detailed feature documentation
-- **Query Language** - AQL syntax and examples
-- **API Reference** - REST, GraphQL, client SDKs
-
-### For Operators
-- **Operations** - Deployment, monitoring, backup
-- **Security** - TLS, RBAC, encryption, compliance
-- **Performance** - Tuning and optimization
-
-### For Developers
-- **Development** - Building, testing, contributing
-- **Architecture** - System design and internals
-- **Advanced Topics** - Sharding, GPU, plugins
-
----
-
-## Roadmap
-
-### Completed (v1.0 - v1.2)
-- ✅ ACID transactions with MVCC
-- ✅ Multi-model support (all 4 models)
-- ✅ Horizontal sharding and replication
-- ✅ GPU acceleration (10 backends)
-- ✅ Enterprise security features
-- ✅ Client SDKs (7 languages)
-- ✅ Hypertables and hybrid search
-
-### Current Focus (v1.3.0 - Q1 2026)
-- 🚧 Query optimizer v2
-- 🚧 RE2 integration for security
-- 🚧 SDK publishing (PyPI, npm, crates.io)
-- 🚧 Penetration testing phase 1
-
-### Planned (v1.4.0+ - 2026)
-- 📋 Multi-datacenter deployment
-- 📋 Advanced ML/GNN features
-- 📋 DuckDB OLAP integration
-- 📋 Real-time materialized views
-
-**[Full Roadmap →](roadmap-ROADMAP)**
+| Document | Description |
+|----------|-------------|
+| [Changelog](../CHANGELOG.md) | Version history and changes |
+| [Roadmap](roadmap/ROADMAP.md) | Future plans and features |
+| [v1.3.0 Release](../RELEASE_NOTES_v1.3.0.md) | Latest release notes |
+| [v1.2.0 Release](releases/v1.2.0.md) | Previous release |
+| [v1.1.0 Release](releases/v1.1.0.md) | Previous release |
+| [Migration Guides](guides/MIGRATION.md) | Upgrade between versions |
 
 ---
 
-## Community & Support
+## 🔍 Search by Topic
 
-- **📖 Documentation:** [https://makr-code.github.io/ThemisDB/](https://makr-code.github.io/ThemisDB/)
-- **💬 Discussions:** [GitHub Discussions](https://github.com/makr-code/ThemisDB/discussions)
-- **🐛 Issues:** [Report bugs](https://github.com/makr-code/ThemisDB/issues)
-- **🔒 Security:** [Security policy](SECURITY)
-- **🤝 Contributing:** [Contributing guide](CONTRIBUTING)
+### By Use Case
+
+**Building an Application:**
+- [Quick Start](guides/QUICK_START.md) → [REST API](api/REST_API.md) → [Client SDKs](../clients/README.md)
+
+**Analytics & BI:**
+- [OLAP Features](analytics/OLAP.md) → [Parquet Export](analytics/olap.md) → [Time-Series](features/features_time_series.md)
+
+**AI/ML Applications:**
+- [Vector Search](features/features_vector_ops.md) → [Hybrid Search](features/features_hybrid_search.md) → [Embedding Cache](features/features_embedding_cache.md)
+
+**Graph Applications:**
+- [Graph Operations](features/features_graph.md) → [AQL Graph Queries](aql/aql_syntax.md#graph-traversals) → [Path Algorithms](features/features_graph.md#algorithms)
+
+**Production Deployment:**
+- [Deployment Guide](operations/DEPLOYMENT.md) → [Monitoring](operations/MONITORING.md) → [Backup](operations/BACKUP.md) → [Security](security/security_implementation.md)
+
+### By Technology
+
+**Docker/Kubernetes:**
+- [Docker Deployment](deployment/DOCKER_DEPLOYMENT.md)
+- [Kubernetes Guide](deployment/deployment_kubernetes.md)
+- [Helm Charts](../helm/README.md)
+
+**Cloud Platforms:**
+- [AWS Deployment](deployment/deployment_aws.md)
+- [Azure Deployment](deployment/deployment_azure.md)
+- [GCP Deployment](deployment/deployment_gcp.md)
+
+**ARM/Raspberry Pi:**
+- [ARM Build Guide](deployment/deployment_arm_build.md)
+- [ARM Packages](deployment/deployment_arm_packages.md)
+- [Raspberry Pi Optimization](deployment/deployment_rpi.md)
 
 ---
 
-## Quick Start Example
+## 📊 Performance & Benchmarks
 
-```bash
-# Pull and run with Docker
-docker pull themisdb/themisdb:latest
-docker run -d -p 8765:8765 themisdb/themisdb:latest
-
-# Create an entity
-curl -X PUT http://localhost:8765/entities/users:alice \
-  -H "Content-Type: application/json" \
-  -d '{"blob":"{\"name\":\"Alice\",\"age\":30}"}'
-
-# Query
-curl -X POST http://localhost:8765/query \
-  -H "Content-Type: application/json" \
-  -d '{"table":"users","predicates":[{"column":"age","value":"30"}]}'
-```
-
-**[Full Quick Start →](guides-QUICK_START)**
+- [Performance Overview](performance/performance_overview.md)
+- [Benchmarking Guide](../benchmarks/README.md)
+- [Memory Tuning](performance/performance_memory.md)
+- [GPU Performance](performance/performance_gpu_plan.md)
+- [Query Optimization](performance/performance_query.md)
 
 ---
 
-## License
+## 🤝 Community Resources
 
-ThemisDB is open source under the [MIT License](https://github.com/makr-code/ThemisDB/blob/main/LICENSE).
+- **GitHub Repository:** [github.com/makr-code/ThemisDB](https://github.com/makr-code/ThemisDB)
+- **Issue Tracker:** [Report bugs](https://github.com/makr-code/ThemisDB/issues)
+- **Discussions:** [Community forum](https://github.com/makr-code/ThemisDB/discussions)
+- **Contributing:** [How to contribute](../CONTRIBUTING.md)
+- **Security:** [Security policy](../SECURITY.md)
 
 ---
 
-**Ready to get started?** → **[Quick Start Guide](guides-QUICK_START)**
+## 📝 Documentation Conventions
 
-**Need help?** → **[Discussions](https://github.com/makr-code/ThemisDB/discussions)**
+**Version Indicators:**
+- No marker: Available in all versions
+- (v1.1+): Available from version 1.1.0 onwards
+- (v1.2+): Available from version 1.2.0 onwards
+- (v1.3+): Available from version 1.3.0 onwards
+- 🚧 Experimental: Not production-ready
+- 📋 Planned: Future feature
+
+**Code Examples:**
+- Examples use generic placeholders like `localhost:8765`
+- Adjust for your environment
+- Most examples work with default configuration
+
+**Conventions:**
+- File paths use forward slashes (works on Windows too)
+- Command examples assume bash shell (Windows users: use PowerShell equivalent)
+
+---
+
+## 🆘 Getting Help
+
+1. **Check Documentation:** Search this documentation first
+2. **Search Issues:** Check if someone else had the same problem
+3. **Ask Community:** Use [GitHub Discussions](https://github.com/makr-code/ThemisDB/discussions)
+4. **Report Bug:** Open an [issue](https://github.com/makr-code/ThemisDB/issues/new)
+
+---
+
+**Documentation Version:** 1.2.0  
+**Last Updated:** December 15, 2025  
+**Next Review:** March 15, 2026

@@ -1,398 +1,441 @@
-# ThemisDB
+# ThemisDB Dokumentations-Index
 
-**A high-performance multi-model database with ACID guarantees + Native AI/LLM Integration**
-
-> *"ThemisDB keeps its own llamas."* – Run LLaMA, Mistral, Phi-3 directly in your database, no API calls needed.
-
-[![CI](https://github.com/makr-code/ThemisDB/actions/workflows/ci.yml/badge.svg)](https://github.com/makr-code/ThemisDB/actions/workflows/ci.yml)
-[![Code Quality](https://github.com/makr-code/ThemisDB/actions/workflows/code-quality.yml/badge.svg)](https://github.com/makr-code/ThemisDB/actions/workflows/code-quality.yml)
-[![Coverage](https://img.shields.io/badge/coverage-view%20report-brightgreen)](https://makr-code.github.io/ThemisDB/coverage/)
-[![Version](https://img.shields.io/badge/version-1.3.0-blue)](https://github.com/makr-code/ThemisDB/releases/tag/v1.3.0)
-[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+**Stand:** 20. Dezember 2025  
+**Version:** 1.3.0 (LLM Integration Release)  
+**Typ:** Dokumentations-Index
 
 ---
 
-## 🚀 NEW in v1.3.0: Native LLM Integration with llama.cpp (Optional)
+## 🚀 NEW in v1.3.0: Native LLM Integration (Optional Feature) ✅
 
-**"ThemisDB keeps its own llamas."** – Run AI/LLM workloads directly in your database - no external API costs!
+**AI direkt in der Datenbank - ohne externe API-Kosten!**
 
-> **Note**: LLM integration is an **optional feature** that requires:
-> - Build flag: `-DTHEMIS_ENABLE_LLM=ON`
-> - External dependency: llama.cpp (clone separately)
-> - See [Build Guide](docs/guides/guides_build_strategy.md) for setup instructions
+> **Wichtig**: LLM-Integration ist ein **optionales Feature** in v1.3.0:
+> - Erfordert Build-Flag: `-DTHEMIS_ENABLE_LLM=ON`
+> - Benötigt externe Abhängigkeit: llama.cpp (separat klonen)
+> - Siehe [Build Guide](guides/guides_build_strategy.md) für Setup-Anweisungen
 
-### Key Features (When LLM Support Enabled)
+ThemisDB kann als erste Multi-Model-Datenbank mit **eingebetteter LLM-Engine** erweitert werden:
 
-- 🧠 **Embedded LLM Engine** - llama.cpp integration for LLaMA/Mistral/Phi-3 (1B-70B params)
-- 🖼️ **Image Analysis AI Plugins** - llama.cpp Vision (primary), ONNX CLIP, OpenCV DNN for image embeddings, captioning, detection
-- ⚡ **GPU Acceleration** - NVIDIA CUDA support with significant speedup vs CPU
-- 💾 **PagedAttention** - Advanced memory management with memory savings
-- 🎯 **Continuous Batching** - Handle concurrent inference requests
-- 🔧 **Quantization Support** - Q4_K_M, Q5_K_M, Q8_0 for efficient memory usage
-- 📊 **Production Monitoring** - Grafana dashboards with metrics and alert rules
-- 🔌 **Plugin Architecture** - Extensible LLM and image analysis backend system
-- 🌐 **Distributed RPC Framework** - Inter-shard communication for distributed LLM operations
+### Highlights (Production-Ready, wenn aktiviert)
 
-### Performance Highlights (GPU Acceleration)
+- 🧠 **Embedded llama.cpp** - SLMs/LLMs (1B-70B Parameter) direkt auf GPU ✅
+- ⚡ **GPU Acceleration** - Signifikanter Speedup mit NVIDIA CUDA support ✅
+- 💾 **PagedAttention** - Optimierte Memory-Verwaltung ✅
+- 🎯 **Continuous Batching** - Mehrere concurrent requests ✅
+- 🔧 **Kernel Fusion** - CUDA kernels für zusätzlichen Speedup ✅
+- 📊 **Production Monitoring** - Grafana/Prometheus Integration ✅
+- 🔌 **Plugin Architecture** - Extensible LLM backend system ✅
+- 🌐 **RPC Framework** - Inter-Shard Communication für distributed LLM ops ✅
+- 🖼️ **Image Analysis Plugins** - Multi-backend AI (llama.cpp Vision, ONNX CLIP, OpenCV DNN) ✅
 
-- **Significant speedup** with GPU acceleration vs CPU
-- **Memory savings** with PagedAttention and prefix caching
-- **Kernel fusion** for additional performance gains
-- **Comprehensive test coverage** with unit tests
+### Network Protocol Enhancements (v1.3.0)
 
-**[→ See LLM Integration Guide](docs/llm/LLAMA_CPP_INTEGRATION.md)**  
-**[→ See Complete LLM Documentation](docs/llm/README.md)**  
-**[→ See Image Analysis Plugin Documentation](docs/plugins/)**
+- 🌐 **HTTP/2 with Server Push** - CDC/Changefeed mit proaktiver Event-Delivery (~0ms Latenz) ✅
+- 🔌 **WebSocket Support** - CDC streaming mit bidirektionaler Echtzeit-Kommunikation ✅
+- 📡 **MQTT Broker** - WebSocket transport, Rate limiting, Monitoring-Metriken ✅
+- 🚀 **HTTP/3 Base** - QUIC-basierte Implementierung (ngtcp2 + nghttp3) 🚧
+- 🐘 **PostgreSQL Wire Protocol** - SQL-to-Cypher Translation für BI-Tool Kompatibilität ✅
+- 🤖 **MCP Server** - Model Context Protocol mit cross-platform Support ✅
+
+### Performance Metrics (mit GPU)
+
+- **Signifikanter Speedup** mit GPU vs CPU-only
+- **Memory-Ersparnis** mit PagedAttention
+- **Zusätzliche Optimierung** mit Kernel Fusion
+- **Umfassende Test Coverage** mit Unit Tests
+
+### GPU-Tier Empfehlungen
+
+| GPU-Tier | Hardware | Model | Use Case | Kosten/1M Tokens | vs. GPT-4 |
+|----------|----------|-------|----------|------------------|-----------|
+| **Entry** | RTX 4060 Ti (16GB) | Phi-3-Mini (3.8B) | FAQ, einfache RAG | €0.02 | **1500x günstiger** |
+| **Mid-Range** | RTX 4090 (24GB) | Mistral-7B | Production RAG | €0.05 | **600x günstiger** |
+| **High-End** | A100 (80GB) | Llama-3-70B | Enterprise Scale | €0.15 | **200x günstiger** |
+
+**Break-Even vs. Hyperscaler:** 2-7 Monate je nach Hardware-Tier
+
+### Dokumentation (v1.3.0)
+
+- **[GPU Inference Guide](llm/GPU_INFERENCE_GUIDE.md)** ⭐ **v1.3.0**
+  - CUDA Setup und Konfiguration
+  - Performance-Tuning
+  - Troubleshooting
+
+- **[Quantization Guide](llm/QUANTIZATION_GUIDE.md)** ⭐ **v1.3.0**
+  - Q4_K_M, Q5_K_M, Q8_0 Formate
+  - Memory vs. Quality Trade-offs
+  - Best Practices
+
+- **[Performance Benchmarks](llm/PERFORMANCE_BENCHMARKS.md)** ⭐ **v1.3.0**
+  - GPU vs. CPU Vergleiche
+  - Throughput-Messungen
+  - Latenz-Analysen
+
+- **[Deployment Guide](llm/DEPLOYMENT_GUIDE.md)** ⭐ **v1.3.0**
+  - Docker mit GPU-Support
+  - Kubernetes Deployment
+  - Production Best Practices
+
+- **[RPC Framework](../docs/plugins/RPC_PLUGIN_ARCHITECTURE.md)** ⭐ **v1.3.0**
+  - Inter-Shard Communication
+  - TLS/mTLS Security
+  - Snapshot/Blob Transfer
+
+- **[GPU-Tier Analyse & Hyperscaler-Vergleich](llm/GPU_TIER_ANALYSIS_HYPERSCALER_COMPARISON.md)**
+  - SLM/LLM Performance auf Entry/Mid/High-End GPUs
+  - TCO-Analyse über 3 Jahre
+  - ROI-Berechnung vs. AWS/Azure/GCP
+
+- **[Alle LLM Dokumentation](llm/README.md)** - Kompletter Index (31 Guides)
 
 ---
 
-## Overview
+## 📁 Dokumentations-Struktur (Neu Organisiert)
 
-ThemisDB is a production-ready multi-model database that combines relational, graph, vector, and document models in a single system with full ACID transaction support. Built on RocksDB with advanced security and compliance features.
+Die Dokumentation wurde neu strukturiert für bessere Übersichtlichkeit:
 
-**Available in two editions:**
-- **Community Edition** (Free, Open Source): Full-featured single-node database with all core capabilities
-- **Enterprise Edition** (Commercial License): Adds horizontal scaling, advanced analytics, HA/replication, and more
+**Root-Dokumente (nur essentials):**
+- `README.md` - Hauptdokumentation
+- `index.md` - Dokumentations-Index
+- `glossary.md` - Terminologie
 
-**[→ See Enterprise Edition Details](ENTERPRISE.md)**
-
-**Key Features:**
-
-- 🔒 **ACID Transactions** - Full snapshot isolation with MVCC
-- 🔍 **Multi-Model** - Relational, Graph, Vector, Document in one database
-- 🚀 **High Performance** - 45K writes/s, 120K reads/s, GPU-accelerated vector search
-- 🛡️ **Security** - TLS 1.3, RBAC, field-level encryption, audit logging (Enterprise: HSM integration)
-- 📊 **Analytics** - Time-series, aggregations (Enterprise: OLAP, CEP, materialized views)
-- 🌐 **Distribution** - Single-node optimized (Enterprise: horizontal sharding, replication, Kubernetes)
-- 🧠 **AI-Ready** - Hybrid search (RAG), embedding cache, FAISS integration, **optional LLM engine with llama.cpp** (v1.3.0+), **image analysis AI plugins** (v1.3.0+)
-- 🌐 **Modern Protocols** - HTTP/1.1, GraphQL, SSE, gRPC (v1.3.0), **HTTP/2 with Server Push** ✅, **WebSocket** ✅, **MQTT** ✅, **HTTP/3** 🚧, **PostgreSQL Wire** ✅, **MCP** ✅
-- 📚 **Transparent Attribution** - Clear documentation of third-party dependencies vs ThemisDB innovations (see [ATTRIBUTIONS.md](ATTRIBUTIONS.md))
-- 🖼️ **Image Analysis** - Multi-backend AI plugin architecture (llama.cpp Vision, ONNX CLIP, OpenCV DNN)
+**Organisierte Ordner:**
+- `aql/` - **AQL Grammatik (EBNF)** ⭐ **v1.3.0**
+- `build/` - Build-System-Dokumentation (BUILD-SYSTEM.md, BUILDGUIDE.md, etc.)
+- `development/` - Entwicklungs-Dokumentation (IMPLEMENTATION-*.md, CODE_REVIEW-*.md)
+- `guides/` - Benutzer- und Entwickler-Guides (RAILWAY_COMPLETE_GUIDE.md, etc.)
+- `architecture/` - Architektur-Dokumentation (ARCHITECTURE_OVERVIEW.md, etc.)
+- `stakeholder/` - Stakeholder-Dokumentation
+- `releases/` - Release-Notizen (v1.3.0.md, v1.2.0.md, v1.1.0.md, etc.)
+- `llm/` - **LLM & AI Integration** ⭐ **v1.3.0 RELEASED**
+- `plugins/` - **RPC Framework** ⭐ **v1.3.0**
+- `archive/` - Alte/historische Dokumentation
 
 ---
 
-## Quick Start
+> **🔮 COMING SOON - v1.1.0 Optimization Release (Q1 2026):**
+> 
+> **Fokus:** Bestehende Libraries besser nutzen + vLLM Co-Location  
+> **Highlights:**
+> - ✅ RocksDB TTL, Incremental Backup, Stats (keine neue Lib!)
+> - ✅ TBB Parallel Sort, Concurrent Containers (keine neue Lib!)
+> - ✅ Arrow Parquet Export (keine neue Lib!)
+> - ✅ **CUDA als Kernbestand** (wenn GPU verfügbar, NICHT Enterprise!)
+> - ✅ **🆕 ThemisDB + vLLM Synergie** (optimierte CPU/GPU/RAM Koordination)
+> - ✅ mimalloc (einzige neue Dependency, 20-40% Memory Boost)
+> 
+> **Engineering:** 9-11 Wochen | **Impact:** 3-10x Performance  
+> **Details:** [v1.1.0 Variant Strategy](analysis/VARIANT_STRATEGY_v1.1.0.md)
 
-### Docker (Recommended)
+> **🚀 PLANNED - v1.2.0 Enterprise Features (Q2 2026):**
+> 
+> **Fokus:** vLLM AI Support (LoRA), Geo-Spatial (PostGIS), IoT/Timescale  
+> **Highlights:**
+> - ✅ **LoRA Manager** - Multi-Tenant LoRA Serving (HuggingFace PEFT)
+> - ✅ **FAISS Advanced** - IVF+PQ Vector Search (bereits integriert, erweitern!)
+> - ✅ **GEOS + PROJ** - PostGIS Compatibility (Topology + Geography)
+> - ✅ **Hypertables** - TimescaleDB-kompatibel via RocksDB CF (nur Code!)
+> - ✅ **cuSpatial** - GPU Geo Ops (optional, nutzt Arrow + CUDA)
+> 
+> **Engineering:** 12-16 Wochen | **Impact:** PostGIS + LoRA + TimescaleDB Compatibility  
+> **Details:** [Enterprise Features Strategy](analysis/ENTERPRISE_FEATURES_STRATEGY.md)
 
-```bash
-# Pull and run the latest version
-docker pull themisdb/themisdb:latest
-docker run -d -p 8080:8080 -p 18765:18765 -v themis_data:/data themisdb/themisdb:latest
+---
 
-# Or use Docker Compose
-docker compose up -d
-```
+## 📚 Haupt-Dokumentation
 
-### From Source
+### Übersichtsdokumente
+- **[Changelog](../CHANGELOG.md)** - Vollständige Versionshistorie (v1.2.0, v1.1.0, v1.0.2, v1.0.1, v1.0.0)
+- **[🆕 Roadmap v1.1.0](roadmap/roadmap_overview.md)** - **AKTUALISIERT:** Q1 2026 Optimization Release
+- **[Architecture Overview](architecture/ARCHITECTURE_OVERVIEW.md)** - Komplette Systemarchitektur mit Diagrammen
+- **[Source Code Changes v1.0](development/SOURCE_CODE_CHANGES_v1.0.md)** - Detaillierte Quellcode-Dokumentation (191 Dateien, 26 Module)
+- **[Features Liste](features/features_overview.md)** - Vollständige Feature-Übersicht mit Status
 
-```bash
-# Clone repository
-git clone https://github.com/makr-code/ThemisDB.git
-cd ThemisDB
+---
 
-# Setup and build (Linux/macOS)
-./scripts/setup.sh
-./scripts/build.sh
+## 🎯 Nach Zielgruppe
 
-# Setup and build (Windows)
-.\scripts\setup.ps1
-.\scripts\build.ps1
+### Für Stakeholder & Management
+- **[Themis Sachstandsbericht 2025](reports/themis_sachstandsbericht_2025.md)** - Executive Summary, Status v1.0.1
+- **[🆕 v1.1.0 Variant Strategy](analysis/VARIANT_STRATEGY_v1.1.0.md)** - **Q1 2026:** Optimierungs-Strategie mit vLLM Co-Location (9-11 Wochen, 1 neue Lib)
+- **[🆕 v1.2.0 Enterprise Features](analysis/ENTERPRISE_FEATURES_STRATEGY.md)** - **Q2 2026:** vLLM AI (LoRA), Geo-Spatial (PostGIS), IoT/Timescale (12-16 Wochen, 3 neue Libs)
+- ~~Projektkostenschätzung & Gesamtwert~~ - 🔒 Confidential (available to licensed customers only)
+- **[Release Strategy Audit](../RELEASE_STRATEGY_AUDIT.md)** - SLSA Compliance, SBOM (8.5/10 Rating)
+- **[Release & Benchmarking Summary](../RELEASE_AND_BENCHMARKING_SESSION_SUMMARY.md)** - v1.0.1 Session Report
 
-# Start server
-./build/themis_server --config config.yaml
-```
+### Für Entwickler
+- **[Development Summary](development/DEVELOPMENT_SUMMARY.md)** - Entwicklungsstand v1.0.1
+- **[🆕 External Libraries Analysis](analysis/EXTERNAL_LIBRARIES_FEATURES_ANALYSIS.md)** - **NEU:** Feature-Gap-Analyse (RocksDB, TBB, CUDA, Arrow)
+- **[🆕 Library Interactions](analysis/LIBRARY_INTERACTIONS_AND_EXTENSIONS.md)** - **NEU:** Wechselwirkungen & zusätzliche Libraries
+- **[Source Code Audit](development/SOURCE_CODE_AUDIT.md)** - Code-Analyse (132 Header, 124 Sources, 90.829 LOC)
+- **[Documentation Index](DOCUMENTATION_INDEX.md)** - Vollständiger Dokumentations-Index mit Modul-Mapping
+- **[Documentation Verification](reports/documentation_verification_report.md)** - Verifizierung Dokumentation ↔ Code
 
-**Optional Protocol Support (Security: Opt-In by Default):**
+### Für DevOps & Operations
+- **[Operations Runbook](guides/guides_operations_runbook.md)** - Tägliche Operationen
+- **[Deployment Guide](deployment/README.md)** - Deployment-Strategien
+- **[Build Strategy](guides/guides_build_strategy.md)** - Build-Toolchain
+- **[Docker Guide](../README.docker.md)** - Container-Deployment
 
-```bash
-# Enable HTTP/2 with Server Push (explicit opt-in for security)
-cmake -B build -S . -DTHEMIS_ENABLE_HTTP2=ON
+### Für Security & Compliance
+- **[Compliance Dashboard](compliance/compliance_dashboard.md)** - Übersicht aller Compliance-Aktivitäten
+- **[Security Audit Report](reports/SECURITY_AUDIT_REPORT.md)** - Durchgeführtes Security Audit
+- **[Compliance Full Checklist](compliance/compliance_full_checklist.md)** - BSI C5, ISO 27001, DSGVO, eIDAS, SOC 2
+- **[Security Policy](../SECURITY.md)** - Vulnerability Disclosure
+- **[Incident Response Plan](security/security_incident_response.md)** - Notfallplan (BSI IT-Grundschutz & NIST CSF)
+- **[SBOM Documentation](security/security_sbom.md)** - Software Bill of Materials (CycloneDX 1.4)
+- **[DPIA](compliance/compliance_dpia.md)** - Datenschutz-Folgenabschätzung (DSGVO Art. 35)
+- **[BCP/DRP](compliance/compliance_bcp_drp.md)** - Business Continuity (ISO 22301 & NIS2)
 
-# Enable WebSocket with CDC (explicit opt-in for security)
-cmake -B build -S . -DTHEMIS_ENABLE_WEBSOCKET=ON
+---
 
-# Enable MQTT broker (explicit opt-in for security)
-cmake -B build -S . -DTHEMIS_ENABLE_MQTT=ON
+## 🏗️ Nach Architektur-Ebene
 
-# Enable PostgreSQL Wire Protocol (explicit opt-in for security)
-cmake -B build -S . -DTHEMIS_ENABLE_POSTGRES_WIRE=ON
+### Query & Analytics Layer
+- **[AQL Documentation](aql/README.md)** - Advanced Query Language (Parser, Optimizer, 240K LOC)
+- **[Query Module](query/README.md)** - Query Engine, Execution
+- **[Analytics Module](analytics/README.md)** - OLAP Engine (CUBE, ROLLUP), CEP, Process Mining (57K LOC)
+- **[Search Documentation](search/README.md)** - Fulltext (BM25), Vector, Hybrid Search
 
-# Enable MCP for LLM integration (explicit opt-in for security)
-cmake -B build -S . -DTHEMIS_ENABLE_MCP=ON
+### Storage & Index Layer
+- **[Storage Module](storage/README.md)** - RocksDB Wrapper, LSM-Tree, MVCC (76K LOC)
+- **[Index Module](index/README.md)** - Vector HNSW, Graph, Secondary, Spatial (400K LOC)
+- **[Cache Module](cache/README.md)** - Semantic Cache, Result Cache
+- **[Timeseries Module](timeseries/README.md)** - Gorilla Compression, Aggregates (39K LOC)
 
-# Enable HTTP/3 (explicit opt-in for security)
-cmake -B build -S . -DTHEMIS_ENABLE_HTTP3=ON
+### Distribution & Scaling Layer
+- **[Sharding Module](sharding/README.md)** - VCC-URN Sharding, Auto-Rebalancing, Gossip (300K LOC)
+- **[Replication Module](replication/README.md)** - Leader-Follower, Multi-Master CRDTs (12K LOC)
+- **[Transaction Module](transaction/README.md)** - MVCC, SAGA Patterns (42K LOC)
 
-# Default build only includes HTTP/1.1, GraphQL, SSE, gRPC (minimal attack surface)
-```
+### Acceleration Layer
+- **[GPU Acceleration Plan](performance/GPU_ACCELERATION_PLAN.md)** - 10 GPU Backends (173K LOC)
+  - CUDA, Vulkan, FAISS, DirectX, HIP, OpenCL, OneAPI, ZLUDA
 
-See [Protocol Documentation](docs/apis/) for details.
+### Content & Data Processing
+- **[Content Module](content/README.md)** - 15 File Format Processors (256K LOC)
+- **[CDC Module](cdc/README.md)** - Change Data Capture, Changefeed
+- **[Geo Module](geo/README.md)** - Spatial Operations, Plugin System
 
-### Windows: Build mit LLM (llama.cpp) - Optional
+### Server & API Layer
+- **[Server Module](server/README.md)** - HTTP Server, 21 API Handlers (164K LOC)
+- **[HTTP API Referenz](apis/HTTP_API_REFERENCE.md)** - **Vollständige HTTP Endpoint-Dokumentation** ⭐
+- **[API Documentation](api/README.md)** - REST API Übersicht
+- **[LLM Module](llm/README.md)** - LLM Interaction Store, Prompt Manager
 
+### Security & Governance Layer
+- **[Security Module](security/README.md)** - Field Encryption, HSM/PKI, RBAC, Ranger (187K LOC)
+- **[Governance Module](governance/README.md)** - Policy Engine, Data Classification
+- **[Auth Module](auth/README.md)** - JWT Validation, Multi-Tenancy
+
+---
+
+## 🚀 Quick Start Guides
+
+### Installation & Deployment
+- **[Main README](../README.md)** - Projekt-Übersicht und Quick Start
+- **[Deployment Guide](deployment/README.md)** - Deployment-Optionen
+- **[Docker Guide](../README.docker.md)** - Container-Deployment
+- **[QNAP Quickstart](../QNAP_QUICKSTART.md)** - ARM-Deployment
+
+### Getting Started
+- **[Architecture Overview](ARCHITECTURE_OVERVIEW.md)** - System-Architektur verstehen
+- **[Features Overview](features/features_overview.md)** - Verfügbare Features
+- **[AQL Tutorial](aql/README.md)** - Query Language lernen
+
+---
+
+## 📖 Referenz-Dokumentation
+
+### Client SDKs
+- **[SDK Audit](clients/clients_sdk_audit.md)** - Übersicht aller 7 SDKs
+- **[Python SDK](clients/python_sdk_quickstart.md)** - Python Client
+- **[JavaScript SDK](clients/javascript_sdk_quickstart.md)** - Node.js/Browser Client
+- **[Rust SDK](clients/rust_sdk_quickstart.md)** - Rust Client
+- **[Go SDK](clients/go_sdk_quickstart.md)** - Go Client
+- **[Java SDK](clients/java_sdk_quickstart.md)** - Java Client
+- **[C# SDK](clients/csharp_sdk_quickstart.md)** - .NET Client
+- **[Swift SDK](clients/swift_sdk_quickstart.md)** - iOS/macOS Client
+
+### Data Import/Export
+- **[Exporters](exporters/README.md)** - Data Export
+  - **[JSONL LLM Exporter](exporters/JSONL_LLM_EXPORTER.md)** - LLM Training Data Export
+- **[Importers](importers/README.md)** - Data Import
+  - **[PostgreSQL Importer](importers/POSTGRES_IMPORTER.md)** - PostgreSQL Migration
+
+### Plugin Development
+- **[Plugins](plugins/README.md)** - Plugin System
+- **[Plugin Security](plugins/PLUGIN_SECURITY.md)** - Security & Sandboxing
+- **[Plugin Migration](plugins/PLUGIN_MIGRATION.md)** - Migration Guide
+
+---
+
+## 🔧 Administration & Operations
+
+### Admin Tools
+- **[Admin Tools](admin_tools/README.md)** - 7 WPF Administration Tools
+- **[User Guide](admin_tools/user_guide.md)** - Benutzerhandbuch
+- **[Admin Guide](admin_tools/admin_guide.md)** - Administrator-Handbuch
+- **[Feature Matrix](admin_tools/feature_matrix.md)** - Tool-Übersicht
+
+### Operations Guides
+- **[Operations Runbook](guides/guides_operations_runbook.md)** - Tägliche Operationen
+- **[TLS Setup](guides/tls_setup.md)** - TLS/mTLS Konfiguration
+- **[Vault Integration](guides/vault.md)** - HashiCorp Vault Setup
+- **[RBAC Setup](guides/rbac.md)** - Access Control Configuration
+- **[Code Quality](guides/code_quality.md)** - Code Quality Tools
+
+### Performance & Monitoring
+- **[Performance Tuning](performance/README.md)** - Performance-Optimierung
+- **[Benchmarks](performance/benchmarks.md)** - Performance-Benchmarks
+- **[Memory Tuning](performance/memory_tuning.md)** - Speicher-Optimierung
+- **[Observability](observability/README.md)** - Monitoring & Metrics
+
+---
+
+## 📊 Reports & Status
+
+### Development Reports
+- **[Development Summary](development/DEVELOPMENT_SUMMARY.md)** - Aktueller Entwicklungsstand v1.0.1
+- **[Audit Log](development/auditlog.md)** - Entwicklungs-Audit-Log
+- **[Implementation Status](development/implementation_status.md)** - Implementierungsstatus
+- **[Priorities](development/priorities.md)** - Entwicklungs-Prioritäten
+
+### Status Reports
+- **[Themis Sachstandsbericht](reports/themis_sachstandsbericht_2025.md)** - Haupt-Statusbericht v1.5
+- **[Documentation Summary](reports/DOCUMENTATION_SUMMARY.md)** - Dokumentations-Übersicht
+- **[Benchmark Audit](reports/BENCHMARK_AND_TEST_AUDIT.md)** - Test & Benchmark Status
+- **[Security Audit](reports/SECURITY_AUDIT_REPORT.md)** - Security Audit Ergebnisse
+
+### Roadmap & Planning
+- **[Roadmap Overview](roadmap/roadmap_overview.md)** - Entwicklungs-Roadmap (2026 komplett!)
+- **[Features Priorities](features/features_priorities.md)** - Q1 2026 Prioritäten
+- **[Database Capabilities](reports/database_capabilities_roadmap.md)** - Capabilities Roadmap
+
+---
+
+## 📦 Integration & Ingestion
+
+### Data Ingestion
+- **[Ingestion](ingestion/README.md)** - Data Ingestion Patterns
+- **[VCC CLARA](../adapters/vcc_clara_ingestion/README.md)** - CLARA Adapter
+- **[VCC VERITAS](../adapters/vcc_veritas/README.md)** - VERITAS Adapter
+- **[VCC Base](../adapters/vcc_base/README.md)** - Base Adapter Framework
+
+### Enterprise Integration
+- **[Enterprise Features](enterprise/README.md)** - Rate Limiting, Load Shedding
+- **[Integration Analysis](reports/INTEGRATION_ANALYSIS.md)** - Legacy-Code Integration
+
+---
+
+## 🔍 Source Code Dokumentation
+
+### Module Documentation (src/)
+Alle 26 Module mit detaillierter Dokumentation in [src/](src/README.md):
+
+- **Acceleration** - GPU/CPU Backends (173K LOC)
+- **Analytics** - OLAP, CEP (57K LOC)
+- **API** - GraphQL, Geo Hooks
+- **Auth** - JWT Validation
+- **Cache** - Semantic Cache
+- **CDC** - Change Data Capture
+- **Content** - 15 File Processors (256K LOC)
+- **Exporters** - Data Export
+- **Geo** - Spatial Operations
+- **Governance** - Policy Engine
+- **Importers** - Data Import
+- **Index** - Vector, Graph, Secondary (400K LOC)
+- **LLM** - LLM Integration
+- **Network** - Wire Protocol
+- **Observability** - Metrics, Tracing
+- **Plugins** - Plugin System
+- **Query** - AQL Engine (240K LOC)
+- **Replication** - Leader-Follower, Multi-Master (12K LOC)
+- **Security** - Encryption, RBAC (187K LOC)
+- **Server** - HTTP, API Handlers (164K LOC)
+- **Sharding** - VCC-URN, Gossip (300K LOC)
+- **Storage** - RocksDB, MVCC (76K LOC)
+- **Timeseries** - Gorilla Compression (39K LOC)
+- **Transaction** - MVCC, SAGA (42K LOC)
+- **Updates** - Schema Migration
+- **Utils** - Utilities (120K LOC)
+
+---
+
+## 🎓 Weitere Ressourcen
+
+### External Links
+- **[GitHub Wiki](https://github.com/makr-code/ThemisDB/wiki)** - Community Wiki
+- **[GitHub Pages](https://makr-code.github.io/ThemisDB/)** - Online Dokumentation
+- **[PDF Documentation](https://makr-code.github.io/ThemisDB/themisdb-docs-complete.pdf)** - Vollständige Doku als PDF
+
+### Benchmarking & Performance
+- **[Benchmarks Suite](../benchmarks/README.md)** - Benchmark-Framework
+- **[Docker Benchmarks](../benchmarks/DOCKER_COMPARATIVE_BENCHMARKS_README.md)** - Competitive Benchmarks
+- **[Hardware Constraints](../benchmarks/HARDWARE_CONSTRAINTS_README.md)** - Resource-Constraints Testing
+
+### Release Documentation
+- **[v1.0.1 Release Notes](../CHANGELOG.md#101---2025-12-09)** - Latest Release
+- **[v1.0.0 Release Notes](../RELEASE_NOTES_v1.0.0.md)** - Production Release
+- **[Release Package Structure](../RELEASE_PACKAGE_STRUCTURE.md)** - Package Organization
+
+---
+
+## 📝 Dokumentations-Standards
+
+### Format & Struktur
+- **Format**: Markdown (.md)
+- **Encoding**: UTF-8
+- **Line Endings**: LF (Unix-style)
+- **Code Blocks**: Sprache immer angeben
+- **Links**: Relative Pfade verwenden
+
+### Contributing
+1. **Struktur folgen** - Docs im passenden Unterverzeichnis platzieren
+2. **Proper verlinken** - Relative Links zu anderen Dokumenten
+3. **README updaten** - Relevante README.md-Dateien aktualisieren
+4. **Markdown-Style** - [Style Guide](guides/styleguide.md) befolgen
+5. **Aktuell halten** - Docs bei Feature-Änderungen updaten
+
+### Build-Prozess
 ```powershell
-# OPTIONAL: Für LLM-Unterstützung - lokaler Clone von llama.cpp erforderlich
-if (!(Test-Path "llama.cpp")) {
-  git clone https://github.com/ggerganov/llama.cpp.git llama.cpp
-}
+# Dependencies installieren
+pip install -r requirements-docs.txt
 
-# MSVC Release-Build mit LLM-Unterstützung
-powershell -File scripts/build-themis-server-llm.ps1
+# Dokumentation bauen
+.\build-docs.ps1
 
-# Sanity-Check
-./build-msvc/bin/themis_server.exe --help
+# Lokal testen
+mkdocs serve
 ```
 
-Hinweise:
-- LLM-Unterstützung ist **optional** und erfordert `-DTHEMIS_ENABLE_LLM=ON` beim Build
-- `llama.cpp/` liegt als lokaler Clone im Projekt-Root und ist per `.gitignore` und `.dockerignore` ausgeschlossen (wird nicht committed oder in Docker kopiert)
-- Der Build-Skript setzt Visual Studio 2022 (`-G "Visual Studio 17 2022"`) und `-A x64`, bindet die vcpkg-Toolchain ein und behebt MSVC‑spezifische `char8_t`‑Fehler am `llama`‑Target
-
-**[→ Comprehensive Build Documentation](docs/guides/guides_build_strategy.md)** | Build-Varianten, Plattformen, Troubleshooting
-
-### Package Managers
-
-**Linux (Debian/Ubuntu):**
-```bash
-wget https://github.com/makr-code/ThemisDB/releases/latest/download/themisdb_1.3.0-1_amd64.deb
-sudo apt install ./themisdb_1.3.0-1_amd64.deb
-sudo systemctl start themisdb
-```
-
-**macOS (Homebrew):**
-```bash
-brew install themisdb
-brew services start themisdb
-```
-
-**Windows (Chocolatey):**
-```powershell
-choco install themisdb
-```
+Dokumentation wird automatisch zu GitHub Pages deployt bei Merge zu main.
 
 ---
 
-## 5-Minute Tutorial
+## 📞 Support & Community
 
-```bash
-# 1. Check server health
-curl http://localhost:8765/health
-
-# 2. Create an entity
-curl -X PUT http://localhost:8765/entities/users:alice \
-  -H "Content-Type: application/json" \
-  -d '{"blob":"{\"name\":\"Alice\",\"age\":30,\"city\":\"Berlin\"}"}'
-
-# 3. Create an index
-curl -X POST http://localhost:8765/index/create \
-  -H "Content-Type: application/json" \
-  -d '{"table":"users","column":"city"}'
-
-# 4. Query by index
-curl -X POST http://localhost:8765/query \
-  -H "Content-Type: application/json" \
-  -d '{"table":"users","predicates":[{"column":"city","value":"Berlin"}],"return":"entities"}'
-
-# 5. View metrics
-curl http://localhost:8765/metrics
-```
+- **Issues**: [GitHub Issues](https://github.com/makr-code/ThemisDB/issues)
+- **Wiki**: [GitHub Wiki](https://github.com/makr-code/ThemisDB/wiki)
+- **Security**: [Security Policy](../SECURITY.md)
 
 ---
 
-## Architecture
+## 📊 Dokumentations-Statistiken
 
-ThemisDB uses a unified storage architecture with specialized projection layers:
-
-```
-┌─────────────────────────────────────────────────────────┐
-│                   Query Layer (AQL)                     │
-│  SQL-like • Graph Traversals • Vector Search • Analytics│
-├─────────────────────────────────────────────────────────┤
-│                 Projection Layers                        │
-│  Secondary Indices • Graph Adjacency • HNSW Vector      │
-├─────────────────────────────────────────────────────────┤
-│              Canonical Storage (Base Entity)             │
-│         RocksDB LSM-Tree • MVCC Transactions            │
-└─────────────────────────────────────────────────────────┘
-```
-
-**Core Components:**
-- **Storage Engine**: RocksDB TransactionDB with LSM-Tree
-- **Transaction Manager**: MVCC with snapshot isolation
-- **Query Engine**: Advanced Query Language (AQL) with graph/vector support
-- **Index Manager**: Automatic maintenance of secondary, graph, and vector indexes
-- **Security**: TLS 1.3, RBAC, field encryption, audit logging
-- **Observability**: Prometheus metrics, OpenTelemetry tracing
-
-**[→ Full Architecture Documentation](docs/architecture/ARCHITECTURE_OVERVIEW.md)**
+| Metrik | Wert |
+|--------|------|
+| **Dokumentationsdateien** | 456+ |
+| **Dokumentationsordner** | 71 |
+| **Source-Code LOC** | 90.829 |
+| **Source Files** | 191 (.cpp) |
+| **Header Files** | 132 (.h) |
+| **Module** | 26 Verzeichnisse |
+| **Logische Komponenten** | 16 |
 
 ---
 
-## Core Features
-
-### Multi-Model Database
-- **Relational**: SQL-like queries with secondary indexes
-- **Graph**: BFS, Dijkstra, A* traversals with path constraints
-- **Vector**: HNSW and FAISS for similarity search (GPU-accelerated)
-- **Document**: JSON storage with flexible schema
-- **Time-Series**: Gorilla compression, continuous aggregates
-
-### Transaction Support
-- Full ACID guarantees with snapshot isolation
-- Write-write conflict detection
-- Atomic updates across all index types
-- Session-based and direct API
-
-### Advanced Analytics
-- **CEP Engine**: Complex Event Processing with pattern matching
-- **OLAP**: CUBE, ROLLUP, window functions
-- **Time-Series**: Compression, retention policies, aggregates
-- **Hybrid Search**: BM25 + vector for RAG workflows
-
-### Enterprise Security
-- TLS 1.3 with mTLS support
-- Role-Based Access Control (RBAC)
-- Field-level encryption
-- Audit logging with SIEM integration
-- Certificate pinning for HSM/TSA
-- Secrets management (HashiCorp Vault)
-
-### Distributed Capabilities
-- Horizontal sharding with consistent hashing
-- Leader-follower and multi-master replication
-- RAID-like redundancy (MIRROR, STRIPE, PARITY)
-- Kubernetes operator with CRDs
-- Auto-rebalancing and cloud deployment
-
-### GPU Acceleration (Optional)
-- 10 backend options: CUDA, Vulkan, HIP, OpenCL, DirectX, OneAPI, ZLUDA
-- 10-50x speedup for vector search
-- Automatic platform detection and fallback
-
----
-
-## Documentation
-
-**Getting Started:**
-- [Installation Guide](docs/guides/guides_deployment.md)
-- [Docker Deployment](docs/deployment/DOCKER_DEPLOYMENT.md)
-- [Quick Start Tutorial](docs/guides/quick_start.md)
-
-**Core Concepts:**
-- [Architecture Overview](docs/architecture/ARCHITECTURE_OVERVIEW.md)
-- [Multi-Model Design](docs/architecture/architecture_base_entity.md)
-- [Transaction Management](docs/features/features_transactions.md)
-- [AQL Query Language](docs/aql/aql_syntax.md)
-
-**Features:**
-- [Vector Search](docs/features/features_vector_ops.md)
-- [Graph Operations](docs/features/features_graph.md)
-- [Time-Series Engine](docs/features/features_time_series.md)
-- [Security & Compliance](docs/security/security_implementation.md)
-- [Feature Overview](docs/features/features_overview.md)
-
-**Operations:**
-- [Configuration Guide](docs/guides/guides_configuration.md)
-- [Monitoring & Metrics](docs/observability/observability_prometheus.md)
-- [Backup & Recovery](docs/guides/guides_deployment.md#backup--recovery)
-- [Performance Tuning](docs/performance/performance_memory.md)
-
-**Development:**
-- [Build Guide](docs/guides/guides_build_strategy.md)
-- [Contributing](CONTRIBUTING.md)
-- [API Reference](docs/api/api_reference.md)
-- [Client SDKs](clients/README.md)
-
-**Full Documentation:** [https://makr-code.github.io/ThemisDB/](https://makr-code.github.io/ThemisDB/)
-
----
-
-## Roadmap
-
-**Completed (v1.0 - v1.2):**
-- ✅ ACID transactions with MVCC
-- ✅ Multi-model support (relational, graph, vector, document)
-- ✅ Horizontal sharding and replication
-- ✅ GPU acceleration (10 backends)
-- ✅ Enterprise security features
-- ✅ Client SDKs (7 languages)
-- ✅ Kubernetes operator
-
-**In Progress (v1.3 - Q1 2026):**
-- 🚧 Query optimizer enhancements
-- 🚧 Multi-datacenter deployment
-- 🚧 Advanced ML/GNN features
-- 🚧 Production hardening
-
-**Planned (v1.4+ - 2026):**
-- 📋 **Modular Architecture** - Split monolithic core into 11 focused libraries (post-v1.3.0)
-- 📋 Real-time materialized views
-- 📋 Cross-region replication
-- 📋 Advanced security compliance (SOC 2, HIPAA)
-- 📋 Cloud-native optimizations
-
-**[→ Detailed Roadmap](docs/roadmap/ROADMAP.md)**  
-**[→ Modularization Plan](docs/architecture/MODULARIZATION_PLAN.md)** (post-v1.3.0)
-
----
-
-## Performance
-
-**Benchmark Results** (Release build, Windows x64, 20 cores @ 3696 MHz):
-
-| Operation | Throughput | Latency (avg) | Notes |
-|-----------|------------|---------------|-------|
-| Entity PUT | 45,000 ops/s | 0.02 ms | Write throughput |
-| Entity GET | 120,000 ops/s | 0.008 ms | Read throughput |
-| Indexed Query | 3.4M queries/s | 0.29 μs | AQL WHERE clause |
-| Graph Traverse (depth=3) | 9.56M ops/s | 0.105 μs | BFS traversal |
-| Vector Search (RGB) | 59.7M queries/s | 0.017 μs | Simple 3D vectors |
-| Vector Insert (384D) | 411k vectors/s | 2.44 μs | Typical embeddings |
-| RAG Search (Top-50) | 7.17M queries/s | 0.14 μs | LLM retrieval |
-
-> **Note**: These benchmarks represent optimal conditions. Actual performance varies based on:
-> - Hardware configuration (CPU, RAM, storage)
-> - Data size and complexity
-> - Concurrent workload patterns
-> - Build configuration and optimizations
-
-**[→ Detailed Benchmarks](benchmarks/BENCHMARK_DETAILED_RESULTS.md)**  
-**[→ Benchmark Suite Documentation](benchmarks/COMPREHENSIVE_BENCHMARK_GUIDE.md)**
-
----
-
-## Community & Support
-
-- **Documentation**: [https://makr-code.github.io/ThemisDB/](https://makr-code.github.io/ThemisDB/)
-- **GitHub Issues**: [Report bugs or request features](https://github.com/makr-code/ThemisDB/issues)
-- **Discussions**: [Community discussions](https://github.com/makr-code/ThemisDB/discussions)
-- **Contributing**: [Contributing guidelines](CONTRIBUTING.md)
-- **Security**: [Security policy](SECURITY.md)
-
----
-
-## License
-
-**Community Edition**: ThemisDB Community Edition is released under the [MIT License](LICENSE).
-
-**Enterprise Edition**: Enterprise features (horizontal sharding, advanced analytics, HA/replication, etc.) are available under a commercial license. See [ENTERPRISE.md](ENTERPRISE.md) for details.
-
-For enterprise licensing inquiries, contact sales@themisdb.com
-
----
-
-## Acknowledgments
-
-ThemisDB is inspired by and builds upon the ideas from:
-- **ArangoDB** - Multi-model architecture
-- **CozoDB** - Hybrid relational-graph-vector design
-- **Azure Cosmos DB** - Multi-model with unified API
-- **RocksDB** - High-performance LSM-Tree storage
-- **FAISS** - Efficient similarity search
-
-**For a complete list of third-party libraries and feature attributions, see [ATTRIBUTIONS.md](ATTRIBUTIONS.md).**
-
----
-
-**Built with ❤️ for the database community**
+**Version:** 1.3.0  
+**Last Updated:** 20. Dezember 2025  
+**License:** See [LICENSE](../LICENSE)
