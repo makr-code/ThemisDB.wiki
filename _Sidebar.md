@@ -1,358 +1,397 @@
-- [Übersicht](Home.md)
-- [Home](home.md)
-- [📋 Dokumentations-Index](DOCUMENTATION_INDEX.md)
-- [📋 Quick Reference](DOCS_QUICKREF.md)
-- [📊 Sachstandsbericht 2025](THEMIS_SACHSTANDSBERICHT_2025.md)
-- [🚀 Features](FEATURES.md)
-- [🗺️ Roadmap](ROADMAP.md)
-- [Ecosystem Overview](ECOSYSTEM_OVERVIEW.md)
-- [Strategische Übersicht](STRATEGIC_OVERVIEW.md)
-- Architektur
-  - [Überblick](architecture.md)
-  - [Geo-Architektur](GEO_ARCHITECTURE.md)
-- Basismodell
-  - [Base Entity & Keys](base_entity.md)
-  - [Pfad-Constraints](path_constraints.md)
-  - [Property Graph Modell](property_graph_model.md)
-- Storage & MVCC
-  - [Storage-Layout (Geo/Relational)](storage/geo_relational_schema.md)
-  - [RocksDB Storage](storage/rocksdb_layout.md)
-  - [MVCC-Design](mvcc_design.md)
-  - [Transaktionen](transactions.md)
-  - [Time-Series Überblick](time_series.md)
-  - [Memory Tuning](memory_tuning.md)
-  - [Chain of Thought Storage](chain_of_thought_storage.md)
-- Indexe & Statistiken
-  - [Indexe](indexes.md)
-  - [Index-Statistiken & Wartung](index_stats_maintenance.md)
-  - [Index Backup](index_backup.md)
-  - [Cursor/Pagination](cursor_pagination.md)
-- Query & AQL
-  - [Query Engine & AQL](query_engine_aql.md)
-  - [AQL Syntax](aql_syntax.md)
-  - [Explain & Profile](aql_explain_profile.md)
-  - [Rekursive Pfadabfragen](recursive_path_queries.md)
-  - [Temporale Graphen](temporal_graphs.md)
-  - [Zeitbereichs-Abfragen](temporal_time_range_queries.md)
-  - [Semantischer Cache](semantic_cache.md)
-  - [Hybrid Queries (Phase 1.5)](hybrid-queries-phase1.5.md)
-  - [AQL Hybrid Queries](aql-hybrid-queries.md)
-  - [Hybrid Queries README](HYBRID_QUERIES_README.md)
-  - [Hybrid Query Benchmarks](HYBRID_QUERY_BENCHMARKS.md)
-  - [Subquery Quick Reference](SUBQUERY_QUICK_REFERENCE.md)
-  - [Subquery Implementation Summary](SUBQUERY_IMPLEMENTATION_SUMMARY.md)
-- Caching
-  - [Cache Invalidation Strategy](cache_invalidation_strategy.md)
-  - [Caching Data Structures](caching_data_structures.md)
-  - [Caching Lookup Patterns](caching_lookup_patterns.md)
-- Content Pipeline
-  - [Content Pipeline](content_pipeline.md)
-  - [Architektur-Details](content_architecture.md)
-  - [Ingestion](content/ingestion.md)
-  - [JSON Ingestion Spec](ingestion/json_ingestion_spec.md)
-  - [Enterprise Ingestion Interface](ENTERPRISE_INGESTION_INTERFACE.md)
-  - [Geo-Processor Design](content/geo_processor_design.md)
-  - [Image-Processor Design](content/image_processor_design.md)
-- Suche
-  - [Hybrid Search Design](search/hybrid_search_design.md)
-  - [Fulltext API](search/fulltext_api.md)
-  - [Hybrid Fusion API](search/hybrid_fusion_api.md)
-  - [Stemming](search/stemming.md)
-  - [Performance Tuning](search/performance_tuning.md)
-  - [Migration Guide](search/migration_guide.md)
-  - [Future Work](search/future_work.md)
-  - [Pagination Benchmarks](search/pagination_benchmarks.md)
-- Performance & Benchmarks
-  - [Überblick & Tuning](performance_benchmarks.md)
-  - [Kompression Benchmarks](compression_benchmarks.md)
-  - [Kompression Strategie](compression_strategy.md)
-  - [Encryption Metrics](encryption_metrics.md)
-  - [Pagination](search/pagination_benchmarks.md)
-- Enterprise Features
-  - [Übersicht](enterprise/README.md)
-  - [Scalability Features](ENTERPRISE_SCALABILITY.md)
-  - [HTTP Client Pool](HTTP_CLIENT_POOL_COMPLETE.md)
-  - [Build Guide](ENTERPRISE_BUILD_GUIDE.md)
-  - [Implementierungs-Status](ENTERPRISE_IMPLEMENTATION_STATUS.md)
-  - [Final Report](ENTERPRISE_FINAL_REPORT.md)
-  - [Integration Analysis](reports/INTEGRATION_ANALYSIS.md)
-  - [Enterprise Strategy](performance/ENTERPRISE_SCALABILITY_STRATEGY.md)
-- [Qualitätssicherung](quality_assurance.md)
-- Vektor & GNN
-  - [Vektor-Operationen](vector_ops.md)
-  - [GNN Embeddings](gnn_embeddings.md)
-  - [HNSW Persistenz & Warmstart](hnsw_persistence.md)
-- Geo Features
-  - [Geo 3D Games Acceleration](geo_acceleration_3d_games.md)
-  - [Geo Execution Plan over Blob](geo_execution_plan_over_blob.md)
-  - [Geo Feature Tiering](geo_feature_tiering.md)
-  - [Geo Research Report MVP](research_postgis_opensearch_h3s2_mvp.md)
-- Sicherheit & Governance
-  - [Überblick](security/overview.md)
-  - [RBAC & Authorization](rbac_authorization.md)
-  - [RBAC](RBAC.md)
-  - [Policies (MVP)](security/policies.md)
-  - Authentication
-    - [JWT](auth/jwt.md)
-    - [Benutzerverwaltung (Admin)](guides/guides_user_management.md)
-  - [Schlüsselverwaltung](security/key_management.md)
-  - Verschlüsselung
-    - [Verschlüsselungsstrategie](encryption_strategy.md)
-    - [Verschlüsselungsdeployment](encryption_deployment.md)
-    - [Spaltenverschlüsselung](column_encryption.md)
-    - [Encryption Next Steps](encryption_next_steps.md)
-    - [Multi-Party Encryption](multi_party_encryption.md)
-    - [Key Rotation Strategy](key_rotation_strategy.md)
-    - [Security Encryption Gap Analysis](security_encryption_gap_analysis.md)
-  - TLS & Certificates
-    - [TLS Setup](TLS_SETUP.md)
-    - [Certificate Pinning](CERTIFICATE_PINNING.md)
-  - PKI & Signatures
-    - [PKI Integration Architecture](pki_integration_architecture.md)
-    - [PKI Signatures](pki_signatures.md)
-    - [PKI RSA Integration](security/pki_rsa_integration.md)
-    - [eIDAS Qualified Signatures](eidas_qualified_signatures.md)
-  - PII Detection
-    - [PII-Detection (Überblick)](security/pii_detection.md)
-    - [PII-Detection Engines](pii_detection_engines.md)
-    - [PII Engine Signing](pii_engine_signing.md)
-    - [PII API](pii_api.md)
-  - Vault & HSM
-    - [Vault](VAULT.md)
-    - [HSM Integration](hsm_integration.md)
-  - Audit & Compliance
-    - [Audit Logging](AUDIT_LOGGING.md)
-    - [Audit & Retention](security/audit_and_retention.md)
-    - [Compliance Audit](compliance_audit.md)
-    - [Compliance](compliance.md)
-    - [Extended Compliance Features](EXTENDED_COMPLIANCE_FEATURES.md)
-    - [Governance-Strategie](compliance_governance_strategy.md)
-    - [Compliance-Integration](compliance_integration.md)
-    - [Governance Usage](governance_usage.md)
-    - [Security/Compliance Review](security/security_compliance_review.md)
-  - Security Audits & Hardening
-    - [Threat Model](security/threat_model.md)
-    - [Security Hardening Guide](security_hardening_guide.md)
-    - [Security Audit Checklist](security_audit_checklist.md)
-    - [Security Audit Report](security_audit_report.md)
-    - [Security Implementation Summary](SECURITY_IMPLEMENTATION_SUMMARY.md)
-  - [Competitive Gap Analysis](competitive_gap_analysis.md)
-- Deployment & Betrieb
-  - [Deployment](deployment.md)
-  - Docker
-    - [Docker Build](DOCKER_BUILD.md)
-    - [Docker Status](DOCKER_STATUS.md)
-    - [QNAP Deployment](QNAP_DEPLOYMENT.md)
-  - [Tracing & Observability](tracing.md)
-  - Observability
-    - [Prometheus Metrics](observability/prometheus_metrics.md)
-    - [Metrics](observability/metrics.md)
-  - Change Data Capture
-    - [Change Data Capture (CDC)](change_data_capture.md)
-    - [CDC](cdc.md)
-  - [Operations Runbook](operations_runbook.md)
-  - [Infrastructure Roadmap](infrastructure_roadmap.md)
-  - [Horizontal Scaling Implementation Strategy](horizontal_scaling_implementation_strategy.md)
-- Entwicklung
-  - [Übersicht](development/README.md)
-  - [Code Quality Pipeline](code_quality.md)
-  - [Developers Guide](development/developers.md)
-  - [Cost Models](development/cost-models.md)
-  - [Todo Liste](development/todo.md)
-  - [Tool Todo](development/tool_todo.md)
-  - [Core Feature Todo](development/core_feature_todo.md)
-  - [Priorities](development/priorities.md)
-  - [Implementation Status](development/implementation_status.md)
-  - [Roadmap](development/roadmap.md)
-  - [Future Work](development/future_work.md)
-  - [Next Steps Analysis](development/NEXT_STEPS_ANALYSIS.md)
-  - [AQL LET Implementation Guide](development/aql_let_implementation_guide.md)
-  - [Development Audit](DEVELOPMENT_AUDIT.md)
-  - [Sprint Summary (2025-11-17)](development/sprint_summary_2025-11-17.md)
-  - [WAL Archiving](development/wal-archiving.md)
-  - [Search Gap Analysis](development/search_gap_analysis.md)
-  - [Source Documentation Plan](development/src_documentation_plan.md)
-  - API Implementations
-    - [Audit API Implementation](development/audit_api_implementation.md)
-    - [SAGA API Implementation](development/saga_api_implementation.md)
-    - [Code Audit Mockups/Stubs](development/code_audit_mockups_stubs.md)
-  - Changefeed
-    - [Changefeed README](development/changefeed/README.md)
-    - [Changefeed CMake Patch](development/changefeed/changefeed_cmake_patch.md)
-    - [Changefeed OpenAPI](development/changefeed/changefeed_openapi.md)
-    - [Changefeed OpenAPI Auth](development/changefeed/changefeed_openapi_auth.md)
-    - [Changefeed SSE Examples](development/changefeed/changefeed_sse_examples.md)
-    - [Changefeed Test Harness](development/changefeed/changefeed_test_harness.md)
-    - [Changefeed Tests](development/changefeed/changefeed_tests.md)
-  - Security Development
-    - [Security README](development/security/README.md)
-    - [Content ZSTD HKDF](development/security/content_zstd_hkdf.md)
-    - [PKI-eIDAS](development/pki-eidas.md)
-  - Development Overviews
-    - [Overview README](development/overviews/README.md)
-    - [Consolidated Development Overview](development/overviews/consolidated_development_overview.md)
-    - [Feature Status (Changefeed & Encryption)](development/overviews/feature_status_changefeed_encryption.md)
-    - [Verification by Area](development/overviews/verification_by_area.md)
-- [Publikation & Ablage](publishing.md)
-- Admin-Tools
-  - [Admin Guide](admin_tools_admin_guide.md)
-  - [User Guide](admin_tools_user_guide.md)
-  - [Feature Matrix](admin_tools_feature_matrix.md)
-  - [Suche/Sortierung/Filter](admin_tools_search_sort_filter.md)
-  - [Demo-Script](admin_tools_demo_script.md)
-- APIs
-  - [OpenAPI & Endpunkte](apis/openapi.md)
-  - [SSE-Streaming (Changefeed)](apis/openapi.md)
-  - [ContentFS API](apis/contentfs_api.md)
-  - [Hybrid Search API](apis/hybrid_search_api.md)
-- Client SDKs
-  - [JavaScript SDK Quickstart](clients/javascript_sdk_quickstart.md)
-  - [Python SDK Quickstart](clients/python_sdk_quickstart.md)
-  - [Rust SDK Quickstart](clients/rust_sdk_quickstart.md)
-- Implementierungs-Zusammenfassungen
-  - [ThemisDB Implementation Summary](THEMIS_IMPLEMENTATION_SUMMARY.md)
-  - [Database Capabilities Roadmap](DATABASE_CAPABILITIES_ROADMAP.md)
-  - [Release Scope Core](release_scope_core.md)
-- Planung & Reports
-  - [Phase 1.5 Completion Report](PHASE_1.5_COMPLETION_REPORT.md)
-  - [Phase 2 Plan](PHASE_2_PLAN.md)
-  - [Phase 3 Plan](PHASE_3_PLAN.md)
-  - [Phase 4 Plan](PHASE_4_PLAN.md)
-  - [Sprint A Plan](sprint_a_plan.md)
-- Dokumentation
-  - [Dokumentations-Inventar](_inventory.md)
-  - [Documentation Summary](DOCUMENTATION_SUMMARY.md)
-  - [Documentation TODO](DOCUMENTATION_TODO.md)
-  - [Documentation Gap Analysis](DOCUMENTATION_GAP_ANALYSIS.md)
-  - [Documentation Consolidation Plan](DOCUMENTATION_CONSOLIDATION_PLAN.md)
-  - [Documentation Final Status](DOCUMENTATION_FINAL_STATUS.md)
-  - [Documentation Phase 3 Report](DOCUMENTATION_PHASE3_REPORT.md)
-  - [Documentation Cleanup Validation Report](DOCUMENTATION_CLEANUP_VALIDATION_REPORT.md)
-- Release Notes
-  - [AQL Fulltext](RELEASE_NOTES_AQL_FULLTEXT.md)
-  - [Temporal Aggregation (2025-11-11)](release_notes/2025-11-11-temporal-aggregation.md)
-- Styleguide & Glossar
-  - [Styleguide](styleguide.md)
-  - [Glossar](glossary.md)
-- [Roadmap](roadmap.md)
-- [Changelog](changelog.md)
-- Source Code Documentation
-  - [Übersicht](src/root_README.md)
-  - [Source Documentation](src/README.md)
-  - [Main](src/main.cpp.md)
-  - [Main (Detailed)](src/main.cpp/main.cpp.md)
-  - [Main Server](src/main_server.cpp.md)
-  - [Main Server (Detailed)](src/main_server.cpp/main_server.cpp.md)
-  - [Demo Encryption](src/demo_encryption.cpp.md)
-  - [Demo Encryption (Detailed)](src/demo_encryption.cpp/demo_encryption.cpp.md)
-  - API
-    - [API README](src/api/README.md)
-    - [HTTP Server](src/api/http_server.cpp.md)
-  - Authentication
-    - [Auth README](src/auth/README.md)
-    - [JWT Validator](src/auth/jwt_validator.cpp.md)
-  - Cache
-    - [Cache README](src/cache/README.md)
-    - [Semantic Cache](src/cache/semantic_cache.cpp.md)
-  - CDC
-    - [CDC README](src/cdc/README.md)
-    - [Changefeed](src/cdc/changefeed.cpp.md)
-  - Content
-    - [Content README](src/content/README.md)
-    - [Content Manager](src/content/content_manager.cpp.md)
-    - [Content Type](src/content/content_type.cpp.md)
-    - [Text Processor](src/content/text_processor.cpp.md)
-  - Geo
-    - [Geo README](src/geo/README.md)
-    - [CPU Backend](src/geo/cpu_backend.cpp.md)
-    - [GPU Backend Stub](src/geo/gpu_backend_stub.cpp.md)
-  - Governance
-    - [Governance README](src/governance/README.md)
-    - [Policy Engine](src/governance/policy_engine.cpp.md)
-  - Index
-    - [Index README](src/index/README.md)
-    - [Adaptive Index](src/index/adaptive_index.cpp.md)
-    - [GNN Embeddings](src/index/gnn_embeddings.cpp.md)
-    - [Graph Index](src/index/graph_index.cpp.md)
-    - [Property Graph](src/index/property_graph.cpp.md)
-    - [Secondary Index](src/index/secondary_index.cpp.md)
-    - [Vector Index](src/index/vector_index.cpp.md)
-  - LLM
-    - [LLM README](src/llm/README.md)
-    - [LLM Interaction Store](src/llm/llm_interaction_store.cpp.md)
-  - Query
-    - [Query README](src/query/README.md)
-    - [AQL Parser](src/query/aql_parser.cpp.md)
-    - [AQL Translator](src/query/aql_translator.cpp.md)
-    - [Query Engine](src/query/query_engine.cpp.md)
-    - [Query Optimizer](src/query/query_optimizer.cpp.md)
-    - [Query Parser](src/query/query_parser.cpp.md)
-    - [Semantic Cache](src/query/semantic_cache.cpp.md)
-  - Security
-    - [Security README](src/security/README.md)
-    - [Encrypted Field](src/security/encrypted_field.cpp.md)
-    - [Field Encryption](src/security/field_encryption.cpp.md)
-    - [Key Cache](src/security/key_cache.cpp.md)
-    - [Mock Key Provider](src/security/mock_key_provider.cpp.md)
-    - [PKI Key Provider](src/security/pki_key_provider.cpp.md)
-    - [Vault Key Provider](src/security/vault_key_provider.cpp.md)
-  - Server
-    - [Server README](src/server/README.md)
-    - [VCCDB Design](src/server/VCCDB Design.md.md)
-    - [Audit API Handler](src/server/audit_api_handler.cpp.md)
-    - [Auth Middleware](src/server/auth_middleware.cpp.md)
-    - [Classification API Handler](src/server/classification_api_handler.cpp.md)
-    - [HTTP Server](src/server/http_server.cpp.md)
-    - [Keys API Handler](src/server/keys_api_handler.cpp.md)
-    - [PII API Handler](src/server/pii_api_handler.cpp.md)
-    - [Policy Engine](src/server/policy_engine.cpp.md)
-    - [Ranger Adapter](src/server/ranger_adapter.cpp.md)
-    - [Reports API Handler](src/server/reports_api_handler.cpp.md)
-    - [Retention API Handler](src/server/retention_api_handler.cpp.md)
-    - [SAGA API Handler](src/server/saga_api_handler.cpp.md)
-    - [SSE Connection Manager](src/server/sse_connection_manager.cpp.md)
-  - Storage
-    - [Storage README](src/storage/README.md)
-    - [Base Entity](src/storage/base_entity.cpp.md)
-    - [Key Schema](src/storage/key_schema.cpp.md)
-    - [RocksDB Wrapper](src/storage/rocksdb_wrapper.cpp.md)
-  - Time Series
-    - [Time Series README](src/timeseries/README.md)
-    - [Continuous Aggregation](src/timeseries/continuous_agg.cpp.md)
-    - [Gorilla Compression](src/timeseries/gorilla.cpp.md)
-    - [Retention](src/timeseries/retention.cpp.md)
-    - [Time Series](src/timeseries/timeseries.cpp.md)
-    - [TS Store](src/timeseries/tsstore.cpp.md)
-  - Transaction
-    - [Transaction README](src/transaction/README.md)
-    - [SAGA](src/transaction/saga.cpp.md)
-    - [Transaction Manager](src/transaction/transaction_manager.cpp.md)
-  - Utils
-    - [Utils README](src/utils/README.md)
-    - [Audit Logger](src/utils/audit_logger.cpp.md)
-    - [Cursor](src/utils/cursor.cpp.md)
-    - [HKDF Helper](src/utils/hkdf_helper.cpp.md)
-    - [LEK Manager](src/utils/lek_manager.cpp.md)
-    - [Logger](src/utils/logger.cpp.md)
-    - [Normalizer](src/utils/normalizer.cpp.md)
-    - [PII Detection Engine](src/utils/pii_detection_engine.cpp.md)
-    - [PII Detector](src/utils/pii_detector.cpp.md)
-    - [PII Detector (Old)](src/utils/pii_detector.cpp.old.md)
-    - [PII Pseudonymizer](src/utils/pii_pseudonymizer.cpp.md)
-    - [PKI Client](src/utils/pki_client.cpp.md)
-    - [Regex Detection Engine](src/utils/regex_detection_engine.cpp.md)
-    - [Retention Manager](src/utils/retention_manager.cpp.md)
-    - [SAGA Logger](src/utils/saga_logger.cpp.md)
-    - [Serialization](src/utils/serialization.cpp.md)
-    - [Stemmer](src/utils/stemmer.cpp.md)
-    - [Stopwords](src/utils/stopwords.cpp.md)
-    - [Tracing](src/utils/tracing.cpp.md)
-    - [ZSTD Codec](src/utils/zstd_codec.cpp.md)
-- Archive
-  - [Archive README](archive/README.md)
-  - [CDC Legacy](archive/cdc_legacy.md)
-  - [Geo Research Report MVP](archive/geo_research_report_mvp.md)
-  - [Path Constraints Concept](archive/path_constraints_concept.md)
-  - [Release Scope Core Draft](archive/release_scope_core_draft.md)
-  - Merge Reports
-    - [Feature Complete Database Capabilities Conflicts](merge_reports/feature_complete-database-capabilities-conflicts.md)
+## ThemisDB Dokumentation
+
+**Version:** 1.3.0 | **Stand:** Dezember 2025
+
+---
+
+### 📋 Schnellstart
+- [Übersicht](index)
+- [Home](home)
+- [Dokumentations-Index](DOCUMENTATION_INDEX)
+- [Quick Reference](DOCS_QUICKREF)
+- [Sachstandsbericht 2025](THEMIS_SACHSTANDSBERICHT_2025)
+- [Features](FEATURES)
+- [Roadmap](ROADMAP)
+- [Ecosystem Overview](ECOSYSTEM_OVERVIEW)
+- [Strategische Übersicht](STRATEGIC_OVERVIEW)
+
+---
+
+### 🏗️ Architektur
+- [Architektur Überblick](architecture)
+- [Geo-Architektur](GEO_ARCHITECTURE)
+
+---
+
+### 🗄️ Basismodell
+- [Base Entity & Keys](base_entity)
+- [Pfad-Constraints](path_constraints)
+- [Property Graph Modell](property_graph_model)
+
+---
+
+### 💾 Storage & MVCC
+- [Geo/Relational Storage](storage-geo_relational_schema)
+- [RocksDB Storage](storage-rocksdb_layout)
+- [MVCC Design](mvcc_design)
+- [Transaktionen](transactions)
+- [Time-Series](time_series)
+- [Memory Tuning](memory_tuning)
+- [Chain of Thought Storage](chain_of_thought_storage)
+
+---
+
+### 📇 Indexe & Statistiken
+- [Indexe](indexes)
+- [Index-Statistiken & Wartung](index_stats_maintenance)
+- [Index Backup](index_backup)
+- [Cursor/Pagination](cursor_pagination)
+
+---
+
+### 🔍 Query & AQL
+- [Query Engine & AQL](query_engine_aql)
+- [AQL Syntax](aql_syntax)
+- [Explain & Profile](aql_explain_profile)
+- [Rekursive Pfadabfragen](recursive_path_queries)
+- [Temporale Graphen](temporal_graphs)
+- [Zeitbereichs-Abfragen](temporal_time_range_queries)
+- [Semantischer Cache](semantic_cache)
+- [Hybrid Queries (Phase 1.5)](hybrid-queries-phase1.5)
+- [AQL Hybrid Queries](aql-hybrid-queries)
+- [Hybrid Queries README](HYBRID_QUERIES_README)
+- [Hybrid Query Benchmarks](HYBRID_QUERY_BENCHMARKS)
+- [Subquery Quick Reference](SUBQUERY_QUICK_REFERENCE)
+- [Subquery Implementation](SUBQUERY_IMPLEMENTATION_SUMMARY)
+
+---
+
+### 💰 Caching
+- [Cache Invalidation Strategy](cache_invalidation_strategy)
+- [Caching Data Structures](caching_data_structures)
+- [Caching Lookup Patterns](caching_lookup_patterns)
+
+---
+
+### 📦 Content Pipeline
+- [Content Pipeline](content_pipeline)
+- [Architektur-Details](content_architecture)
+- [Ingestion](content-ingestion)
+- [JSON Ingestion Spec](ingestion/json_ingestion_spec)
+- [Enterprise Ingestion Interface](ENTERPRISE_INGESTION_INTERFACE)
+- [Geo-Processor Design](content-geo_processor_design)
+- [Image-Processor Design](content-image_processor_design)
+
+---
+
+### 🔎 Suche
+- [Hybrid Search Design](search-hybrid_search_design)
+- [Fulltext API](search-fulltext_api)
+- [Hybrid Fusion API](search-hybrid_fusion_api)
+- [Stemming](search-stemming)
+- [Performance Tuning](search-performance_tuning)
+- [Migration Guide](search-migration_guide)
+- [Future Work](search-future_work)
+- [Pagination Benchmarks](search-pagination_benchmarks)
+
+---
+
+### ⚡ Performance & Benchmarks
+- [Performance & Tuning](performance_benchmarks)
+- [Kompression Benchmarks](compression_benchmarks)
+- [Kompression Strategie](compression_strategy)
+- [Encryption Metrics](encryption_metrics)
+
+---
+
+### 🏢 Enterprise Features
+- [Enterprise README](enterprise/README)
+- [Scalability Features](ENTERPRISE_SCALABILITY)
+- [HTTP Client Pool](HTTP_CLIENT_POOL_COMPLETE)
+- [Build Guide](ENTERPRISE_BUILD_GUIDE)
+- [Implementation Status](ENTERPRISE_IMPLEMENTATION_STATUS)
+- [Final Report](ENTERPRISE_FINAL_REPORT)
+- [Integration Analysis](reports/INTEGRATION_ANALYSIS)
+- [Enterprise Strategy](performance/ENTERPRISE_SCALABILITY_STRATEGY)
+
+---
+
+### ✅ Qualitätssicherung
+- [Quality Assurance](quality_assurance)
+
+---
+
+### 🧮 Vektor & GNN
+- [Vektor-Operationen](vector_ops)
+- [GNN Embeddings](gnn_embeddings)
+- [HNSW Persistenz](hnsw_persistence)
+
+---
+
+### 🌍 Geo Features
+- [Geo 3D Games Acceleration](geo_acceleration_3d_games)
+- [Geo Execution Plan](geo_execution_plan_over_blob)
+- [Geo Feature Tiering](geo_feature_tiering)
+- [Geo Research Report MVP](research_postgis_opensearch_h3s2_mvp)
+
+---
+
+### 🛡️ Sicherheit & Governance
+- [Security Overview](security/overview)
+- [RBAC & Authorization](rbac_authorization)
+- [RBAC](RBAC)
+- [Policies (MVP)](security/policies)
+
+#### Authentication
+- [JWT](auth/jwt)
+- [Benutzerverwaltung](guides/guides_user_management)
+
+#### Schlüsselverwaltung
+- [Key Management](security/key_management)
+
+#### Verschlüsselung
+- [Verschlüsselungsstrategie](encryption_strategy)
+- [Verschlüsselungsdeployment](encryption_deployment)
+- [Spaltenverschlüsselung](column_encryption)
+- [Encryption Next Steps](encryption_next_steps)
+- [Multi-Party Encryption](multi_party_encryption)
+- [Key Rotation Strategy](key_rotation_strategy)
+- [Security Encryption Gap Analysis](security_encryption_gap_analysis)
+
+#### TLS & Certificates
+- [TLS Setup](TLS_SETUP)
+- [Certificate Pinning](CERTIFICATE_PINNING)
+
+#### PKI & Signatures
+- [PKI Integration](pki_integration_architecture)
+- [PKI Signatures](pki_signatures)
+- [PKI RSA Integration](security/pki_rsa_integration)
+- [eIDAS Qualified Signatures](eidas_qualified_signatures)
+
+#### PII Detection
+- [PII-Detection](security/pii_detection)
+- [PII-Detection Engines](pii_detection_engines)
+- [PII Engine Signing](pii_engine_signing)
+- [PII API](pii_api)
+
+#### Vault & HSM
+- [Vault](VAULT)
+- [HSM Integration](hsm_integration)
+
+#### Audit & Compliance
+- [Audit Logging](AUDIT_LOGGING)
+- [Audit & Retention](security/audit_and_retention)
+- [Compliance Audit](compliance_audit)
+- [Compliance](compliance)
+- [Extended Compliance Features](EXTENDED_COMPLIANCE_FEATURES)
+- [Governance-Strategie](compliance_governance_strategy)
+- [Compliance-Integration](compliance_integration)
+- [Governance Usage](governance_usage)
+- [Security/Compliance Review](security/security_compliance_review)
+
+#### Security Audits
+- [Threat Model](security/threat_model)
+- [Security Hardening Guide](security_hardening_guide)
+- [Security Audit Checklist](security_audit_checklist)
+- [Security Audit Report](security_audit_report)
+- [Security Implementation](SECURITY_IMPLEMENTATION_SUMMARY)
+
+#### Gap Analysis
+- [Competitive Gap Analysis](competitive_gap_analysis)
+
+---
+
+### 🚀 Deployment & Betrieb
+- [Deployment](deployment)
+
+#### Docker
+- [Docker Build](DOCKER_BUILD)
+- [Docker Status](DOCKER_STATUS)
+- [QNAP Deployment](QNAP_DEPLOYMENT)
+
+#### Observability
+- [Tracing](tracing)
+- [Prometheus Metrics](observability/prometheus_metrics)
+- [Metrics](observability/metrics)
+
+#### Change Data Capture
+- [Change Data Capture](change_data_capture)
+- [CDC](cdc)
+
+#### Operations
+- [Operations Runbook](operations_runbook)
+- [Infrastructure Roadmap](infrastructure_roadmap)
+- [Horizontal Scaling](horizontal_scaling_implementation_strategy)
+
+---
+
+### 💻 Entwicklung
+- [Development README](development/README)
+- [Code Quality Pipeline](code_quality)
+- [Developers Guide](development/developers)
+- [Cost Models](development/cost-models)
+- [Todo Liste](development/todo)
+- [Tool Todo](development/tool_todo)
+- [Core Feature Todo](development/core_feature_todo)
+- [Priorities](development/priorities)
+- [Implementation Status](development/implementation_status)
+- [Roadmap](development/roadmap)
+- [Future Work](development/future_work)
+- [Next Steps Analysis](development/NEXT_STEPS_ANALYSIS)
+- [AQL LET Implementation](development/aql_let_implementation_guide)
+- [Development Audit](DEVELOPMENT_AUDIT)
+- [Sprint Summary (2025-11-17)](development/sprint_summary_2025-11-17)
+- [WAL Archiving](development/wal-archiving)
+- [Search Gap Analysis](development/search_gap_analysis)
+- [Source Documentation Plan](development/src_documentation_plan)
+
+#### API Implementations
+- [Audit API](development/audit_api_implementation)
+- [SAGA API](development/saga_api_implementation)
+- [Code Audit Mockups/Stubs](development/code_audit_mockups_stubs)
+
+#### Changefeed
+- [Changefeed README](development/changefeed/README)
+- [Changefeed CMake Patch](development/changefeed/changefeed_cmake_patch)
+- [Changefeed OpenAPI](development/changefeed/changefeed_openapi)
+- [Changefeed OpenAPI Auth](development/changefeed/changefeed_openapi_auth)
+- [Changefeed SSE Examples](development/changefeed/changefeed_sse_examples)
+- [Changefeed Test Harness](development/changefeed/changefeed_test_harness)
+- [Changefeed Tests](development/changefeed/changefeed_tests)
+
+#### Security Development
+- [Security README](development/security/README)
+- [Content ZSTD HKDF](development/security/content_zstd_hkdf)
+- [PKI-eIDAS](development/pki-eidas)
+
+#### Development Overviews
+- [Overview README](development/overviews/README)
+- [Consolidated Development Overview](development/overviews/consolidated_development_overview)
+- [Feature Status](development/overviews/feature_status_changefeed_encryption)
+- [Verification by Area](development/overviews/verification_by_area)
+
+---
+
+### 📄 Publikation & Ablage
+- [Publishing](publishing)
+
+---
+
+### 🔧 Admin-Tools
+- [Admin Guide](admin_tools_admin_guide)
+- [User Guide](admin_tools_user_guide)
+- [Feature Matrix](admin_tools_feature_matrix)
+- [Suche/Sortierung/Filter](admin_tools_search_sort_filter)
+- [Demo-Script](admin_tools_demo_script)
+
+---
+
+### 🔌 APIs
+- [OpenAPI & Endpunkte](apis/openapi)
+- [ContentFS API](apis/contentfs_api)
+- [Hybrid Search API](apis/hybrid_search_api)
+
+---
+
+### 📚 Client SDKs
+- [JavaScript SDK](clients/javascript_sdk_quickstart)
+- [Python SDK](clients/python_sdk_quickstart)
+- [Rust SDK](clients/rust_sdk_quickstart)
+
+---
+
+### 📊 Implementierungs-Zusammenfassungen
+- [ThemisDB Implementation](THEMIS_IMPLEMENTATION_SUMMARY)
+- [Database Capabilities Roadmap](DATABASE_CAPABILITIES_ROADMAP)
+- [Release Scope Core](release_scope_core)
+
+---
+
+### 📅 Planung & Reports
+- [Phase 1.5 Completion Report](PHASE_1.5_COMPLETION_REPORT)
+- [Phase 2 Plan](PHASE_2_PLAN)
+- [Phase 3 Plan](PHASE_3_PLAN)
+- [Phase 4 Plan](PHASE_4_PLAN)
+- [Sprint A Plan](sprint_a_plan)
+
+---
+
+### 📖 Dokumentation
+- [Dokumentations-Inventar](_inventory)
+- [Documentation Summary](DOCUMENTATION_SUMMARY)
+- [Documentation TODO](DOCUMENTATION_TODO)
+- [Documentation Gap Analysis](DOCUMENTATION_GAP_ANALYSIS)
+- [Documentation Consolidation](DOCUMENTATION_CONSOLIDATION_PLAN)
+- [Documentation Final Status](DOCUMENTATION_FINAL_STATUS)
+- [Documentation Phase 3](DOCUMENTATION_PHASE3_REPORT)
+- [Documentation Cleanup Validation](DOCUMENTATION_CLEANUP_VALIDATION_REPORT)
+
+---
+
+### 📝 Release Notes
+- [AQL Fulltext](RELEASE_NOTES_AQL_FULLTEXT)
+- [Temporal Aggregation (2025-11-11)](release_notes/2025-11-11-temporal-aggregation)
+
+---
+
+### 📖 Styleguide & Glossar
+- [Styleguide](styleguide)
+- [Glossar](glossary)
+
+---
+
+### 🗺️ Roadmap & Changelog
+- [Roadmap](roadmap)
+- [Changelog](changelog)
+
+---
+
+### 💾 Source Code Documentation
+- [Source Root README](src/root_README)
+- [Source Documentation](src/README)
+
+#### Main Programs
+- [Main](src/main.cpp)
+- [Main (Detailed)](src/main.cpp/main.cpp)
+- [Main Server](src/main_server.cpp)
+- [Main Server (Detailed)](src/main_server.cpp/main_server.cpp)
+- [Demo Encryption](src/demo_encryption.cpp)
+- [Demo Encryption (Detailed)](src/demo_encryption.cpp/demo_encryption.cpp)
+
+#### Source Code Module
+- [API](src/api/README)
+- [Authentication](src/auth/README)
+- [Cache](src/cache/README)
+- [CDC](src/cdc/README)
+- [Content](src/content/README)
+- [Geo](src/geo/README)
+- [Governance](src/governance/README)
+- [Index](src/index/README)
+- [LLM](src/llm/README)
+- [Query](src/query/README)
+- [Security](src/security/README)
+- [Server](src/server/README)
+- [Storage](src/storage/README)
+- [Time Series](src/timeseries/README)
+- [Transaction](src/transaction/README)
+- [Utils](src/utils/README)
+
+---
+
+### 🗄️ Archive
+- [Archive README](archive/README)
+- [CDC Legacy](archive/cdc_legacy)
+- [Geo Research Report MVP](archive/geo_research_report_mvp)
+- [Path Constraints Concept](archive/path_constraints_concept)
+- [Release Scope Core Draft](archive/release_scope_core_draft)
+
+---
+
+### 🤝 Community & Support
+- [GitHub Repository](https://github.com/makr-code/ThemisDB)
+- [Contributing](CONTRIBUTING)
+- [Security Policy](SECURITY)
+
+---
+
+**Vollständige Dokumentation:** [https://makr-code.github.io/ThemisDB/](https://makr-code.github.io/ThemisDB/)
