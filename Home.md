@@ -6,8 +6,8 @@
 
 This page is now language-neutral. Please choose your language:
 
-- 🇩🇪 Deutsch (primär): [de/Home.md](de/Home)
-- 🇬🇧 English: [en/Home.md](en/Home)
+- 🇩🇪 Deutsch (primär): [docs/de/Home.md](de/Home)
+- 🇬🇧 English: [docs/en/Home.md](en/Home)
 
 > [!NOTE]
 > German docs are authoritative; translations may lag.
