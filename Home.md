@@ -9,6 +9,8 @@
 [](ROADMAP.md)
 [](ROADMAP.md)
 [](CONTRIBUTING.md)
+[](docs/en/badges/loc.md)
+[](docs/en/badges/loc.md)
 
 [[📚 Documentation|Home]] · [[🚀 Quick Start|QUICKSTART]] · [[🛠️ Setup|SETUP]] · [[⚠️ Status|ROADMAP]] · [[🔎 Audit Hub|AUDIT]] · [[🆘 Support|SUPPORT]] · [[Release Notes|CHANGELOG]]
 
