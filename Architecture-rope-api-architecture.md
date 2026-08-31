@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-rope-api-architecture | source: docs/architecture/rope_api_architecture.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # RoPE REST API Architecture
 
 ```
@@ -209,3 +210,8 @@ Key Design Patterns
 5. Timing Pattern
    Measure operation duration for performance monitoring
 ```
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

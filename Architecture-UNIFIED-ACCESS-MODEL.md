@@ -1,9 +1,10 @@
+<!-- wiki-page: Architecture-UNIFIED-ACCESS-MODEL | source: docs/architecture/UNIFIED_ACCESS_MODEL.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Unified Access Model Architecture
 
 **Version:** 1.0  
 **Status:** Frozen (v1.x)  
 **Validated:** 2026-08-03  
-**Links:** [[`CACHE_STORAGE_INTEGRATION.md`|CACHE-STORAGE-INTEGRATION]] · [[`src/access_model/`|README]] · [[`include/access_model/`|README]]
+**Links:** [[`CACHE_STORAGE_INTEGRATION.md`|Architecture-CACHE-STORAGE-INTEGRATION]] · [`src/access_model/`](https://github.com/makr-code/ThemisDB/blob/develop/src/access_model/README.md) · [`include/access_model/`](https://github.com/makr-code/ThemisDB/blob/develop/include/access_model/README.md)
 
 ---
 
@@ -334,11 +335,11 @@ Every access-model operation is logged:
 
 ## 10. See Also
 
-- [[`CACHE_STORAGE_INTEGRATION.md`|CACHE-STORAGE-INTEGRATION]] — Integration patterns
-- [[`src/access_model/ROADMAP.md`|ROADMAP]] — Implementation roadmap
-- [[`src/cache/ROADMAP.md`|ROADMAP]] — Cache module roadmap
-- [[`src/storage/ROADMAP.md`|ROADMAP]] — Storage module roadmap
-- [[`include/access_model/`|README]] — Public API headers
+- [[`CACHE_STORAGE_INTEGRATION.md`|Architecture-CACHE-STORAGE-INTEGRATION]] — Integration patterns
+- [[`src/access_model/ROADMAP.md`|Module-access-model-Roadmap]] — Implementation roadmap
+- [[`src/cache/ROADMAP.md`|Module-cache-Roadmap]] — Cache module roadmap
+- [[`src/storage/ROADMAP.md`|Module-storage-Roadmap]] — Storage module roadmap
+- [`include/access_model/`](https://github.com/makr-code/ThemisDB/blob/develop/include/access_model/README.md) — Public API headers
 
 ---
 
@@ -347,3 +348,8 @@ Every access-model operation is logged:
 | Version | Date | Author | Change |
 |---------|------|--------|--------|
 | 1.0 | 2026-08-03 | Copilot | Initial frozen specification |
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

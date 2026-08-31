@@ -1,14 +1,12 @@
+<!-- wiki-page: Architecture-transaction-coordinators | source: docs/architecture/transaction_coordinators.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Transaction Coordinators — Architecture Reference
-
-<!-- Status: current | Issue: #5372 | Target: Q3 2026 (v2.0.0) -->
-<!-- SOT: docs/architecture/transaction_coordinators.md -->
 
 ## 1. Overview
 
 ThemisDB provides three concrete transaction coordinator classes, all implementing the
 `IRecoverableTwoPhaseCoordinator` recovery contract while exposing coordinator-specific APIs.
 `ITransactionCoordinator` remains the documented unification target for migration planning
-([[`docs/ITRANSACTION_COORDINATOR.md`|ITRANSACTION-COORDINATOR]]).
+([`docs/ITRANSACTION_COORDINATOR.md`](https://github.com/makr-code/ThemisDB/blob/develop/docs/ITRANSACTION_COORDINATOR.md)).
 
 | Class | Header | Namespace | Primary Protocol |
 |---|---|---|---|
@@ -19,7 +17,7 @@ ThemisDB provides three concrete transaction coordinator classes, all implementi
 All three classes inherit from `themis::transaction::IRecoverableTwoPhaseCoordinator`, which
 in turn inherits from `themis::transaction::IInDoubtRecoveryCoordinator`.  The proposed
 `ITransactionCoordinator` unification contract is documented at
-[[`docs/ITRANSACTION_COORDINATOR.md`|ITRANSACTION-COORDINATOR]].
+[`docs/ITRANSACTION_COORDINATOR.md`](https://github.com/makr-code/ThemisDB/blob/develop/docs/ITRANSACTION_COORDINATOR.md).
 
 > **Audit Note (CC-5):** Historically these coordinators evolved independently.  As of
 > issue #5372 (v2.0.0), they share the `IRecoverableTwoPhaseCoordinator` recovery contract.
@@ -389,7 +387,7 @@ enabling cross-coordinator recovery.  The planned migration steps are:
    the unified schema.
 3. Swap each coordinator's WAL backend to `UnifiedTransactionWAL` in a single release.
 
-See [[ROADMAP.md|ROADMAP]] (section "Distributed Transactions — v3.0.0") for the
+See [ROADMAP.md](https://github.com/makr-code/ThemisDB/blob/develop/ROADMAP.md) (section "Distributed Transactions — v3.0.0") for the
 current target date and acceptance criteria.
 
 ---
@@ -398,7 +396,7 @@ current target date and acceptance criteria.
 
 | Document | Content |
 |---|---|
-| [[`docs/ITRANSACTION_COORDINATOR.md`|ITRANSACTION-COORDINATOR]] | Full `ITransactionCoordinator` interface reference, type definitions, and migration phases |
+| [`docs/ITRANSACTION_COORDINATOR.md`](https://github.com/makr-code/ThemisDB/blob/develop/docs/ITRANSACTION_COORDINATOR.md) | Full `ITransactionCoordinator` interface reference, type definitions, and migration phases |
 | [`include/transaction/transaction_coordinator.h`](../../include/transaction/transaction_coordinator.h) | Canonical interface header |
 | [`include/sharding/wal_logging_helper.h`](../../include/sharding/wal_logging_helper.h) | Shared WAL-logging utility (`WALLoggingHelper` namespace) |
 | [`include/sharding/two_phase_commit_coordinator.h`](../../include/sharding/two_phase_commit_coordinator.h) | Standalone 2PC coordinator API |
@@ -407,3 +405,8 @@ current target date and acceptance criteria.
 | [`tests/transaction/test_itransaction_coordinator.cpp`](../../tests/transaction/test_itransaction_coordinator.cpp) | ITC-1..ITC-41: interface contract tests |
 | [`tests/transaction/test_transaction_distributed_2pc.cpp`](../../tests/transaction/test_transaction_distributed_2pc.cpp) | AC-1..AC-20: DistributedTransactionManager 2PC tests |
 | [`tests/transaction/test_cross_coordinator_wal_recovery.cpp`](../../tests/transaction/test_cross_coordinator_wal_recovery.cpp) | CWR-1..CWR-8: cross-coordinator WAL recovery contract tests |
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

@@ -1,7 +1,5 @@
+<!-- wiki-page: Architecture-wiki-secondary-index | source: docs/architecture/wiki_secondary_index.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # ADR: LLM Wiki Secondary Index — C++20 Hybrid Retrieval
-
-<!-- Status: accepted | validated: 2026-07-27 -->
-<!-- Links: include/llm/wiki_index_store.h · include/llm/wiki_chunk_splitter.h · include/llm/wiki_rag_source.h -->
 
 ## Context
 
@@ -81,3 +79,8 @@ $16^{12} \approx 2.8 \times 10^{14}$ distinct IDs before collision.
   level only when a RocksDB fixture is available.
 - `WikiRagSource::retrieveFromWiki` is a first-class `RAGStageHandler` and can
   be composed with other retrieve handlers without modifying `modular_rag_pipeline.h`.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

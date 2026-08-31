@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-P1-D01-ISSMPLUGIN-DESIGN-REVIEW | source: docs/architecture/P1_D01_ISSMPLUGIN_DESIGN_REVIEW.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # P1-D01: ISSMPlugin Interface — Design Review and Sign-Off
 
 **Status:** Awaiting Human Architect Approval  
@@ -231,3 +232,8 @@ Default: `enable_ssm_plugin = false` (safe fallback).
 - `include/llm/i_ssm_plugin.h` — Interface header
 - `include/llm/llm_plugin_interface.h` — Base class contract
 - `ai_working/P0_P1_P2_IMPLEMENTATION_STATUS.md` — Current status
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

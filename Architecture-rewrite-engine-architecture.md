@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-rewrite-engine-architecture | source: docs/architecture/rewrite_engine_architecture.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Rewrite Engine Architecture
 
 ## Status
@@ -605,3 +606,8 @@ Proceed with a minimal deterministic rewrite engine in `src/prompt_engineering/`
 4. post-generation AQL canonicalization.
 
 This provides immediate value with low architectural risk and aligns closely with ThemisDB's current roadmap around prompt hardening, validation, and structured AI workflows.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

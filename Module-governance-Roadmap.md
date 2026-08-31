@@ -1,9 +1,5 @@
+<!-- wiki-page: Module-governance-Roadmap | source: src/governance/ROADMAP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Governance Module Roadmap
-
-<!-- Status: [ ] open  [~] in progress  [x] done  [I] issue  [P] PR  [?] blocked  [!] unclear -->
-<!-- Status: current | validated: 2026-07-18 -->
-<!-- Validation Cycle: 2026-07-18 synchronization complete (Issue #5647) -->
-<!-- Links: README.md · ARCHITECTURE.md · FUTURE_ENHANCEMENTS.md -->
 
 ## Current Status
 
@@ -89,7 +85,7 @@ No breaking governance contract planned. Any contract-breaking change requires m
 
 This module is scoped to **Wave C — Security Production Validation** in the program-level wave model.
 Wave C begins only after Wave B exit criteria are met.
-See [[`../../ROADMAP.md`|ROADMAP]] for the full Wave A → B → C → D gate model and exit criteria.
+See [`../../ROADMAP.md`](https://github.com/makr-code/ThemisDB/blob/develop/ROADMAP.md) for the full Wave A → B → C → D gate model and exit criteria.
 
 ### Wave C Scope for `governance`
 - [ ] Governance: harden policy-gate completeness and integrity under concurrent and high-volume policy loads, and validate governance enforcement across all active editions (Target: Q4 2026)
@@ -104,3 +100,8 @@ See [[`../../ROADMAP.md`|ROADMAP]] for the full Wave A → B → C → D gate mo
 
 ### Dependencies on Later Waves
 - Wave D operability hardening depends on stable Wave C security controls.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-HTTP-SHUTDOWN-HARDENING | source: docs/architecture/HTTP_SHUTDOWN_HARDENING.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # HTTP Graceful Shutdown Hardening
 
 **Module:** `server` — `http_shutdown_manager.h` / `http_shutdown_manager.cpp`  
@@ -83,3 +84,8 @@ if (shutdown_mgr.forcedCount() > 0) {
 - `HttpServer::stop()` uses phased shutdown via `HttpShutdownManager`.
 - All 16 `HSH-01..HSH-16` integration tests pass.
 - No regression in existing HTTP server test suite.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

@@ -1,7 +1,5 @@
+<!-- wiki-page: Module-vector-search-Roadmap | source: src/vector_search/ROADMAP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Vector Search Module Roadmap
-
-<!-- Status: PRODUCTION_CANDIDATE | Phase 1-4 complete | validated: 2026-08-10 -->
-<!-- Links: README.md · ARCHITECTURE.md · FUTURE_ENHANCEMENTS.md -->
 
 ## Current Status
 
@@ -190,4 +188,9 @@ None expected. APIs designed for forward compatibility.
 This module is a **contributing module** in the program-level Wave A → B → C → D execution model.
 It must remain `release_critical`-green throughout all waves.
 
-See [[`../../ROADMAP.md`|ROADMAP]] for the full wave model and exit criteria.
+See [`../../ROADMAP.md`](https://github.com/makr-code/ThemisDB/blob/develop/ROADMAP.md) for the full wave model and exit criteria.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

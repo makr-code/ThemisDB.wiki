@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-wire-protocol | source: docs/architecture/wire-protocol.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # ThemisDB Wire Protocol Documentation
 
 **Version:** 1.0  
@@ -383,13 +384,18 @@ The complete Protocol Buffers definition is available at:
 
 ## See Also
 
-- [[Performance Tips|PERFORMANCE-TIPS]] - Connection pooling optimization
-- [[TLS Implementation|TLS-IMPLEMENTATION-VERIFICATION]] - TLS setup verification
-- [[Security Guide|SECURITY]] - Security best practices
-- [[API Documentation|README]] - Higher-level API reference
+- [Performance Tips](https://github.com/makr-code/ThemisDB/blob/develop/docs/architecture/knowledge-base/PERFORMANCE_TIPS.md) - Connection pooling optimization
+- [TLS Implementation](https://github.com/makr-code/ThemisDB/blob/develop/docs/TLS_IMPLEMENTATION_VERIFICATION.md) - TLS setup verification
+- [Security Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/SECURITY.md) - Security best practices
+- [[API Documentation|Architecture-README]] - Higher-level API reference
 
 ## References
 
 - Protocol Buffers: https://protobuf.dev/
 - TLS 1.3 RFC: https://tools.ietf.org/html/rfc8446
 - Boost.Asio SSL: https://www.boost.org/doc/libs/release/doc/html/boost_asio/reference/ssl__stream.html
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

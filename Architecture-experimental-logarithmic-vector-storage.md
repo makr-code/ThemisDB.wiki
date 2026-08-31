@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-experimental-logarithmic-vector-storage | source: docs/architecture/experimental-logarithmic-vector-storage.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Architekturvorschlag: Experimentelle logarithmische Zahlenrepräsentation für Vektor- und KI-nahe Workloads in ThemisDB
 
 ## Status
@@ -386,3 +387,8 @@ Aus heutiger Sicht ist die logarithmische Repräsentation für ThemisDB am vielv
 - numerisch kompakten KI-Hilfsoperatoren.
 
 Sie sollte **nicht** als allgemeines Standardformat für sämtliche numerischen Daten eingeführt werden, solange kein klarer wissenschaftlicher und benchmarkbasierter Nachweis für einen breiten Nutzen vorliegt.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

@@ -1,3 +1,4 @@
+<!-- wiki-page: Governance-PHASE-CLOSURE-POLICY | source: docs/governance/PHASE_CLOSURE_POLICY.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Phase Closure Enforcement Policy
 
 **Document:** Module Phase Lock-In and Regression Prevention  
@@ -64,14 +65,7 @@ This document defines the rules and enforcement mechanisms for locking in phase 
    - Sign-off stored in phase header comment in ROADMAP.md:
      ```markdown
      ## Phase X: <Phase Name>
-     <!-- PHASE_CLOSURE_SIGN_OFF:
-          Module: <name>
-          Phase: <N>
-          Approved By: <github-handle>
-          Approval Date: <YYYY-MM-DD>
-          Acceptance Criteria: <count> items, <test_count> tests (ratio: <X>%)
-          Merge Commit: <hash>
-     -->
+     
      ```
    - Sign-off cannot be automated; must be explicit PR review approval
 
@@ -336,3 +330,8 @@ When planning next release:
 - `RELEASE_PROMOTION_GATE_POLICY.md` — Module phase dependency gates
 - `PHASE_DEPENDENCY_GRAPH.md` — Cross-module prerequisites
 - `.github/workflows/11-governance_module-phase-gate.yml` — Phase closure gate implementation
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

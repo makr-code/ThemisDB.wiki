@@ -1,10 +1,5 @@
+<!-- wiki-page: Module-plugins-Roadmap | source: src/plugins/ROADMAP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Plugins Module Roadmap
-
-<!-- Status: [ ] open  [~] in progress  [x] done  [I] issue  [P] PR  [?] blocked  [!] unclear -->
-<!-- Status: current | validated: 2026-08-05 -->
-<!-- Links: README.md · ARCHITECTURE.md · FUTURE_ENHANCEMENTS.md -->
-<!-- Issue: #5660 — Module Development Status 2026-07-18 -->
-<!-- Evidence Summary: All Phase 1-6 items validated; focused tests (PLG-01..40) and release-gate benchmarks (GATE-PLG-01..04) in place -->
 
 ## Current Status
 
@@ -159,7 +154,7 @@ No breaking plugin contract planned. Any contract-breaking change requires migra
 
 This module is scoped to **Wave C — Security Production Validation** in the program-level wave model.
 Wave C begins only after Wave B exit criteria are met.
-See [[`../../ROADMAP.md`|ROADMAP]] for the full Wave A → B → C → D gate model and exit criteria.
+See [`../../ROADMAP.md`](https://github.com/makr-code/ThemisDB/blob/develop/ROADMAP.md) for the full Wave A → B → C → D gate model and exit criteria.
 
 ### Wave C Scope for `plugins`
 - [~] Plugins: enforce private/public plugin boundaries, edition/license validation, hash/SBOM checks, and fail-closed community builds (Target: Q4 2026)
@@ -180,3 +175,8 @@ See [[`../../ROADMAP.md`|ROADMAP]] for the full Wave A → B → C → D gate mo
 
 ### Dependencies on Later Waves
 - Wave D operability hardening depends on stable Wave C security controls.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

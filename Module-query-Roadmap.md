@@ -1,7 +1,5 @@
+<!-- wiki-page: Module-query-Roadmap | source: src/query/ROADMAP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 > **Roadmap-Hinweis:** Vage Bullets ohne Akzeptanzkriterien in Checkbox-Tasks ueberfuehren. Format: `- [ ] <Task> (Target: <Q/Jahr>)`.
-
-<!-- Status: [ ] open  [~] in progress  [x] done  [I] Issue  [P] PR  [?] blocked  [!] unclear -->
-<!-- Rollout Plan: ai_working/HYBRID_RETRIEVAL_ROLLOUT_PLAN.md §4 (Phase A–B), §7 (risk) -->
 
 # Query Module Roadmap
 
@@ -56,11 +54,11 @@ Production-ready multi-model query stack with parser, optimizer, execution, fede
     - ✅ Build verification: All dependencies resolved (fmt, boost, spdlog, etc.)
     - ✅ SLA validation: All 8 tests pass; performance targets confirmed met
     - ✅ Detailed results: PHASE_6B_SLA_VALIDATION_REPORT.md
-  - Full detailed roadmap: [[AQL_CONSOLIDATION_AUDIT_2026_06_18.md|AQL-CONSOLIDATION-AUDIT-2026-06-18]]
+  - Full detailed roadmap: [AQL_CONSOLIDATION_AUDIT_2026_06_18.md](https://github.com/makr-code/ThemisDB/blob/develop/src/query/AQL_CONSOLIDATION_AUDIT_2026_06_18.md)
 - [x] **AQL Mutations Language Extension** — Phase 1-5 Complete (v2.0.0, 2026-07-15)
   - INSERT, UPDATE, REPLACE, REMOVE, UPSERT statements implemented and tested
   - Transaction block integration (BEGIN...COMMIT) with atomic multi-statement batching
-  - Full detailed roadmap + delivery evidence: [[AQL_MUTATIONS_ROADMAP.md|AQL-MUTATIONS-ROADMAP]]
+  - Full detailed roadmap + delivery evidence: [AQL_MUTATIONS_ROADMAP.md](https://github.com/makr-code/ThemisDB/blob/develop/src/query/AQL_MUTATIONS_ROADMAP.md)
   - [x] Phase 1: Parser & Tokenizer Enhancement ✅ 2026-07-15
   - [x] Phase 2: Safety & Semantic Validation ✅ 2026-07-15
   - [x] Phase 3: Translation & Execution Plan ✅ 2026-07-15
@@ -68,7 +66,7 @@ Production-ready multi-model query stack with parser, optimizer, execution, fede
   - [x] Phase 5: Testing, Performance & Documentation ✅ 2026-07-15
   - Open: migration guide (Target: Q4 2026), security audit (Target: Q4 Week 1), production checklist final sign-off
 - [~] **AQL v2.0.0 Remaining Work** — Geospatial + FTS wiring (Target: Q3–Q4 2026)
-  - Full language roadmap: [[AQL_V2_0_0_COMPLETE_ROADMAP.md|AQL-V2-0-0-COMPLETE-ROADMAP]]
+  - Full language roadmap: [AQL_V2_0_0_COMPLETE_ROADMAP.md](https://github.com/makr-code/ThemisDB/blob/develop/src/query/AQL_V2_0_0_COMPLETE_ROADMAP.md)
   - [x] DDL (CREATE/DROP COLLECTION/INDEX/VIEW) — parser + executor + 32 tests delivered 2026-07-22
   - [x] Geospatial parser Phase 1 COMPLETE 2026-07-27: ST_* already work in FILTER/SORT/RETURN via qe_evalFunction; 26 tests in test_aql_st_predicates.cpp; Phase 2 (optimizer hints) next (Target: Q3 2026)
   - [~] FTS query enhancement (phrase/proximity queries; ≤100ms on 100K documents) (Target: Q3–Q4 2026)
@@ -273,6 +271,8 @@ Performance and scalability optimization with measurable, gated performance impr
 - [ ] Phase C gate: parallel optimization enabled after thread-safety gate passed (Target: Q3 2026+)
 
 ### Short-term (3-6 months)
+- [x] Replace `makeNotImplemented()`/stub-backed process-mining AQL gaps with context-backed trace, pattern-match, and ideal-comparison execution in `src/query/functions/process_mining_functions.cpp` (Target: Q4 2026) — delivered 2026-08-31
+- [x] Replace the three generic runtime-error paths in `src/query/functions/ethics_functions.cpp` (`ETHICS_GET_ARGUMENTS`, `ETHICS_FIND_SIMILAR_DILEMMAS`, `ETHICS_TRAVERSE_CHAIN`) with collection/graph/vector-backed execution over `FunctionContext` scanners (Target: Q4 2026) — delivered 2026-08-31
 - [x] **AQL Mutations** — INSERT/UPDATE/REPLACE/REMOVE/UPSERT for data manipulation (UPSERT/INSERT/UPDATE/REMOVE/REPLACE nodes already in include/query/aql_parser.h; DML in parse loop)
 - [ ] Harden optimizer decision quality under skewed statistics and changing workloads (Target: Q4 2026)
 - [ ] Expand federated query failure handling with deterministic partial-result policies (Target: Q4 2026)
@@ -325,7 +325,7 @@ Performance and scalability optimization with measurable, gated performance impr
 This module is a **contributing module** in the program-level Wave A → B → C → D execution model.
 It does not own a primary wave deliverable but must remain `release_critical`-green throughout all waves
 and must deliver Wave D operability improvements in Q1 2027.
-See [[`../../ROADMAP.md`|ROADMAP]] for the full wave model and exit criteria.
+See [`../../ROADMAP.md`](https://github.com/makr-code/ThemisDB/blob/develop/ROADMAP.md) for the full wave model and exit criteria.
 
 ### Wave D Contribution for `query`
 - [ ] Deliver or validate distributed tracing, high-cardinality stress coverage, exporter reliability, and operator remediation hints as applicable to this module (Target: Q1 2027)
@@ -341,3 +341,8 @@ See [[`../../ROADMAP.md`|ROADMAP]] for the full wave model and exit criteria.
 - [ ] This module's distributed/acceleration paths fail closed (Target: Q1 2027)
 - [ ] Benchmark-backed p95/p99 baselines exist on representative hardware (Target: Q1 2027)
 - [ ] Operator-critical paths have diagnostics, alerts, and runbooks (Target: Q1 2027)
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

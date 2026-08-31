@@ -1,8 +1,9 @@
+<!-- wiki-page: Architecture-CACHE-STORAGE-INTEGRATION | source: docs/architecture/CACHE_STORAGE_INTEGRATION.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Cache-Storage Integration Guide
 
 **Version:** 1.0  
 **Status:** Active  
-**Links:** [[`UNIFIED_ACCESS_MODEL.md`|UNIFIED-ACCESS-MODEL]] · [[`src/access_model/`|README]]
+**Links:** [[`UNIFIED_ACCESS_MODEL.md`|Architecture-UNIFIED-ACCESS-MODEL]] · [`src/access_model/`](https://github.com/makr-code/ThemisDB/blob/develop/src/access_model/README.md)
 
 ---
 
@@ -359,7 +360,12 @@ enable_detailed_tracing = false       # Disable detailed logs
 
 ## 8. See Also
 
-- [[`UNIFIED_ACCESS_MODEL.md`|UNIFIED-ACCESS-MODEL]] — Core concepts
-- [[`src/cache/ROADMAP.md`|ROADMAP]] — Cache roadmap
-- [[`src/storage/ROADMAP.md`|ROADMAP]] — Storage roadmap
-- [[`src/access_model/`|README]] — Implementation guide
+- [[`UNIFIED_ACCESS_MODEL.md`|Architecture-UNIFIED-ACCESS-MODEL]] — Core concepts
+- [[`src/cache/ROADMAP.md`|Module-cache-Roadmap]] — Cache roadmap
+- [[`src/storage/ROADMAP.md`|Module-storage-Roadmap]] — Storage roadmap
+- [`src/access_model/`](https://github.com/makr-code/ThemisDB/blob/develop/src/access_model/README.md) — Implementation guide
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

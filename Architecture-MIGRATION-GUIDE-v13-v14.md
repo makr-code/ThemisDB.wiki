@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-MIGRATION-GUIDE-v13-v14 | source: docs/architecture/MIGRATION_GUIDE_v13_v14.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # CMake v1.3.x → v1.4.0+ Migration Guide
 
 **Status**: Complete Migration Documentation  
@@ -127,7 +128,7 @@ cmake -S . -B build \
   -DTHEMIS_ENABLE_GRPC=ON
 ```
 
-See [[FEATURE_FLAGS_REFERENCE.md|FEATURE-FLAGS-REFERENCE]] for all 40+ flags.
+See [[FEATURE_FLAGS_REFERENCE.md|Architecture-FEATURE-FLAGS-REFERENCE]] for all 40+ flags.
 
 ---
 
@@ -520,8 +521,8 @@ ctest -C Release
 
 ## Next Steps
 
-1. **Read**: [[CMAKE_MODULAR_ARCHITECTURE.md|CMAKE-MODULAR-ARCHITECTURE]]
-2. **Learn**: [[FEATURE_FLAGS_REFERENCE.md|FEATURE-FLAGS-REFERENCE]]
+1. **Read**: [[CMAKE_MODULAR_ARCHITECTURE.md|Architecture-CMAKE-MODULAR-ARCHITECTURE]]
+2. **Learn**: [[FEATURE_FLAGS_REFERENCE.md|Architecture-FEATURE-FLAGS-REFERENCE]]
 3. **Try**: Use one of the new presets
 4. **Migrate**: Update your scripts (optional but recommended)
 
@@ -529,12 +530,17 @@ ctest -C Release
 
 ## Support
 
-- 📚 **Full Docs**: [[BUILD_WINDOWS.md|BUILD-WINDOWS]]
-- 🐧 **Linux Docs**: [[BUILD_LINUX.md|BUILD-LINUX]]
-- 🐳 **Docker Docs**: [[BUILD_DOCKER.md|BUILD-DOCKER]]
+- 📚 **Full Docs**: [BUILD_WINDOWS.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/build-guide/BUILD_WINDOWS.md)
+- 🐧 **Linux Docs**: [BUILD_LINUX.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/build-guide/BUILD_LINUX.md)
+- 🐳 **Docker Docs**: [BUILD_DOCKER.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/build-guide/BUILD_DOCKER.md)
 - 🐛 **Issues**: GitHub Issues
 - 💬 **Discussions**: GitHub Discussions
 
 ---
 
 **TL;DR**: Your old commands still work! Optionally use new presets for simplicity.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

@@ -1,8 +1,5 @@
+<!-- wiki-page: Module-search-Roadmap | source: src/search/ROADMAP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Search Module Roadmap
-
-<!-- Status: [ ] open  [~] in progress  [x] done  [I] issue  [P] PR  [?] blocked  [!] unclear -->
-<!-- Status: current | validated: 2026-08-17 | Wave B COMPLETE -->
-<!-- Links: README.md · ARCHITECTURE.md · FUTURE_ENHANCEMENTS.md -->
 
 ## Current Status
 
@@ -358,3 +355,8 @@ No breaking search contract planned. Any contract-breaking change requires migra
 - Full build/test run: Currently blocked by transitive dependency (librocksdb-dev); module structure and test registration verified as conformant to module testing policy (2026-08-06)
 - Test coverage depth: Audit report indicates focused test presence with unit tier classification; integration and wave-level coverage tracked separately in top-level test integration suite
 - Benchmark evidence: Performance expectations documented and benchmarks defined; release gate execution evidence pending Q3 2026 stabilization completion
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-PHASE3-QUERYENGINE-DI-ARCHITECTURE | source: docs/architecture/PHASE3_QUERYENGINE_DI_ARCHITECTURE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Phase 3: QueryEngine Refactoring - Breaking Circular Dependencies
 
 ## Overview
@@ -270,3 +271,8 @@ All interfaces are defined in `include/themis/base/interfaces/`:
   - PR #2: Generic Plugin System
   - PR #2.5: StorageEngine DI
 - Architecture Docs: `docs/architecture/dependency_injection.md`
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

@@ -1,9 +1,5 @@
+<!-- wiki-page: Module-gpu-Roadmap | source: src/gpu/ROADMAP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # GPU Module Roadmap
-
-<!-- Status: [ ] open  [~] in progress  [x] done  [I] issue  [P] PR  [?] blocked  [!] unclear -->
-<!-- Status: current | validated: 2026-08-17 -->
-<!-- Links: README.md · ARCHITECTURE.md · FUTURE_ENHANCEMENTS.md · PRODUCTION_REQUIREMENTS.md · PERFORMANCE_EXPECTATIONS.md · SECURITY.md -->
-<!-- Rollout Plan: ai_working/HYBRID_RETRIEVAL_ROLLOUT_PLAN.md §4 (Phase D), §7 (risk) -->
 
 ## Current Status
 
@@ -140,7 +136,7 @@ No breaking GPU contract planned. Any contract-breaking change requires migratio
 ## Program Execution Model — Wave Context
 
 This module is scoped to **Wave A — Runtime Reliability First** in the program-level wave model.
-See [[`../../ROADMAP.md`|ROADMAP]] for the full Wave A → B → C → D gate model and exit criteria.
+See [`../../ROADMAP.md`](https://github.com/makr-code/ThemisDB/blob/develop/ROADMAP.md) for the full Wave A → B → C → D gate model and exit criteria.
 
 ### Wave A Scope for `gpu`
 - [~] Gpu: reduce unchecked CUDA-call exposure, close RAII lifecycle gaps, enforce kernel timeouts, and guarantee clean CPU degradation on every GPU failure (Target: Q3–Q4 2026)
@@ -170,3 +166,8 @@ See [[`../../ROADMAP.md`|ROADMAP]] for the full Wave A → B → C → D gate mo
 - Wave B performance consolidation depends on Wave A gate closure.
 - Wave C security validation depends on stable Wave A runtime behavior.
 - Wave D operability hardening depends on all prior waves being gate-complete.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

@@ -1,3 +1,4 @@
+<!-- wiki-page: Governance-MATURITY-EVIDENCE-REGISTRY | source: docs/governance/MATURITY_EVIDENCE_REGISTRY.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # ThemisDB Maturity Evidence Registry
 
 **Document Type:** GA Gate Evidence Traceability Registry  
@@ -294,3 +295,8 @@ For Phase 2 automation, evidence registry will be exported as JSON:
 **Last Updated:** 2026-08-10  
 **Next Review:** 2026-08-17 (weekly refresh)  
 **Approval Signature:** Awaiting platform release review
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

@@ -1,3 +1,4 @@
+<!-- wiki-page: Governance-MERGE-GATE-STATUS-LIVE | source: docs/governance/MERGE_GATE_STATUS_LIVE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Merge Gate Status Dashboard (Live)
 
 **Last Updated:** 2026-08-10T19:30:00Z  
@@ -109,3 +110,8 @@
 
 **Next Update:** 2026-08-10 19:35 UTC  
 **Automation:** `.github/workflows/12-governance_*.yml`
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

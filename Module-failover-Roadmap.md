@@ -1,8 +1,5 @@
+<!-- wiki-page: Module-failover-Roadmap | source: src/failover/ROADMAP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Failover Module Roadmap
-
-<!-- Status: [ ] open  [~] in progress  [x] done  [I] issue  [P] PR  [?] blocked  [!] unclear -->
-<!-- Status: current | validated: 2026-07-29 -->
-<!-- Links: README.md · ARCHITECTURE.md · FUTURE_ENHANCEMENTS.md -->
 
 ## Current Status
 
@@ -127,7 +124,7 @@ No breaking failover contract planned. Any contract-breaking change requires mig
 This module is a **contributing module** in the program-level Wave A → B → C → D execution model.
 It does not own a primary wave deliverable but must remain `release_critical`-green throughout all waves
 and must deliver Wave D operability improvements in Q1 2027.
-See [[`../../ROADMAP.md`|ROADMAP]] for the full wave model and exit criteria.
+See [`../../ROADMAP.md`](https://github.com/makr-code/ThemisDB/blob/develop/ROADMAP.md) for the full wave model and exit criteria.
 
 ### Wave D Contribution for `failover`
 - [x] Deliver or validate distributed tracing, high-cardinality stress coverage, exporter reliability, and operator remediation hints as applicable to this module (Target: Q1 2027) — DELIVERED: `src/failover/WAVE_D_CLOSURE_EVIDENCE.md`; observability test: `tests/failover/test_failover_wave_d_observability.cpp`
@@ -143,3 +140,8 @@ See [[`../../ROADMAP.md`|ROADMAP]] for the full wave model and exit criteria.
 - [x] This module's distributed/acceleration paths fail closed (Target: Q1 2027) — VERIFIED: fencing fail-closed (FO-IMPL-003), quorum-log fail-closed (FO-IMPL-004), topology versioning (FO-IMPL-006)
 - [x] Benchmark-backed p95/p99 baselines exist on representative hardware (Target: Q1 2027) — DELIVERED: `benchmarks/failover/bench_failover_wave_b_gates.cpp` (FWB-01..08)
 - [x] Operator-critical paths have diagnostics, alerts, and runbooks (Target: Q1 2027) — DELIVERED: 3 runbooks in `docs/operability/`
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

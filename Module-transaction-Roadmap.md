@@ -1,6 +1,5 @@
+<!-- wiki-page: Module-transaction-Roadmap | source: src/transaction/ROADMAP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 > **Roadmap-Hinweis:** Vage Bullets ohne Akzeptanzkriterien in Checkbox-Tasks ueberfuehren. Format: `- [ ] <Task> (Target: <Q/Jahr>)`.
-
-<!-- Status: [ ] open  [~] in progress  [x] done  [I] Issue  [P] PR  [?] blocked  [!] unclear -->
 
 # Transaction Module Roadmap
 
@@ -263,17 +262,7 @@ cmake --build --preset community-release --target bench_transaction_phase4
 ## Program Execution Model — Wave Context
 
 This module is scoped to **Wave A — Runtime Reliability First** in the program-level wave model.
-See [[`../../ROADMAP.md`|ROADMAP]] for the full Wave A → B → C → D gate model and exit criteria.
-
-<!-- EVIDENCE NOTE (Wave A):
-     Build evidence: test files present and registered in tests/transaction/CMakeLists.txt
-     for all Phases 1–3 and Wave A closure batch (83 total tests; bench_transaction_phase4.cpp
-     registered in benchmarks/transaction/CMakeLists.txt).
-     Hardware execution evidence: pending representative-hardware access (target Q4 2026).
-     Items with test files present + registered are marked [~] (in progress, awaiting CI
-     execution confirmation).  Items are only marked [x] when both file presence AND
-     execution evidence exist.
--->
+See [`../../ROADMAP.md`](https://github.com/makr-code/ThemisDB/blob/develop/ROADMAP.md) for the full Wave A → B → C → D gate model and exit criteria.
 
 ### Wave A Scope for `transaction`
 - [~] Transaction: test files for crash-recovery chaos validation, timeout determinism, SAGA retry-storm control, and Byzantine/cascading-failure validation implemented and registered in CMakeLists.txt; build/run verification pending representative-hardware CI access (Target: Q3–Q4 2026)
@@ -381,3 +370,8 @@ insecure fallback for dev/test environments.
 - [x] `make()` marked `[[nodiscard]]`
 - [x] `THEMIS_GRPC_CA_CERT`, `THEMIS_GRPC_CLIENT_CERT`, `THEMIS_GRPC_CLIENT_KEY` env vars read in `src/main.cpp`
 - [x] 2 new tests (MTLS-01, MTLS-02) in `tests/transaction/test_grpc_rpc_adapter.cpp`
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

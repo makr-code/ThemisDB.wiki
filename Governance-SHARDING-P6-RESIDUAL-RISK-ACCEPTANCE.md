@@ -1,8 +1,5 @@
+<!-- wiki-page: Governance-SHARDING-P6-RESIDUAL-RISK-ACCEPTANCE | source: docs/governance/SHARDING_P6_RESIDUAL_RISK_ACCEPTANCE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Sharding Phase 6 (P6) — Residual Risk Acceptance Statement
-
-<!-- Status: v1.0 complete | generated: 2026-08-01 -->
-<!-- Scope: Batch B acceptance (v2.4.0-rc1 → v2.4.0 GA) -->
-<!-- Gate: Release-critical sign-off (docs/governance/GA_PROMOTION_SIGN_OFF.md §2.2) -->
 
 ## Overview
 
@@ -111,3 +108,8 @@ formally evaluated, accepted, and approved by the platform release team.
 ---
 
 *Document generated 2026-08-01. Linked from `GA_PROMOTION_SIGN_OFF.md` as formal risk acceptance.*
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

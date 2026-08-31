@@ -1,7 +1,5 @@
+<!-- wiki-page: Architecture-ssm-hybrid-analysis | source: docs/architecture/ssm-hybrid-analysis.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # SSM / Hybrid-Transformer / Infini-attention — Architekturanalyse für ThemisDB
-
-<!-- Status: proposed | branch: copilot/themisdb-ssm-analysis -->
-<!-- Links: ssm-hybrid-rollout-plan.md · ../architecture/MODULE_ARCHITECTURE_INDEX.md -->
 
 **Dokument-Typ:** Technische Architekturanalyse (kein Marketingtext)
 **Scope:** ThemisDB LLM/Inference/Context/Retrieval-Stack — repository-spezifische
@@ -988,3 +986,8 @@ ThemisDB ist für diese Ära gut positioniert:
 
 Die identifizierten Gaps sind **präzise, begrenzt und mit minimalinvasiven
 Integrationspfaden adressierbar** — dies ist der Kernbefund dieser Analyse.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

@@ -1,9 +1,5 @@
+<!-- wiki-page: Module-acceleration-Roadmap | source: src/acceleration/ROADMAP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Acceleration Module Roadmap
-
-<!-- Status: [ ] open  [~] in progress  [x] done  [I] issue  [P] PR  [?] blocked  [!] unclear -->
-<!-- Status: current | validated: 2026-07-06 -->
-<!-- Links: README.md · ARCHITECTURE.md · FUTURE_ENHANCEMENTS.md -->
-<!-- Rollout Plan: ai_working/HYBRID_RETRIEVAL_ROLLOUT_PLAN.md §4 (Phase B–C), §7 (risk) -->
 
 ## Current Status
 
@@ -288,3 +284,8 @@ All major GPU acceleration backends are now fully implemented and integrated:
 ## Breaking Changes
 
 - No roadmap-level breaking change planned; any required contract break must be versioned and documented in changelog and migration notes before merge.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

@@ -1,3 +1,4 @@
+<!-- wiki-page: Governance-DISABLED-STUB-POLICY | source: docs/governance/DISABLED_STUB_POLICY.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Disabled-Stub-Policy für Benchmarks
 
 ## Zweck
@@ -78,3 +79,8 @@ python3 tools/check_disabled_stubs.py --repo-root /path/to/ThemisDB
 - `docs/ci-cd/perf_coverage_top10_audit.md` M09
 - `tools/perf_coverage_top10_audit.py` `_m09_disabled_stub_policy()`
 - `tools/perf_expectations_audit.py` `check_measure_9()`
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

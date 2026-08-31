@@ -1,11 +1,10 @@
+<!-- wiki-page: Module-access-model-Roadmap | source: src/access_model/ROADMAP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Access Model Module - Roadmap
 
 **Version:** 1.0.0  
 **Status:** ACTIVE (Phase 2-4 complete; Phase 5-6 implementation launched)  
 **Last Validated:** 2026-08-17  
 **Phase 5-6 Plan:** `ai_working/ACCESS_MODEL_PHASE_56_IMPLEMENTATION_PLAN.md`
-
-<!-- Status: [ ] open  [~] in progress  [x] done  [I] issue  [P] PR  [?] blocked  [!] unclear -->
 
 ---
 
@@ -162,16 +161,16 @@
 
 ## Links
 
-- Architecture: [[`docs/architecture/UNIFIED_ACCESS_MODEL.md`|UNIFIED-ACCESS-MODEL]]
-- Integration: [[`docs/architecture/CACHE_STORAGE_INTEGRATION.md`|CACHE-STORAGE-INTEGRATION]]
-- Cache: [[`src/cache/ROADMAP.md`|ROADMAP]]
-- Storage: [[`src/storage/ROADMAP.md`|ROADMAP]]
+- Architecture: [[`docs/architecture/UNIFIED_ACCESS_MODEL.md`|Architecture-UNIFIED-ACCESS-MODEL]]
+- Integration: [[`docs/architecture/CACHE_STORAGE_INTEGRATION.md`|Architecture-CACHE-STORAGE-INTEGRATION]]
+- Cache: [[`src/cache/ROADMAP.md`|Module-cache-Roadmap]]
+- Storage: [[`src/storage/ROADMAP.md`|Module-storage-Roadmap]]
 
 ## Program Execution Model — Wave Context
 
 This module is scoped to **Wave B — Performance Consolidation** in the program-level wave model.
 Wave B begins only after Wave A exit criteria are met.
-See [[`../../ROADMAP.md`|ROADMAP]] for the full Wave A → B → C → D gate model and exit criteria.
+See [`../../ROADMAP.md`](https://github.com/makr-code/ThemisDB/blob/develop/ROADMAP.md) for the full Wave A → B → C → D gate model and exit criteria.
 
 ### Wave B Scope for `access_model`
 - [x] Access Model: complete Phase 5–6 observability, concurrency/e2e tests, and benchmark closure for GATE-ACM-01..06 (COMPLETE 2026-08-17) ✅
@@ -187,3 +186,8 @@ See [[`../../ROADMAP.md`|ROADMAP]] for the full Wave A → B → C → D gate mo
 ### Dependencies on Later Waves
 - Wave C security validation depends on stable Wave B performance baselines.
 - Wave D operability hardening depends on all prior waves being gate-complete.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

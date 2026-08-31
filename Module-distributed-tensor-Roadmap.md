@@ -1,13 +1,7 @@
+<!-- wiki-page: Module-distributed-tensor-Roadmap | source: src/distributed_tensor/ROADMAP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Distributed Tensor Module Roadmap
 
-<!-- Status: [ ] open  [~] in progress  [x] done  [I] issue  [P] PR  [?] blocked  [!] unclear -->
-<!-- Status: current | validated: 2026-07-13 -->
-<!-- Links: README.md · ARCHITECTURE.md · FUTURE_ENHANCEMENTS.md -->
-<!-- Rollout Plan: ai_working/HYBRID_RETRIEVAL_ROLLOUT_PLAN.md §4 (Phases A–D) -->
-
 ## Current Status
-
-<!-- Status: current | validated: 2026-07-28 -->
 
 EPIC 3 distributed tensor contract ownership and core implementation are complete
 for sub-issues 3.1–3.7. Phase 3 runtime failure/degraded-mode semantics are
@@ -251,7 +245,7 @@ targets in CMakeLists.txt with explicit MODULE=epic3_distributed_tensor namespac
 This module is a **contributing module** in the program-level Wave A → B → C → D execution model.
 It does not own a primary wave deliverable but must remain `release_critical`-green throughout all waves
 and must deliver Wave D operability improvements in Q1 2027.
-See [[`../../ROADMAP.md`|ROADMAP]] for the full wave model and exit criteria.
+See [`../../ROADMAP.md`](https://github.com/makr-code/ThemisDB/blob/develop/ROADMAP.md) for the full wave model and exit criteria.
 
 ### Wave D Contribution for `distributed_tensor`
 - [ ] Deliver or validate distributed tracing, high-cardinality stress coverage, exporter reliability, and operator remediation hints as applicable to this module (Target: Q1 2027)
@@ -267,3 +261,8 @@ See [[`../../ROADMAP.md`|ROADMAP]] for the full wave model and exit criteria.
 - [ ] This module's distributed/acceleration paths fail closed (Target: Q1 2027)
 - [ ] Benchmark-backed p95/p99 baselines exist on representative hardware (Target: Q1 2027)
 - [ ] Operator-critical paths have diagnostics, alerts, and runbooks (Target: Q1 2027)
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

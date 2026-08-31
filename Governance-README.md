@@ -1,3 +1,4 @@
+<!-- wiki-page: Governance-README | source: docs/governance/README.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # governance
 
 Pfad: `docs/governance`
@@ -15,3 +16,8 @@ Dieser Ordner enthält Governance-Richtlinien und Compliance-Steuerungsdokumente
 - Für tieferliegende Teilbereiche existieren ggf. zusätzliche README- und Moduldokumente.
 
 _Aktualisiert am 2026-04-20._
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

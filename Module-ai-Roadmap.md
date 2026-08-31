@@ -1,8 +1,5 @@
+<!-- wiki-page: Module-ai-Roadmap | source: src/ai/ROADMAP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # AI Module Roadmap
-
-<!-- Status: [ ] open  [~] in progress  [x] done  [I] issue  [P] PR  [?] blocked  [!] unclear -->
-<!-- Status: current | validated: 2026-07-19 -->
-<!-- Links: README.md · ARCHITECTURE.md · FUTURE_ENHANCEMENTS.md -->
 
 ## Current Status
 
@@ -235,3 +232,8 @@ Production runtime exists for prompt validation, endpoint invocation, JSON mappi
 ## Breaking Changes
 
 No breaking API change planned. Any signature/semantic contract change requires explicit migration notes and changelog entry.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

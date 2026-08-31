@@ -1,3 +1,4 @@
+<!-- wiki-page: Governance-PR-VERSION-TARGETING | source: docs/governance/PR_VERSION_TARGETING.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # PR Version Targeting Governance
 
 > **Status:** Active  
@@ -25,7 +26,7 @@ Every PR **MUST** fill in the **"Target Version"** field in the PR template (`.g
 
 - The field is required for PR merge
 - The PR author selects from a list of active milestones (see §1.3)
-- The version must follow the format defined in [[VERSIONING.md|VERSIONING]]
+- The version must follow the format defined in [VERSIONING.md](https://github.com/makr-code/ThemisDB/blob/develop/VERSIONING.md)
 
 ### 1.2 Valid Version Formats
 
@@ -38,7 +39,7 @@ The target version must match one of these patterns:
 | Backlog | `[Unreleased]` | Work not yet assigned to a specific release |
 | Hotfix | `v2.4.1` | Critical patches to a stable release |
 
-See [[VERSIONING.md §1|VERSIONING]] for full SemVer rules.
+See [VERSIONING.md §1](https://github.com/makr-code/ThemisDB/blob/develop/VERSIONING.md) for full SemVer rules.
 
 ### 1.3 Active Milestones
 
@@ -93,13 +94,8 @@ The PR template (`.github/pull_request_template.md`) includes a dedicated sectio
 ```markdown
 ## Target Version (Required)
 
-<!-- Select the version this PR targets. Must be an existing GitHub milestone.
-     See docs/governance/PR_VERSION_TARGETING.md for guidance.
-     Valid formats: v2.4.0, v2.5.0-alpha1, v2.5.0-beta1, v2.4.0-rc1, [Unreleased] -->
-
 **Target Version:** (choose one: v2.4.0 | v2.4.1 | v2.5.0-alpha1 | v2.5.0-beta1 | v2.5.0-rc1 | [Unreleased])
 
-<!-- Briefly explain why this version was chosen -->
 ```
 
 ---
@@ -130,7 +126,7 @@ The PR template (`.github/pull_request_template.md`) includes a dedicated sectio
 **Planned Date:** 2026-09-30  
 **Focus:** New Query Optimization APIs, improved sharding performance  
 
-See [[ROADMAP.md - v2.5.0 Alpha Phase|ROADMAP]]
+See [ROADMAP.md - v2.5.0 Alpha Phase](https://github.com/makr-code/ThemisDB/blob/develop/ROADMAP.md)
 
 Breaking changes: none planned for alpha  
 Known limitations: GPU kernel batching not yet implemented
@@ -142,7 +138,7 @@ When a version is released or superseded:
 
 1. On GitHub, close the milestone
 2. Update `docs/governance/PR_VERSION_TARGETING.md` to remove it from the "Active Milestones" list
-3. If the version is released, add a note in [[RELEASE_STRATEGY.md|RELEASE-STRATEGY]] referencing the release date and tag
+3. If the version is released, add a note in [RELEASE_STRATEGY.md](https://github.com/makr-code/ThemisDB/blob/develop/RELEASE_STRATEGY.md) referencing the release date and tag
 
 ---
 
@@ -165,7 +161,7 @@ When a version is released or superseded:
   - Query optimization API for custom index selection (#1234)
   - New `QueryOptimizer::selectIndex()` method with performance hints
   ```
-- See [[VERSIONING.md §7|VERSIONING]] for full changelog format
+- See [VERSIONING.md §7](https://github.com/makr-code/ThemisDB/blob/develop/VERSIONING.md) for full changelog format
 
 ### 4.3 Version ↔ ROADMAP Sync
 
@@ -204,13 +200,13 @@ Before cutting a release tag:
 - [ ] Git tag is created with proper format (e.g., `v2.4.0`)
 - [ ] Release notes are published on GitHub Releases
 
-See [[RELEASE_STRATEGY.md|RELEASE-STRATEGY]] for full release procedures.
+See [RELEASE_STRATEGY.md](https://github.com/makr-code/ThemisDB/blob/develop/RELEASE_STRATEGY.md) for full release procedures.
 
 ---
 
 ## 6. Branch Governance Integration
 
-This policy works in conjunction with [[BRANCHING_STRATEGY.md|BRANCHING-STRATEGY]]:
+This policy works in conjunction with [BRANCHING_STRATEGY.md](https://github.com/makr-code/ThemisDB/blob/develop/BRANCHING_STRATEGY.md):
 
 | Branch | PR Target Version | Milestone | Use case |
 |--------|-------------------|-----------|----------|
@@ -245,12 +241,12 @@ A: The PR author proposes a version; the reviewer/maintainer validates it agains
 
 ## 8. Related Documents
 
-- [[VERSIONING.md|VERSIONING]] — SemVer policy and version format rules
-- [[RELEASE_STRATEGY.md|RELEASE-STRATEGY]] — Release process and branch model
-- [[BRANCHING_STRATEGY.md|BRANCHING-STRATEGY]] — Git workflow and branch naming
-- [[ROADMAP.md|ROADMAP]] — Planned features and milestones
-- [[FUTURE_ENHANCEMENTS.md|FUTURE-ENHANCEMENTS]] — Open enhancement backlog
-- [[CHANGELOG.md|CHANGELOG]] — Full release history
+- [VERSIONING.md](https://github.com/makr-code/ThemisDB/blob/develop/VERSIONING.md) — SemVer policy and version format rules
+- [RELEASE_STRATEGY.md](https://github.com/makr-code/ThemisDB/blob/develop/RELEASE_STRATEGY.md) — Release process and branch model
+- [BRANCHING_STRATEGY.md](https://github.com/makr-code/ThemisDB/blob/develop/BRANCHING_STRATEGY.md) — Git workflow and branch naming
+- [ROADMAP.md](https://github.com/makr-code/ThemisDB/blob/develop/ROADMAP.md) — Planned features and milestones
+- [FUTURE_ENHANCEMENTS.md](https://github.com/makr-code/ThemisDB/blob/develop/FUTURE_ENHANCEMENTS.md) — Open enhancement backlog
+- [CHANGELOG.md](https://github.com/makr-code/ThemisDB/blob/develop/CHANGELOG.md) — Full release history
 - `.github/pull_request_template.md` — PR template with version targeting field
 
 ---
@@ -258,3 +254,8 @@ A: The PR author proposes a version; the reviewer/maintainer validates it agains
 **Governance Status:** Active  
 **Last Reviewed:** 2026-08-18  
 **Next Review:** 2026-09-18 (or after first release using this policy)
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

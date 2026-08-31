@@ -1,3 +1,4 @@
+<!-- wiki-page: Governance-MATURITY-CLAIM-VERIFICATION-CHECKLIST | source: docs/governance/MATURITY_CLAIM_VERIFICATION_CHECKLIST.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Maturity Claim Verification Checklist
 
 **Document:** Release Notes Claim Validation  
@@ -226,3 +227,8 @@ python3 .github/scripts/verify_release_notes_claims.py \
 - **Phase Closure Policy:** `docs/governance/PHASE_CLOSURE_POLICY.md`
 - **Release Promotion Gate Policy:** `docs/governance/RELEASE_PROMOTION_GATE_POLICY.md`
 - **Gate Validation Results:** `ai_working/maturity-verification-report-*.json`
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-REFACTORING-SUMMARY | source: docs/architecture/REFACTORING_SUMMARY.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # ThemisDB v1.4.0 CMake Refactoring Summary
 
 **Status**: ✅ COMPLETE  
@@ -174,12 +175,12 @@ endif()
 
 | Document | Purpose | Status |
 |----------|---------|--------|
-| [[CMAKE_MODULAR_ARCHITECTURE.md|CMAKE-MODULAR-ARCHITECTURE]] | Architecture overview + migration | ✅ COMPREHENSIVE |
-| [[FEATURE_FLAGS_REFERENCE.md|FEATURE-FLAGS-REFERENCE]] | ALL 40+ flags documented | ✅ COMPREHENSIVE |
-| [[MIGRATION_GUIDE_v13_v14.md|MIGRATION-GUIDE-v13-v14]] | v1.3→v1.4 migration guide | ✅ COMPLETE |
-| [[BUILD_WINDOWS_NEW.md|BUILD-WINDOWS-NEW]] | Updated Windows guide | ✅ |
-| [[QUICK_START.md|QUICK-START]] | 5-minute quick start | ✅ |
-| [[INDEX.md|INDEX]] | Documentation index | ✅ |
+| [[CMAKE_MODULAR_ARCHITECTURE.md|Architecture-CMAKE-MODULAR-ARCHITECTURE]] | Architecture overview + migration | ✅ COMPREHENSIVE |
+| [[FEATURE_FLAGS_REFERENCE.md|Architecture-FEATURE-FLAGS-REFERENCE]] | ALL 40+ flags documented | ✅ COMPREHENSIVE |
+| [[MIGRATION_GUIDE_v13_v14.md|Architecture-MIGRATION-GUIDE-v13-v14]] | v1.3→v1.4 migration guide | ✅ COMPLETE |
+| [BUILD_WINDOWS_NEW.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/build-guide/BUILD_WINDOWS_NEW.md) | Updated Windows guide | ✅ |
+| [QUICK_START.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/build-guide/QUICK_START.md) | 5-minute quick start | ✅ |
+| [INDEX.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/build-guide/INDEX.md) | Documentation index | ✅ |
 
 ---
 
@@ -410,26 +411,26 @@ Root CMakeLists.txt (150 lines - clean orchestration)
 ## How to Use This Documentation
 
 ### For End Users
-Start here: [[QUICK_START.md|QUICK-START]]
+Start here: [QUICK_START.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/build-guide/QUICK_START.md)
 
-Then: [[BUILD_WINDOWS.md|BUILD-WINDOWS]] or [[BUILD_LINUX.md|BUILD-LINUX]]
+Then: [BUILD_WINDOWS.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/build-guide/BUILD_WINDOWS.md) or [BUILD_LINUX.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/build-guide/BUILD_LINUX.md)
 
 ### For Developers
-Start here: [[CMAKE_MODULAR_ARCHITECTURE.md|CMAKE-MODULAR-ARCHITECTURE]]
+Start here: [[CMAKE_MODULAR_ARCHITECTURE.md|Architecture-CMAKE-MODULAR-ARCHITECTURE]]
 
-Then: [[FEATURE_FLAGS_REFERENCE.md|FEATURE-FLAGS-REFERENCE]]
+Then: [[FEATURE_FLAGS_REFERENCE.md|Architecture-FEATURE-FLAGS-REFERENCE]]
 
 For new features: Create `cmake/Features/YourFeature.cmake`
 
 ### For DevOps/CI-CD
-Start here: [[MIGRATION_GUIDE_v13_v14.md|MIGRATION-GUIDE-v13-v14]]
+Start here: [[MIGRATION_GUIDE_v13_v14.md|Architecture-MIGRATION-GUIDE-v13-v14]]
 
-Then: [[BUILD_DOCKER.md|BUILD-DOCKER]]
+Then: [BUILD_DOCKER.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/build-guide/BUILD_DOCKER.md)
 
 ### For Maintainers
-All docs: [[INDEX.md|INDEX]]
+All docs: [INDEX.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/build-guide/INDEX.md)
 
-Architecture deep-dive: [[CMAKE_MODULAR_ARCHITECTURE.md|CMAKE-MODULAR-ARCHITECTURE]]
+Architecture deep-dive: [[CMAKE_MODULAR_ARCHITECTURE.md|Architecture-CMAKE-MODULAR-ARCHITECTURE]]
 
 ---
 
@@ -459,7 +460,7 @@ Architecture deep-dive: [[CMAKE_MODULAR_ARCHITECTURE.md|CMAKE-MODULAR-ARCHITECTU
 
 ## Questions?
 
-- 📚 **Documentation**: See [[INDEX.md|INDEX]]
+- 📚 **Documentation**: See [INDEX.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/build-guide/INDEX.md)
 - 🐛 **Bugs**: GitHub Issues
 - 💬 **Questions**: GitHub Discussions
 - 📖 **Full Docs**: https://themisdb.readthedocs.io/
@@ -469,3 +470,8 @@ Architecture deep-dive: [[CMAKE_MODULAR_ARCHITECTURE.md|CMAKE-MODULAR-ARCHITECTU
 **Status**: ✅ COMPLETE  
 **Date**: 2026-01-07  
 **Next**: Fix C++ compilation errors, validate builds
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

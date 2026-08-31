@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-llm-wiki-mvp-adr | source: docs/architecture/llm_wiki_mvp_adr.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # ADR: LLM Wiki MVP for ThemisDB
 
 ## Status
@@ -61,3 +62,8 @@ This keeps a clear migration path to Option B/C by preserving a provider abstrac
 - No hard dependency on cloud services.
 - Works for local/offline environments by default.
 - Optional provider-based expansion supports enterprise/hyperscaler/cloud scenarios without changing query API shape.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

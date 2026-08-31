@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-README | source: docs/architecture/README.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # architecture
 
 Pfad: `docs/architecture`
@@ -13,3 +14,8 @@ Dieser Ordner enthält 0 Unterordner und 18 Dateien und bildet einen abgegrenzte
 - Für tieferliegende Teilbereiche existieren ggf. zusätzliche README- und Moduldokumente.
 
 _Automatisch erzeugt/aktualisiert am 2026-04-17._
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

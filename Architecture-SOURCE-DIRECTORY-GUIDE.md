@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-SOURCE-DIRECTORY-GUIDE | source: docs/architecture/SOURCE_DIRECTORY_GUIDE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # ThemisDB Source Code Directory Guide
 
 **Version:** 1.8.0-rc1  
@@ -71,7 +72,7 @@ The ThemisDB source code is organized into functionally-cohesive modules that re
 **Feature Flags:** None (always compiled)
 
 **Documentation:**
-- [[Utilities README|README]]
+- [Utilities README](https://github.com/makr-code/ThemisDB/blob/develop/src/utils/README.md)
 
 **Example Usage:**
 ```cpp
@@ -135,8 +136,8 @@ server.start();
 - Various blob storage backends may have feature flags
 
 **Documentation:**
-- [[Storage README|README]]
-- [[BaseEntity Principle|BASEENTITY-PRINCIPLE]]
+- [Storage README](https://github.com/makr-code/ThemisDB/blob/develop/src/storage/README.md)
+- [BaseEntity Principle](https://github.com/makr-code/ThemisDB/blob/develop/BASEENTITY_PRINCIPLE.md)
 - [Storage Architecture](../../docs/architecture/)
 
 **Example Usage:**
@@ -165,8 +166,8 @@ engine.put(key, entity.serialize());
 **Feature Flags:** None (core feature)
 
 **Documentation:**
-- [[Cache README|README]]
-- [[Semantic Cache Documentation|semantic-cache]]
+- [Cache README](https://github.com/makr-code/ThemisDB/blob/develop/src/cache/README.md)
+- [Semantic Cache Documentation](https://github.com/makr-code/ThemisDB/blob/develop/docs/semantic_cache.md)
 
 **Example Usage:**
 ```cpp
@@ -197,7 +198,7 @@ if (!result) {
 **Feature Flags:** None (core feature)
 
 **Documentation:**
-- [[Transaction README|README]]
+- [Transaction README](https://github.com/makr-code/ThemisDB/blob/develop/src/transaction/README.md)
 - [SAGA Pattern Documentation](../../docs/saga/)
 
 **Example Usage:**
@@ -260,8 +261,8 @@ repl.replicate(data, target_nodes);
 **Feature Flags:** None (core feature)
 
 **Documentation:**
-- [[Query README|README]]
-- [[AQL Reference|LORA-AQL-REFERENCE]]
+- [Query README](https://github.com/makr-code/ThemisDB/blob/develop/src/query/README.md)
+- [AQL Reference](https://github.com/makr-code/ThemisDB/blob/develop/LORA_AQL_REFERENCE.md)
 - [Query Engine Documentation](../../docs/query/)
 
 **Example Usage:**
@@ -323,7 +324,7 @@ auto suggested_query = handler.suggest_query("find all users over 21");
 - `THEMIS_ENABLE_LLM` - For LLM-related analytics
 
 **Documentation:**
-- [[Analytics Guide|analytics]]
+- [Analytics Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/features/analytics.md)
 
 **Example Usage:**
 ```cpp
@@ -359,9 +360,9 @@ auto stats = engine.aggregate(dataset, dimensions);
 - `THEMIS_ENABLE_RABITQ` - RaBitQ quantization
 
 **Documentation:**
-- [[Index README|README]]
-- [[Vector Index Documentation|vector]]
-- [[Graph Index Documentation|graph]]
+- [Index README](https://github.com/makr-code/ThemisDB/blob/develop/src/index/README.md)
+- [Vector Index Documentation](https://github.com/makr-code/ThemisDB/blob/develop/docs/indexes/vector.md)
+- [Graph Index Documentation](https://github.com/makr-code/ThemisDB/blob/develop/docs/indexes/graph.md)
 
 **Example Usage:**
 ```cpp
@@ -427,9 +428,9 @@ auto results = search.query(text_query, vector_query, graph_constraints);
 - `THEMIS_ENABLE_WEBSOCKET` - WebSocket support
 
 **Documentation:**
-- [[Server README|README]]
+- [Server README](https://github.com/makr-code/ThemisDB/blob/develop/src/server/README.md)
 - [HTTP API Documentation](../../docs/api/)
-- [[API Reference|API-REFERENCE]]
+- [[API Reference|API-Reference]]
 
 **Example Usage:**
 ```cpp
@@ -459,8 +460,8 @@ server.start();
 - `THEMIS_ENABLE_GRAPHQL` - GraphQL API (ON by default)
 
 **Documentation:**
-- [[API README|README]]
-- [[GraphQL Schema|graphql-schema]]
+- [API README](https://github.com/makr-code/ThemisDB/blob/develop/src/api/README.md)
+- [GraphQL Schema](https://github.com/makr-code/ThemisDB/blob/develop/docs/api/graphql_schema.md)
 
 **Example Usage:**
 ```cpp
@@ -494,9 +495,9 @@ auto result = engine.execute(graphql_query);
 - `THEMIS_ENABLE_HSM_REAL` - Real HSM provider (vs. mock)
 
 **Documentation:**
-- [[Security README|README]]
+- [Security README](https://github.com/makr-code/ThemisDB/blob/develop/src/security/README.md)
 - [Security Documentation](../../docs/security/)
-- [[SECURITY.md|SECURITY]]
+- [SECURITY.md](https://github.com/makr-code/ThemisDB/blob/develop/SECURITY.md)
 
 **Example Usage:**
 ```cpp
@@ -524,9 +525,9 @@ auto decrypted = enc.decrypt(encrypted);
 - `THEMIS_ENABLE_KERBEROS` - Kerberos/GSSAPI support
 
 **Documentation:**
-- [[Auth README|README]]
-- [[Authentication Guide|authentication]]
-- [[Kerberos Implementation|KERBEROS-IMPLEMENTATION-SUMMARY]]
+- [Auth README](https://github.com/makr-code/ThemisDB/blob/develop/src/auth/README.md)
+- [Authentication Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/security/authentication.md)
+- [Kerberos Implementation](https://github.com/makr-code/ThemisDB/blob/develop/docs/ARCHIVED/implementation-summaries/KERBEROS_IMPLEMENTATION_SUMMARY.md)
 
 **Example Usage:**
 ```cpp
@@ -553,7 +554,7 @@ if (validator.validate(token)) {
 **Feature Flags:** None (enterprise feature)
 
 **Documentation:**
-- [[Governance README|README]]
+- [Governance README](https://github.com/makr-code/ThemisDB/blob/develop/src/governance/README.md)
 - [Data Governance Guide](../../docs/governance/)
 
 **Example Usage:**
@@ -596,10 +597,10 @@ engine.enforce_policy(data, policy_rules);
 - `THEMIS_ENABLE_GPU` - GPU acceleration for inference
 
 **Documentation:**
-- [[LLM README|README]]
+- [LLM README](https://github.com/makr-code/ThemisDB/blob/develop/src/llm/README.md)
 - [LLM Documentation Hub](../../docs/llm/)
-- [[LoRA Guide|LORA-MULTIMODEL-GUIDE]]
-- [[LLM Build Guide|LORA-BUILD-GUIDE]]
+- [LoRA Guide](https://github.com/makr-code/ThemisDB/blob/develop/LORA_MULTIMODEL_GUIDE.md)
+- [LLM Build Guide](https://github.com/makr-code/ThemisDB/blob/develop/LORA_BUILD_GUIDE.md)
 
 **Example Usage:**
 ```cpp
@@ -634,9 +635,9 @@ auto response = future.get();
 - `THEMIS_ENABLE_HIP` - AMD HIP backend
 
 **Documentation:**
-- [[Acceleration README|README]]
-- [[GPU Acceleration Guide|GPU-ACCELERATION-PLAN]]
-- [[CUDA Backend|CUDA-BACKEND]]
+- [Acceleration README](https://github.com/makr-code/ThemisDB/blob/develop/src/acceleration/README.md)
+- [GPU Acceleration Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/performance/GPU_ACCELERATION_PLAN.md)
+- [CUDA Backend](https://github.com/makr-code/ThemisDB/blob/develop/docs/performance/CUDA_BACKEND.md)
 
 **Example Usage:**
 ```cpp
@@ -698,9 +699,9 @@ auto allocation = mgr.allocate(size, edition_limits);
 **Feature Flags:** None (core distributed feature)
 
 **Documentation:**
-- [[Sharding README|README]]
-- [[RAID Documentation Hub|RAID-DOCUMENTATION-HUB]]
-- [[RAID Orchestration Architecture|RAID-ORCHESTRATION-ARCHITECTURE]]
+- [Sharding README](https://github.com/makr-code/ThemisDB/blob/develop/src/sharding/README.md)
+- [RAID Documentation Hub](https://github.com/makr-code/ThemisDB/blob/develop/docs/RAID_DOCUMENTATION_HUB.md)
+- [RAID Orchestration Architecture](https://github.com/makr-code/ThemisDB/blob/develop/docs/RAID_ORCHESTRATION_ARCHITECTURE.md)
 
 **Example Usage:**
 ```cpp
@@ -727,7 +728,7 @@ manager.route_query(query, target_shards);
 **Feature Flags:** None (core feature)
 
 **Documentation:**
-- [[Scheduler README|README]]
+- [Scheduler README](https://github.com/makr-code/ThemisDB/blob/develop/src/scheduler/README.md)
 - [Retention Policy Guide](../../docs/retention/)
 
 **Example Usage:**
@@ -757,7 +758,7 @@ scheduler.schedule(task, interval);
 
 **Documentation:**
 - [Observability Guide](../../docs/observability/)
-- [[Metrics Documentation|metrics]]
+- [Metrics Documentation](https://github.com/makr-code/ThemisDB/blob/develop/docs/features/metrics.md)
 
 **Example Usage:**
 ```cpp
@@ -794,8 +795,8 @@ collector.record_metric("query_time", duration_ms);
 - `THEMIS_ENABLE_CONTENT_PROCESSORS` - Enable content processing
 
 **Documentation:**
-- [[Content README|README]]
-- [[Content Architecture|content-architecture]]
+- [Content README](https://github.com/makr-code/ThemisDB/blob/develop/src/content/README.md)
+- [Content Architecture](https://github.com/makr-code/ThemisDB/blob/develop/docs/content_architecture.md)
 
 **Example Usage:**
 ```cpp
@@ -820,8 +821,8 @@ manager.ingest(file_path, content_type);
 **Feature Flags:** None
 
 **Documentation:**
-- [[Importers README|README]]
-- [[Import Guide|import]]
+- [Importers README](https://github.com/makr-code/ThemisDB/blob/develop/src/importers/README.md)
+- [Import Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/integration/import.md)
 
 **Example Usage:**
 ```cpp
@@ -846,8 +847,8 @@ importer.import(table_name);
 **Feature Flags:** None
 
 **Documentation:**
-- [[Exporters README|README]]
-- [[Export Guide|export]]
+- [Exporters README](https://github.com/makr-code/ThemisDB/blob/develop/src/exporters/README.md)
+- [Export Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/integration/export.md)
 
 **Example Usage:**
 ```cpp
@@ -874,8 +875,8 @@ exporter.export_to_file(query, output_path);
 - `THEMIS_ENABLE_SSE` - Required for changefeed streaming
 
 **Documentation:**
-- [[CDC README|README]]
-- [[Changefeed Guide|changefeed]]
+- [CDC README](https://github.com/makr-code/ThemisDB/blob/develop/src/cdc/README.md)
+- [Changefeed Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/features/changefeed.md)
 
 **Example Usage:**
 ```cpp
@@ -907,9 +908,9 @@ feed.subscribe([](const Change& change) {
 **Feature Flags:** None (geo is core feature)
 
 **Documentation:**
-- [[Geo README|README]]
-- [[Geospatial Guide|geo]]
-- [[GDAL Integration|GDAL-INTEGRATION-SUMMARY]]
+- [Geo README](https://github.com/makr-code/ThemisDB/blob/develop/src/geo/README.md)
+- [Geospatial Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/features/geo.md)
+- [GDAL Integration](https://github.com/makr-code/ThemisDB/blob/develop/docs/ARCHIVED/implementation-summaries/GDAL_INTEGRATION_SUMMARY.md)
 
 **Example Usage:**
 ```cpp
@@ -940,8 +941,8 @@ auto results = geo.spatial_query(point, radius);
 **Feature Flags:** None (core feature)
 
 **Documentation:**
-- [[Timeseries README|README]]
-- [[Time-Series Guide|timeseries]]
+- [Timeseries README](https://github.com/makr-code/ThemisDB/blob/develop/src/timeseries/README.md)
+- [Time-Series Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/features/timeseries.md)
 
 **Example Usage:**
 ```cpp
@@ -993,7 +994,7 @@ auto resolved = resolver.resolve(version1, version2);
 - `THEMIS_ENABLE_LLM` - Required for voice understanding
 
 **Documentation:**
-- [[Voice Assistant Guide|voice-assistant]]
+- [Voice Assistant Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/features/voice_assistant.md)
 - [Voice Example](../../examples/voice_assistant_example.py)
 
 **Example Usage:**
@@ -1023,8 +1024,8 @@ assistant.process_voice_command(audio_data);
 **Feature Flags:** None (plugin system is core)
 
 **Documentation:**
-- [[Plugins README|README]]
-- [[Plugin Development Guide|plugins]]
+- [Plugins README](https://github.com/makr-code/ThemisDB/blob/develop/src/plugins/README.md)
+- [Plugin Development Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/development/plugins.md)
 
 **Example Usage:**
 ```cpp
@@ -1052,7 +1053,7 @@ manager.load_plugin("my_plugin.so");
 **Feature Flags:** None
 
 **Documentation:**
-- [[Hot Reload Guide|hot-reload]]
+- [Hot Reload Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/features/hot_reload.md)
 - [Update System](../../docs/updates/)
 
 **Example Usage:**
@@ -1091,8 +1092,8 @@ engine.reload_configuration();
 
 **Documentation:**
 - [Performance Optimization Plan](../../docs/performance/)
-- [[Phase 2 Features|phase2]]
-- [[Phase 3 Features|phase3]]
+- [Phase 2 Features](https://github.com/makr-code/ThemisDB/blob/develop/docs/performance/phase2.md)
+- [Phase 3 Features](https://github.com/makr-code/ThemisDB/blob/develop/docs/performance/phase3.md)
 
 **Example Usage:**
 ```cpp
@@ -1265,7 +1266,7 @@ src/security/  ←  (Depends on storage, utils)
 | src/index/ | `THEMIS_ENABLE_DISKANN` | Experimental (OFF) |
 | src/index/ | `THEMIS_ENABLE_RABITQ` | Experimental (OFF) |
 
-For complete feature flag documentation, see [[FEATURE_FLAGS_REFERENCE.md|FEATURE-FLAGS-REFERENCE]].
+For complete feature flag documentation, see [[FEATURE_FLAGS_REFERENCE.md|Architecture-FEATURE-FLAGS-REFERENCE]].
 
 ---
 
@@ -1331,15 +1332,20 @@ comm -13 <(grep "^#### src/" docs/architecture/SOURCE_DIRECTORY_GUIDE.md | cut -
 
 ## Related Documentation
 
-- [[CMAKE_MODULAR_ARCHITECTURE.md|CMAKE-MODULAR-ARCHITECTURE]] - Build system architecture
-- [[FEATURE_FLAGS_REFERENCE.md|FEATURE-FLAGS-REFERENCE]] - Complete feature flag documentation
-- [[BASEENTITY_PRINCIPLE.md|BASEENTITY-PRINCIPLE]] - Core data model pattern
-- [[../CONTRIBUTING.md|CONTRIBUTING]] - Contribution guidelines
-- [[../CODING_STANDARDS.md|CODING-STANDARDS]] - Code style standards
-- [[Documentation Index|00-DOCUMENTATION-INDEX]] - Complete documentation index
+- [[CMAKE_MODULAR_ARCHITECTURE.md|Architecture-CMAKE-MODULAR-ARCHITECTURE]] - Build system architecture
+- [[FEATURE_FLAGS_REFERENCE.md|Architecture-FEATURE-FLAGS-REFERENCE]] - Complete feature flag documentation
+- [[BASEENTITY_PRINCIPLE.md|Architecture-BASEENTITY-PRINCIPLE]] - Core data model pattern
+- [../CONTRIBUTING.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/CONTRIBUTING.md) - Contribution guidelines
+- [../CODING_STANDARDS.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/CODING_STANDARDS.md) - Code style standards
+- [Documentation Index](https://github.com/makr-code/ThemisDB/blob/develop/docs/00_DOCUMENTATION_INDEX.md) - Complete documentation index
 
 ---
 
 **Document Status:** ✅ Complete  
 **Coverage:** 35/35 directories (100%)  
 **Last Validated:** 2026-01-12
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

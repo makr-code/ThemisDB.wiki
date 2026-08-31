@@ -1,8 +1,5 @@
+<!-- wiki-page: Governance-PRODUCTION-READY-2026-DELIVERY-PLAN | source: docs/governance/PRODUCTION_READY_2026_DELIVERY_PLAN.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Production-Ready 2026 Delivery Plan
-
-<!-- Status: [~] in progress — updated 2026-07-29 -->
-<!-- Governance: This document is the canonical delivery track for ThemisDB v2.x production readiness by end-2026. -->
-<!-- Links: ROADMAP.md · FUTURE_ENHANCEMENTS.md · CHANGELOG.md · RELEASE_STRATEGY.md · VERSIONING.md -->
 
 ## Purpose
 
@@ -235,3 +232,8 @@ After each wave completion, the following root files MUST be updated:
 ---
 
 *Last updated: 2026-07-29 | Maintained by: ThemisDB Delivery Governance*
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

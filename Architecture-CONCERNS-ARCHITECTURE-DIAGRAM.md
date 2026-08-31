@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-CONCERNS-ARCHITECTURE-DIAGRAM | source: docs/architecture/CONCERNS_ARCHITECTURE_DIAGRAM.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Cross-Cutting Concerns Architecture Diagram
 
 ## System Architecture
@@ -301,3 +302,8 @@ themisdb/
 ---
 
 *This architecture provides a solid foundation for consistent, flexible, and testable cross-cutting concerns management in ThemisDB v1.3.x*
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

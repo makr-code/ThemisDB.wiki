@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-RESOURCE-POOLING | source: docs/architecture/RESOURCE_POOLING.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Resource Pooling Architecture — P3-03
 
 **Version:** 1.0.0  
@@ -152,3 +153,8 @@ Categories:
 - `docs/architecture/QUERY_SCHEDULING.md` — P3-04 query scheduling design
 - `ai_working/PHASE3_OPTIMIZATION_DETAILED_PLAN.md` — acceptance criteria
 - `src/distributed_tensor/ROADMAP.md` — parent roadmap
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

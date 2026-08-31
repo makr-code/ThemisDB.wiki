@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-QUERYENGINE-IMPLEMENTATION-GUIDE | source: docs/architecture/QUERYENGINE_IMPLEMENTATION_GUIDE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # QueryEngine Implementation Migration Guide
 
 ## Overview
@@ -329,3 +330,8 @@ For each method:
 - Error codes: `include/utils/error_registry.h`
 - Result type: `include/utils/expected.h`
 - Migration guide: `docs/ERROR_HANDLING_MIGRATION.md`
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

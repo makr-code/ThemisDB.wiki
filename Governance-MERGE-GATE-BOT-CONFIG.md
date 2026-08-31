@@ -1,3 +1,4 @@
+<!-- wiki-page: Governance-MERGE-GATE-BOT-CONFIG | source: docs/governance/MERGE_GATE_BOT_CONFIG.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Merge Gate Bot Configuration
 
 **Document:** GitHub App & Automated Merge Gate Enforcement  
@@ -407,3 +408,8 @@ When bot detects gate failures:
 - `MATURITY_EVIDENCE_MANIFEST.json` — Gate artifact registry
 - `.github/workflows/10-governance_maturity-verification.yml` — Gate verification
 - `.github/workflows/12-governance_rc-validation.yml` — RC validation pipeline
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

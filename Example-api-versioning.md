@@ -1,0 +1,48 @@
+<!-- wiki-page: Example-api-versioning | source: examples/api_versioning/README.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+> **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`
+
+# API Versioning Examples
+
+This directory contains examples demonstrating API versioning in ThemisDB.
+
+## Quick Examples
+
+### REST API with Version Header
+
+```bash
+# Request specific API version
+curl -H "Accept-Version: v1.4.0" \
+     http://localhost:8080/api/health
+
+# Response includes version header
+# HTTP/1.1 200 OK
+# API-Version: v1.4.0
+```
+
+### Python Client
+
+```python
+import requests
+
+headers = {'Accept-Version': 'v1.4.0'}
+response = requests.get('http://localhost:8080/api/health', headers=headers)
+print(f"API Version: {response.headers.get('API-Version')}")
+```
+
+### gRPC Client (C++)
+
+```cpp
+grpc::ClientContext context;
+context.AddMetadata("api-version", "v1.4.0");
+stub->Create(&context, request, &response);
+```
+
+## Documentation
+
+- [API Versioning Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/api/API_VERSIONING.md)
+- [Migration Guides](https://github.com/makr-code/ThemisDB/blob/develop/docs/migration/README.md)
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

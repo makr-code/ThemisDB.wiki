@@ -1,3 +1,4 @@
+<!-- wiki-page: Governance-PLUGIN-SUBMODULE-ROLLBACK | source: docs/governance/PLUGIN_SUBMODULE_ROLLBACK.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 /// @file docs/governance/PLUGIN_SUBMODULE_ROLLBACK.md
 /// @brief Wave C Batch 3: Plugin Submodule Rollback Procedure & Troubleshooting
 
@@ -329,3 +330,8 @@ If a gate failure cannot be resolved by following this procedure:
 - `BRANCHING_STRATEGY.md` — Branch organization and protection
 - `RELEASE_STRATEGY.md` — Release workflow and gates
 - `DOCUMENTATION_GOVERNANCE.md` — Governance framework
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

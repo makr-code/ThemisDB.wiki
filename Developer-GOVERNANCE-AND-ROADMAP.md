@@ -1,3 +1,4 @@
+<!-- wiki-page: Developer-GOVERNANCE-AND-ROADMAP | source: ai_context/developer_llm_wiki/GOVERNANCE_AND_ROADMAP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Developer LLM Wiki — Governance and Roadmap
 
 Datum: 2026-08-31
@@ -71,7 +72,7 @@ Status: Active
 - Hash: `9dbaf8fc1ffcdc51`
 - Titel: ThemisDB Project Roadmap
 - Auszug:
-  - <!-- Status: [ ] open  [~] in progress  [x] done  [I] Issue  [P] PR  [?] blocked  [!] unclear -->
+  - 
   - **Version:** 2.4.0-alpha
   - **Last Updated:** 2026-08-18
 
@@ -722,3 +723,8 @@ Status: Active
   - **Date**: 2026-08-15 13:50 UTC
   - **Batch**: Process Mining Core (6 functions)
   - **Status**: ✅ 100% COMPLETE AND VERIFIED
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

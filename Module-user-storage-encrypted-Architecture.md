@@ -1,0 +1,48 @@
+<!-- wiki-page: Module-user-storage-encrypted-Architecture | source: src/user_storage_encrypted/ARCHITECTURE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+# Architecture - User Storage Encrypted Module
+
+## Overview
+
+The user_storage_encrypted module combines encrypted mount lifecycle control, per-container key derivation, scheduled key rotation, and multi-tier encrypted storage coordination into a bounded plugin subsystem.
+
+## Main Execution Planes
+
+1. Backend plane
+- gocryptfs backend initialization, availability checks, mount-state inspection, mount, and unmount behavior
+
+2. Key-management plane
+- key derivation behavior and rotation scheduling by security level
+
+3. Tier-orchestration plane
+- HOT/WARM/COLD encrypted storage coordination and lifecycle behavior
+
+## Core Contracts
+
+| Contract | Behavior |
+|---|---|
+| backend contract | explicit mount lifecycle and availability behavior |
+| key contract | bounded derivation and rotation behavior |
+| orchestration contract | deterministic tier coordination and storage-level transitions |
+
+## Failure Semantics
+
+- missing host support or backend failures surface through explicit backend errors.
+- key derivation and rotation faults remain observable and non-silent.
+- tier-orchestration failures remain bounded to configured storage levels.
+
+## Sourcecode Verification (Module: user_storage_encrypted/architecture)
+
+- Verified files:
+  - src/user_storage_encrypted/gocryptfs_backend.cpp
+  - src/user_storage_encrypted/key_derivation_service.cpp
+  - src/user_storage_encrypted/key_rotation_scheduler.cpp
+  - src/user_storage_encrypted/multi_level_storage.cpp
+- Verified architecture claims:
+  - backend, key-management, and orchestration plane split
+  - explicit failure boundaries for backend and scheduler behavior
+  - module-local ownership of encrypted storage lifecycle behavior
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-README-SSM-HYBRID-IMPLEMENTATION | source: docs/architecture/README_SSM_HYBRID_IMPLEMENTATION.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 /**
  * @file README_SSM_HYBRID_IMPLEMENTATION.md
  * @brief Quick Start Guide: SSM/Hybrid/Infini-attention Implementation Status
@@ -208,3 +209,8 @@ benchmarks/
 ---
 
 **For more details, see:** `P1_P2_IMPLEMENTATION_COMPLETION_INDEX.md`
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

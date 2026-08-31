@@ -1,3 +1,4 @@
+<!-- wiki-page: Governance-QUERY-MODULE-STATUS | source: docs/governance/QUERY_MODULE_STATUS.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Query Module Status (Phase 5 Consolidation & Release Readiness)
 
 **Last Updated:** 2026-08-05T17:19:39Z  
@@ -235,3 +236,8 @@ The Query Module has successfully completed Phase 5 (Documentation Consolidation
 **Scope:** v2.4.0-rc1 → v2.4.0 GA  
 **Prepared By:** Phase 5 Documentation Orchestration Specialist  
 **Prepared On:** 2026-08-05T17:19:39Z
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

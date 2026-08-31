@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-QUERY-SCHEDULING | source: docs/architecture/QUERY_SCHEDULING.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Query Scheduling & Load Balancing Architecture — P3-04
 
 **Version:** 1.0.0  
@@ -158,3 +159,8 @@ Categories:
 - `ai_working/PHASE3_OPTIMIZATION_DETAILED_PLAN.md` — acceptance criteria
 - `include/sharding/shard_load_balancer.h` — ShardLoadBalancer API
 - `include/execution/query_scheduler.h` — QueryScheduler API
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

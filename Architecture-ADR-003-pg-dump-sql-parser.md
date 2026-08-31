@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-ADR-003-pg-dump-sql-parser | source: docs/architecture/ADR-003-pg-dump-sql-parser.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # ADR-003: SQL Parser Library for pg_dump Import
 
 **Status:** Accepted  
@@ -161,3 +162,8 @@ When the following features are required, re-evaluate libpg_query adoption:
 - `docs/importers_roadmap.md` – Phase 4 roadmap items
 - `docs/importers_runbook.md` – operator guide
 - [libpg_query on GitHub](https://github.com/pganalyze/libpg_query)
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

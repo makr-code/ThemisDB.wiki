@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-PHASE4-INDEX-MANAGER-DI | source: docs/architecture/PHASE4_INDEX_MANAGER_DI.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Phase 4: IndexManager Refactoring - Dependency Injection Implementation
 
 ## Overview
@@ -430,3 +431,8 @@ The IndexManager refactoring successfully implements Dependency Injection, achie
 ✅ Alternative implementations possible  
 
 This completes Phase 4 of the ThemisDB DI refactoring, following the patterns established in Phases 1-3 (DIP Interfaces, Generic Plugin System, StorageEngine DI, QueryEngine DI).
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

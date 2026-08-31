@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-CMAKE-MODULAR-ARCHITECTURE | source: docs/architecture/CMAKE_MODULAR_ARCHITECTURE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # ThemisDB CMake Modular Architecture
 
 **Version**: 1.4.0+  
@@ -8,7 +9,7 @@
 > This document describes the **TARGET modular architecture** for ThemisDB's build system. The modular Features/ and Targets/ structure described below **DOES NOT YET EXIST** in the codebase. This is a **roadmap document** that shows the planned future state.
 >
 > **For current implementation details**, see the [Current Implementation Status](#current-implementation-status) section.  
-> **For implementation roadmap**, see [[MODULAR_ARCHITECTURE_ROADMAP.md|MODULAR-ARCHITECTURE-ROADMAP]].
+> **For implementation roadmap**, see [[MODULAR_ARCHITECTURE_ROADMAP.md|Architecture-MODULAR-ARCHITECTURE-ROADMAP]].
 
 ## Overview
 
@@ -66,7 +67,7 @@ themis/
 ### Planned Modular Architecture (ROADMAP - Not Yet Implemented)
 
 > **⚠️ WARNING:** The structure below is a PLANNED future state. None of the cmake/Features/ or cmake/Targets/ components exist yet.  
-> See [[MODULAR_ARCHITECTURE_ROADMAP.md|MODULAR-ARCHITECTURE-ROADMAP]] for implementation plan.
+> See [[MODULAR_ARCHITECTURE_ROADMAP.md|Architecture-MODULAR-ARCHITECTURE-ROADMAP]] for implementation plan.
 
 ```
 themis/
@@ -158,7 +159,7 @@ Each dependency has clear find_package() with fallbacks and messaging.
 ### 5. cmake/Features/* Modules (PLANNED - Not Yet Implemented)
 
 > **⚠️ WARNING:** The feature modules described below DO NOT EXIST yet. This is the planned architecture.  
-> See [[MODULAR_ARCHITECTURE_ROADMAP.md|MODULAR-ARCHITECTURE-ROADMAP]] for implementation timeline.
+> See [[MODULAR_ARCHITECTURE_ROADMAP.md|Architecture-MODULAR-ARCHITECTURE-ROADMAP]] for implementation timeline.
 
 **Purpose**: Conditionally include sources for optional features
 
@@ -400,7 +401,7 @@ option(THEMIS_ENABLE_MY_OPTIMIZATION "Enable My Optimization" OFF)
 
 ## Future Roadmap
 
-> **📋 For detailed implementation plan, see [[MODULAR_ARCHITECTURE_ROADMAP.md|MODULAR-ARCHITECTURE-ROADMAP]]**
+> **📋 For detailed implementation plan, see [[MODULAR_ARCHITECTURE_ROADMAP.md|Architecture-MODULAR-ARCHITECTURE-ROADMAP]]**
 
 ### Phase 1: Feature Module Extraction (PLANNED)
 
@@ -466,7 +467,7 @@ Create distribution templates:
 
 **Migration to Modular Architecture:**
 - Phase 1 and Phase 2 (above) address these limitations
-- See detailed roadmap: [[MODULAR_ARCHITECTURE_ROADMAP.md|MODULAR-ARCHITECTURE-ROADMAP]]
+- See detailed roadmap: [[MODULAR_ARCHITECTURE_ROADMAP.md|Architecture-MODULAR-ARCHITECTURE-ROADMAP]]
 - Expected completion: v1.5.0 or v1.6.0
 
 **For Current Build System:**
@@ -482,10 +483,15 @@ Create distribution templates:
 - [CMake Official Documentation](https://cmake.org/documentation/)
 - [vcpkg Integration Guide](https://github.com/microsoft/vcpkg)
 - [ThemisDB Build Guides](../build-guide/)
-  - [[BUILD_WINDOWS.md|BUILD-WINDOWS]]
-  - [[BUILD_LINUX.md|BUILD-LINUX]]
-- [[Feature Flags Reference|FEATURE-FLAGS-REFERENCE]]
-- [[Source Directory Guide|SOURCE-DIRECTORY-GUIDE]] - Comprehensive guide to all 35 src/ directories
-- [[Documentation Gap Analysis|DOCUMENTATION-SOURCE-CODE-GAP-ANALYSIS]]
+  - [BUILD_WINDOWS.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/build-guide/BUILD_WINDOWS.md)
+  - [BUILD_LINUX.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/build-guide/BUILD_LINUX.md)
+- [[Feature Flags Reference|Architecture-FEATURE-FLAGS-REFERENCE]]
+- [[Source Directory Guide|Architecture-SOURCE-DIRECTORY-GUIDE]] - Comprehensive guide to all 35 src/ directories
+- [Documentation Gap Analysis](https://github.com/makr-code/ThemisDB/blob/develop/docs/Audit/DOCUMENTATION_SOURCE_CODE_GAP_ANALYSIS.md)
 
 **For accurate current implementation details, always verify against the actual source code.**
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

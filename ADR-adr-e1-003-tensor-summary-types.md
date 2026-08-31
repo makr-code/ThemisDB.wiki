@@ -1,0 +1,28 @@
+<!-- wiki-page: ADR-adr-e1-003-tensor-summary-types | source: docs/adr/adr-e1-003-tensor-summary-types.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+# ADR E1-003: Tensor summary types
+
+## Status
+
+Proposed
+
+## Context
+
+This ADR reserves the decision record for the work planned in `docs/EPIC1_TENSOR_MIDLAYER.md`.
+It should be completed before Phase 2 implementation begins for the owning sub-issue.
+
+## Decision
+
+- [ ] Document the decision once the contract review is complete.
+
+## Consequences
+
+- [ ] Record expected trade-offs, rejected options, and compatibility impact.
+
+## Follow-up
+
+- [ ] Link implementation PRs, tests, and benchmarks that enforce the decision.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

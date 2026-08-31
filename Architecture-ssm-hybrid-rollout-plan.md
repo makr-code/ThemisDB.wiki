@@ -1,7 +1,5 @@
+<!-- wiki-page: Architecture-ssm-hybrid-rollout-plan | source: docs/architecture/ssm-hybrid-rollout-plan.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # SSM / Hybrid-Transformer / Infini-attention / Agentic Memory — Rollout-Plan
-
-<!-- Status: proposed | branch: copilot/themisdb-ssm-analysis -->
-<!-- Links: ssm-hybrid-analysis.md · ../../ROADMAP.md · ../../FUTURE_ENHANCEMENTS.md -->
 
 **Dokument-Typ:** Phasenweiser Umsetzungsplan (technisch, nicht Marketingtext)
 **Scope:** ThemisDB LLM/Inference/Context/Memory-Stack
@@ -521,3 +519,8 @@ Die folgenden Einträge sind als Ergänzung zu `ROADMAP.md` vorgeschlagen:
 - [ ] P4-D04: Doxygen-Dokumentation (Target: Q2 2027)
 - [ ] P4-D06: Observability-Dokumentation (Target: Q2 2027)
 ```
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

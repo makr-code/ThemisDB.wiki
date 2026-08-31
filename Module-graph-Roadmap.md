@@ -1,8 +1,5 @@
+<!-- wiki-page: Module-graph-Roadmap | source: src/graph/ROADMAP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Graph Module Roadmap
-
-<!-- Status: [ ] open  [~] in progress  [x] done  [I] issue  [P] PR  [?] blocked  [!] unclear -->
-<!-- Status: current | validated: 2026-07-20 -->
-<!-- Links: README.md · ARCHITECTURE.md · FUTURE_ENHANCEMENTS.md · MODULE_GAPS.md · ../../NEXT_PHASE_IMPLEMENTATION_PLAN.md -->
 
 ## L0 Verification Status (2026-06-25) — **0 REAL GAPS**
 
@@ -169,3 +166,8 @@ These items are part of the next-phase **Track 2: Distributed Systems Maturity �
 ## Breaking Changes
 
 No breaking graph contract planned. Any contract-breaking change requires migration notes and changelog entry before merge.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

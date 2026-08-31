@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-WIRE-PROTOCOL-RETRY | source: docs/architecture/WIRE_PROTOCOL_RETRY.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Wire Protocol Retry Policy
 
 **Module:** `network` — `wire_retry_policy.h` / `wire_retry_policy.cpp`  
@@ -98,3 +99,8 @@ const bool ok = retryWithPolicy(policy,
 - Bind/listen failures use policy-driven exponential backoff.
 - All 16 `WPR-01..WPR-16` integration tests pass.
 - No regression in existing wire-protocol test suite.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

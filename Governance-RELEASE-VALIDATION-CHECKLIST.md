@@ -1,3 +1,4 @@
+<!-- wiki-page: Governance-RELEASE-VALIDATION-CHECKLIST | source: docs/governance/RELEASE_VALIDATION_CHECKLIST.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Release Manager Pre-Release Validation Checklist
 
 > **Purpose:** Comprehensive checklist for release managers to validate readiness before releasing a version  
@@ -26,7 +27,7 @@ For each release, create a new section below with the version number and date. C
 
 - [ ] Milestone `v2.4.0` exists on GitHub
 - [ ] Milestone description matches ROADMAP scope
-  - Reference: [[ROADMAP.md — v2.4.0 Release|ROADMAP]]
+  - Reference: [ROADMAP.md — v2.4.0 Release](https://github.com/makr-code/ThemisDB/blob/develop/ROADMAP.md)
   - Verify: all planned features are accounted for
 - [ ] ROADMAP "Current Status" section is up-to-date for this version
 - [ ] No scope creep: all PRs in milestone align with planned features
@@ -263,17 +264,22 @@ Approval Method: ___________________________
 
 ## Quick Reference Links
 
-- [[VERSIONING.md|VERSIONING]] — Version format rules
-- [[RELEASE_STRATEGY.md|RELEASE-STRATEGY]] — Release process gates
-- [[CHANGELOG.md|CHANGELOG]] — Changelog format and examples
-- [[ROADMAP.md|ROADMAP]] — Release planning and scope
-- [[docs/governance/PR_VERSION_TARGETING.md|PR-VERSION-TARGETING]] — PR version targeting policy
-- [[docs/governance/GITHUB_MILESTONES_SETUP.md|GITHUB-MILESTONES-SETUP]] — Milestone management
-- [[SUPPORT.md|SUPPORT]] — Supported versions policy
-- [[SOP.md|SOP]] — Release step-by-step procedures (if exists)
+- [VERSIONING.md](https://github.com/makr-code/ThemisDB/blob/develop/VERSIONING.md) — Version format rules
+- [RELEASE_STRATEGY.md](https://github.com/makr-code/ThemisDB/blob/develop/RELEASE_STRATEGY.md) — Release process gates
+- [CHANGELOG.md](https://github.com/makr-code/ThemisDB/blob/develop/CHANGELOG.md) — Changelog format and examples
+- [ROADMAP.md](https://github.com/makr-code/ThemisDB/blob/develop/ROADMAP.md) — Release planning and scope
+- [[docs/governance/PR_VERSION_TARGETING.md|Governance-PR-VERSION-TARGETING]] — PR version targeting policy
+- [[docs/governance/GITHUB_MILESTONES_SETUP.md|Governance-GITHUB-MILESTONES-SETUP]] — Milestone management
+- [SUPPORT.md](https://github.com/makr-code/ThemisDB/blob/develop/SUPPORT.md) — Supported versions policy
+- [SOP.md](https://github.com/makr-code/ThemisDB/blob/develop/SOP.md) — Release step-by-step procedures (if exists)
 
 ---
 
 **This checklist was created:** 2026-08-18  
 **Last reviewed:** [date]  
 **Applicable to:** All releases (RC, stable, patch)
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

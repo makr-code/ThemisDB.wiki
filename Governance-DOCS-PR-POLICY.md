@@ -1,3 +1,4 @@
+<!-- wiki-page: Governance-DOCS-PR-POLICY | source: docs/governance/DOCS_PR_POLICY.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Docs PR Policy (ThemisDB)
 
 Stand: 2026-04-18
@@ -97,3 +98,8 @@ Ein Docs-PR gilt als freigabefaehig, wenn:
 - Links konsistent sind,
 - Root nicht weiter aufblaeht,
 - und die Aenderung fuer externe GitHub-Leser nachvollziehbar ist.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-P1D01-ISSMPLUGIN-DESIGN-REVIEW | source: docs/architecture/P1D01_ISSMPLUGIN_DESIGN_REVIEW.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # P1-D01: ISSMPlugin Interface Design Review
 
 **Status:** PENDING HUMAN REVIEW (Design Gate Required)  
@@ -310,3 +311,8 @@ Phase 1 will include `SyntheticSSMStub` (build flag `THEMIS_SSM_STUB_MODE=1`) fo
 2. **Gate Decisions:** Capture answers to Gates 1–4 above
 3. **Implementation:** Start P1-D01 header file creation once gates signed off
 4. **Parallel:** P1-D02 (SSMStateStore interface), P1-D03 (stub), P1-D04 (Infini CPU)
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

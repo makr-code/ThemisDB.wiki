@@ -1,3 +1,4 @@
+<!-- wiki-page: Module-llm-wiki-Roadmap | source: src/llm_wiki/ROADMAP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # LLM Wiki Plugin Module Roadmap
 
 **Version:** 2.4.0-rc2 (aligned with root ROADMAP — Phase 3-4 complete)  
@@ -340,12 +341,12 @@ See `research/implementation_influence/by_module.md` for detailed mappings.
 
 This module is scoped to **Wave B — Performance Consolidation** in the program-level wave model.
 Wave B begins only after Wave A exit criteria are met.
-See [[`../../ROADMAP.md`|ROADMAP]] for the full Wave A → B → C → D gate model and exit criteria.
+See [`../../ROADMAP.md`](https://github.com/makr-code/ThemisDB/blob/develop/ROADMAP.md) for the full Wave A → B → C → D gate model and exit criteria.
 
 ### Wave B Scope for `llm_wiki`
 - [x] Llm Wiki: Phase B integration test suite delivered (LWP-INT-01..05, 16 tests, 2026-08-19); **RocksDB backend implemented (LW1/LW2 gap closure, 2026-08-26)** — `RocksDbWikiStore` wired into plugin via `#ifdef THEMIS_USE_ROCKSDB`; persistence tests LW-01..LW-07 delivered (`tests/llm/test_wave_next_llm_wiki_rocksdb.cpp`)
 - **STUB NOTE (AI Delivery Contract):** Phase B integration tests use an in-memory mock (hash-based score proxy); no network required. **RocksDB backend now implemented** via `RocksDbWikiStore` (Wave-Next LW1, 2026-08-26); activated when `THEMIS_USE_ROCKSDB` is defined and `rocksdb_dir` config is set. In-memory fallback retained for test environments; production must use RocksDB path. Explicitly disclosed per AI delivery contract — see `WAVE_B_CLOSURE_EVIDENCE_BUNDLE.md` §Stub/Mock Disclosure.
-- **Closure Evidence:** See [[`WAVE_B_CLOSURE_EVIDENCE_BUNDLE.md`|WAVE-B-CLOSURE-EVIDENCE-BUNDLE]] for full Wave B partial-closure evidence, regression audits, and hardware-gated pending items.
+- **Closure Evidence:** See [`WAVE_B_CLOSURE_EVIDENCE_BUNDLE.md`](https://github.com/makr-code/ThemisDB/blob/develop/src/llm_wiki/WAVE_B_CLOSURE_EVIDENCE_BUNDLE.md) for full Wave B partial-closure evidence, regression audits, and hardware-gated pending items.
 
 ### Wave B Entry Gate (prerequisite from Wave A)
 - [ ] Wave A gate is closed: chaos evidence, fail-closed verification, `release_critical` CI green, and baselines refreshed (Target: Q4 2026)
@@ -358,3 +359,8 @@ See [[`../../ROADMAP.md`|ROADMAP]] for the full Wave A → B → C → D gate mo
 ### Dependencies on Later Waves
 - Wave C security validation depends on stable Wave B performance baselines.
 - Wave D operability hardening depends on all prior waves being gate-complete.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

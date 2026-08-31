@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-FEATURE-FLAGS-REFERENCE | source: docs/architecture/FEATURE_FLAGS_REFERENCE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # ThemisDB Feature Flags Reference
 
 **Version**: v1.4.0+  
@@ -727,7 +728,12 @@ Or via command line:
 
 ## References
 
-- [[CMake Modular Architecture|CMAKE-MODULAR-ARCHITECTURE]]
-- [[Windows Build Guide|BUILD-WINDOWS]]
-- [[Linux Build Guide|BUILD-LINUX]]
-- [[Feature Implementation Guide|feature-implementation]]
+- [[CMake Modular Architecture|Architecture-CMAKE-MODULAR-ARCHITECTURE]]
+- [Windows Build Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/build-guide/BUILD_WINDOWS.md)
+- [Linux Build Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/build-guide/BUILD_LINUX.md)
+- [Feature Implementation Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/development/feature_implementation.md)
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

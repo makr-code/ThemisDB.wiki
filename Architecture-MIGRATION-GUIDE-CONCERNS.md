@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-MIGRATION-GUIDE-CONCERNS | source: docs/architecture/MIGRATION_GUIDE_CONCERNS.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Migration Guide: Integrating Cross-Cutting Concerns
 
 This guide demonstrates how to migrate an existing ThemisDB component to use the new concerns abstraction layer.
@@ -289,3 +290,8 @@ For more details, see:
 - `include/core/concerns/README.md` - Full API documentation
 - `tests/test_concerns_context.cpp` - Comprehensive test examples
 - `examples/concerns/example_concerns_usage.cpp` - Usage examples
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

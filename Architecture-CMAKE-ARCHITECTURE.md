@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-CMAKE-ARCHITECTURE | source: docs/architecture/CMAKE_ARCHITECTURE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # ThemisDB CMake Architecture
 
 ## Current Build System Structure (v1.3.x+)
@@ -203,3 +204,8 @@ If maintenance becomes difficult, consider:
 The root CMakeLists.txt is properly minimal, and modular files handle key concerns. The cmake/CMakeLists.txt being large is by design and is a valid architecture choice.
 
 **No immediate action required** - the build system is well-structured.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

@@ -1,8 +1,5 @@
+<!-- wiki-page: Module-content-Roadmap | source: src/content/ROADMAP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Content Module Roadmap
-
-<!-- Status: [ ] open  [~] in progress  [x] done  [I] issue  [P] PR  [?] blocked  [!] unclear -->
-<!-- Status: current | validated: 2026-08-15 -->
-<!-- Links: README.md · ARCHITECTURE.md · FUTURE_ENHANCEMENTS.md · MODULE_GAPS_BATCH5.md -->
 
 ## Current Status
 
@@ -103,10 +100,10 @@ No breaking content-module contract planned. Any contract-breaking change requir
 
 This module is a **contributing module** in the program-level Wave A → B → C → D execution model.
 It does not own a primary wave deliverable but must remain `release_critical`-green throughout all waves.
-See [[`../../ROADMAP.md`|ROADMAP]] for the full wave model and exit criteria.
+See [`../../ROADMAP.md`](https://github.com/makr-code/ThemisDB/blob/develop/ROADMAP.md) for the full wave model and exit criteria.
 
 ### Wave A Contribution for `content` — Runtime Reliability First
-<!-- Wave A closure evidence: src/content/WAVE_A_CLOSURE_EVIDENCE_BUNDLE.md -->
+
 - [x] Harden `ContentManager` routing internals and `buildChunkWhitelist()` to fail closed for malformed/empty filter constraints and unknown custom keys (Complete: 2026-08-24)
 - [x] Verify async worker RAII boundary safety — no dangling pointers in adapter ownership chains (CMT-7503; Complete: 2026-08-24)
 - [x] Confirm processor dependency fail-closed behavior across all optional processor families (OCR, LLM, embedding, archive); structured non-silent error on every failure path (Complete: 2026-08-24)
@@ -114,7 +111,7 @@ See [[`../../ROADMAP.md`|ROADMAP]] for the full wave model and exit criteria.
 - [x] Deliver deterministic fault-injection and async-pressure chaos test coverage for processor dependency permutation matrix (Phase 4 + CMT-7505; Complete: 2026-08-24)
 
 ### Wave B Contribution for `content` — Performance Consolidation
-<!-- Wave B closure evidence: src/content/WAVE_B_CLOSURE_EVIDENCE_BUNDLE.md -->
+
 - [x] Lock benchmark-backed release gates for content extraction hot paths (text, PDF, archive, chunker, validator); p99 thresholds established (Phase 5; Complete: 2026-08-24)
 - [x] Validate p95/p99 and throughput behavior for concurrent ingestion against release baselines (Phase 5; Complete: 2026-08-24)
 - [x] Verify memory bounds across processor chain: archive amplification ratio limit, chunker fixed-window, deduplication pre-allocated buffers, adapter RAII (Complete: 2026-08-24)
@@ -122,7 +119,7 @@ See [[`../../ROADMAP.md`|ROADMAP]] for the full wave model and exit criteria.
 - [x] Map additional processor family benchmark coverage (OCR, LLM, multi-format concurrent) to mid-term roadmap (Complete: 2026-08-24)
 
 ### Wave C Contribution for `content` — Security Production Validation
-<!-- Wave C closure evidence: src/content/WAVE_C_CLOSURE_EVIDENCE_BUNDLE.md -->
+
 - [x] Document and validate policy fail-closed evidence: `content_policy.cpp` gates ingestion before enrichment; all policy violations emit structured errors (Complete: 2026-08-24)
 - [x] Verify full security validation gate ordering: MIME detection → size bounds → archive amplification → content security → policy → format validation — each stage fail-closed (Complete: 2026-08-24)
 - [x] Confirm abuse detection integration for all threat vectors: archive amplification, MIME spoofing, oversized payload, unknown processor category, malformed filter injection (Complete: 2026-08-24)
@@ -130,7 +127,7 @@ See [[`../../ROADMAP.md`|ROADMAP]] for the full wave model and exit criteria.
 - [x] Verify policy and security regression test files registered in CI and executing on every run (CMT-7505/7506; Complete: 2026-08-24)
 
 ### Wave D Contribution for `content` — Operability Hardening
-<!-- Wave D closure evidence: src/content/WAVE_D_CLOSURE_EVIDENCE_BUNDLE.md -->
+
 - [x] Deliver distributed tracing instrumentation evidence, high-cardinality stress validation, exporter reliability (fail-safe non-blocking emit), and operator remediation hints on all structured error codes (Complete: 2026-08-24)
 - [x] Contribute long-duration soak test coverage for primary paths: `tests/content/test_content_soak.cpp` (labels: `wave_d;soak;not_release_critical`; 5 sustained-load scenarios; Complete: 2026-08-24)
 - [x] Deliver runbook coverage for all operator-critical scenarios: `docs/operability/content_runbook.md` (7 scenarios, RTO 5–30 min each; Complete: 2026-08-24)
@@ -144,3 +141,8 @@ See [[`../../ROADMAP.md`|ROADMAP]] for the full wave model and exit criteria.
 - [x] This module's distributed/acceleration paths fail closed (Complete: 2026-08-24)
 - [x] Benchmark-backed p95/p99 baselines exist on representative hardware (Complete: 2026-08-24)
 - [x] Operator-critical paths have diagnostics, alerts, and runbooks (Complete: 2026-08-24)
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

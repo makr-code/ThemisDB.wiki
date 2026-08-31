@@ -1,6 +1,5 @@
+<!-- wiki-page: Module-security-Roadmap | source: src/security/ROADMAP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 > **Roadmap-Hinweis:** Vage Bullets ohne Akzeptanzkriterien in Checkbox-Tasks ueberfuehren. Format: `- [ ] <Task> (Target: <Q/Jahr>)`.
-
-<!-- Status: [ ] open  [~] in progress  [x] done  [I] Issue  [P] PR  [?] blocked  [!] unclear -->
 
 # Security Module Roadmap
 
@@ -137,7 +136,7 @@ Production-grade security stack with transport/auth/access-control, encryption/k
 
 This module is scoped to **Wave C — Security Production Validation** in the program-level wave model.
 Wave C begins only after Wave B exit criteria are met.
-See [[`../../ROADMAP.md`|ROADMAP]] for the full Wave A → B → C → D gate model and exit criteria.
+See [`../../ROADMAP.md`](https://github.com/makr-code/ThemisDB/blob/develop/ROADMAP.md) for the full Wave A → B → C → D gate model and exit criteria.
 
 ### Wave C Scope for `security`
 - [x] Security: complete Vault/HSM/PKI integration validation, provider failover, real RLS/query workloads, concurrent policy updates, and policy-conflict edge cases (`tests/security/test_security_wavec_production_validation_focused.cpp`) (Target: Q4 2026, done: 2026-08-17)
@@ -152,3 +151,8 @@ See [[`../../ROADMAP.md`|ROADMAP]] for the full Wave A → B → C → D gate mo
 
 ### Dependencies on Later Waves
 - Wave D operability hardening depends on stable Wave C security controls.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

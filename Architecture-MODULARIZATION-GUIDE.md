@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-MODULARIZATION-GUIDE | source: docs/architecture/MODULARIZATION_GUIDE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # ThemisDB Modularization Guide (v1.4.0)
 
 ## Overview
@@ -297,3 +298,8 @@ On Windows with MSVC:
 - [export.h](../../include/themis/export.h) - Export macros
 - [CMakeLists.txt (root)](../../CMakeLists.txt) - Root build configuration
 - [CMakeLists.txt (cmake)](../../cmake/CMakeLists.txt) - Main build system integration
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

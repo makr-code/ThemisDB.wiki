@@ -1,0 +1,28 @@
+<!-- wiki-page: ADR-adr-e2-002-hardware-profile-strategy | source: docs/adr/adr-e2-002-hardware-profile-strategy.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+# ADR E2-002: Hardware profile strategy
+
+## Status
+
+Proposed
+
+## Context
+
+This ADR reserves the decision record for the work planned in `docs/EPIC2_HARDWARE_PROFILES.md`.
+It should be completed before Phase 2 implementation begins for the owning sub-issue.
+
+## Decision
+
+- [ ] Document the decision once the contract review is complete.
+
+## Consequences
+
+- [ ] Record expected trade-offs, rejected options, and compatibility impact.
+
+## Follow-up
+
+- [ ] Link implementation PRs, tests, and benchmarks that enforce the decision.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

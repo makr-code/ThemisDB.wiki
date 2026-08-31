@@ -1,3 +1,4 @@
+<!-- wiki-page: Governance-SOURCECODE-COMPLIANCE-GOVERNANCE | source: docs/governance/SOURCECODE_COMPLIANCE_GOVERNANCE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Sourcecode Compliance & Governance – Analysebericht
 
 **Stand:** 2026-04-21
@@ -894,3 +895,8 @@ DOCTYPE-Deklarationen nicht. XXE-Angriffe auf den SAML-Parser sind daher nicht m
 - CORS / Browser Security (GAP-012)
 - Random Number Generation (GAP-019)
 - Shell Command Injection (GAP-014, GAP-015)
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-WAL-GRPC-MTLS-CONFIGURATION | source: docs/architecture/WAL_GRPC_MTLS_CONFIGURATION.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # WAL gRPC mTLS Configuration Guide
 
 ## Overview
@@ -330,3 +331,8 @@ grpcurl -cacert ca.crt \
 - [OpenSSL Documentation](https://www.openssl.org/docs/)
 - [cert-manager Documentation](https://cert-manager.io/docs/)
 - ThemisDB Security Architecture: See `docs/SECURITY.md`
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

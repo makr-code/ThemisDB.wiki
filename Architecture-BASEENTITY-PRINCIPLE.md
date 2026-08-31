@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-BASEENTITY-PRINCIPLE | source: docs/architecture/BASEENTITY_PRINCIPLE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # BaseEntity Principle in ThemisDB LoRA Framework
 
 ## 📖 Understanding BaseEntity
@@ -334,3 +335,8 @@ Continue following BaseEntity principle for:
 
 *Generated: 2026-01-11*
 *Status: BaseEntity principle correctly implemented*
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

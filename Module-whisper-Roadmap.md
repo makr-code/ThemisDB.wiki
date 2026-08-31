@@ -1,10 +1,7 @@
+<!-- wiki-page: Module-whisper-Roadmap | source: src/whisper/ROADMAP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 > **Roadmap-Hinweis:** Vage Bullets ohne Akzeptanzkriterien in Checkbox-Tasks überführen. Format: `- [ ] <Task> (Target: <Q/Jahr>)`.
 
 # Whisper Plugin Roadmap
-
-<!-- Status: [ ] open  [~] in progress  [x] done  [I] Issue  [P] PR  [?] blocked  [!] unclear -->
-<!-- Roadmap-Status: current | validated: 2026-08-09 | Primary: src/whisper/ -->
-<!-- Links: README.md · ARCHITECTURE.md · FUTURE_ENHANCEMENTS.md -->
 
 ## Current Status
 
@@ -118,7 +115,7 @@ v2.3.0 — Thread-safe. MP3/OGG input via FFmpeg adapter. Streaming, VAD and opt
 
 ## Latente Symbole (Unused-Functions-Audit)
 
-_Stand: 2026-04-20 – Quelle: [[`src/UNUSED_FUNCTIONS_REPORT.md`|UNUSED-FUNCTIONS-REPORT]]_
+_Stand: 2026-04-20 – Quelle: [`src/UNUSED_FUNCTIONS_REPORT.md`](https://github.com/makr-code/ThemisDB/blob/develop/src/UNUSED_FUNCTIONS_REPORT.md)_
 
 ### 🧪 NUR_TESTS (implementiert, kein Produktions-Aufrufer)
 
@@ -137,7 +134,7 @@ _Stand: 2026-04-20 – Quelle: [[`src/UNUSED_FUNCTIONS_REPORT.md`|UNUSED-FUNCTIO
 This module is a **contributing module** in the program-level Wave A → B → C → D execution model.
 It does not own a primary wave deliverable but must remain `release_critical`-green throughout all waves
 and must deliver Wave D operability improvements in Q1 2027.
-See [[`../../ROADMAP.md`|ROADMAP]] for the full wave model and exit criteria.
+See [`../../ROADMAP.md`](https://github.com/makr-code/ThemisDB/blob/develop/ROADMAP.md) for the full wave model and exit criteria.
 
 ### Wave D Contribution for `whisper`
 - [ ] Deliver or validate distributed tracing, high-cardinality stress coverage, exporter reliability, and operator remediation hints as applicable to this module (Target: Q1 2027)
@@ -153,3 +150,8 @@ See [[`../../ROADMAP.md`|ROADMAP]] for the full wave model and exit criteria.
 - [ ] This module's distributed/acceleration paths fail closed (Target: Q1 2027)
 - [ ] Benchmark-backed p95/p99 baselines exist on representative hardware (Target: Q1 2027)
 - [ ] Operator-critical paths have diagnostics, alerts, and runbooks (Target: Q1 2027)
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

@@ -1,3 +1,4 @@
+<!-- wiki-page: Developer-AI-METADATA-AND-PROVENANCE | source: ai_context/developer_llm_wiki/AI_METADATA_AND_PROVENANCE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Developer LLM Wiki -- Canonical AI Metadata and Provenance
 
 Datum: 2026-08-21
@@ -127,3 +128,8 @@ Primary (Quelle der Wahrheit): include/llm_wiki/llm_wiki_plugin_interface.h, ai_
 - Dieser Metadatensatz ist die kanonische Basis fuer AI-nahe Inhalte in ThemisDB.
 - Die Wiki-LLM ist nur ein erster grosser Verbraucher dieser Canonical-Layer.
 - Alle weiteren AI-nahe Module sollen dieselbe Provenienzlogik verwenden.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

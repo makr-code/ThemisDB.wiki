@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-CRYPTO-AND-KEYS | source: docs/architecture/CRYPTO_AND_KEYS.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Crypto and Key Management Cross-Module Architecture
 
 **Level:** L4 - Publication-Oriented Cross-Module Context  
@@ -788,3 +789,8 @@ watch -n 60 'themis-cli cache-stats'
 **Last Security Review:** 2026-08-08  
 **Next Review Due:** 2027-08-08  
 **Last Update:** 2026-08-08
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

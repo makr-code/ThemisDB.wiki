@@ -1,3 +1,4 @@
+<!-- wiki-page: Developer-INDEX | source: ai_context/developer_llm_wiki/INDEX.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Developer LLM Wiki — Index
 
 Datum: 2026-08-31
@@ -14,12 +15,12 @@ Primary (Quelle der Wahrheit): DOCUMENTATION_GOVERNANCE.md, ROADMAP.md, FUTURE_E
 
 ## Artefakte
 
-- [[MODULES_AND_APIS.md|MODULES-AND-APIS]]
-- [[BUILD_TEST_CI_AND_OPERATIONS.md|BUILD-TEST-CI-AND-OPERATIONS]]
-- [[GOVERNANCE_AND_ROADMAP.md|GOVERNANCE-AND-ROADMAP]]
+- [[MODULES_AND_APIS.md|Developer-MODULES-AND-APIS]]
+- [[BUILD_TEST_CI_AND_OPERATIONS.md|Developer-BUILD-TEST-CI-AND-OPERATIONS]]
+- [[GOVERNANCE_AND_ROADMAP.md|Developer-GOVERNANCE-AND-ROADMAP]]
 - [SOURCE_MANIFEST.json](SOURCE_MANIFEST.json)
 - [WIKI_STATUS.json](WIKI_STATUS.json)
-- [[WIKI_DELTA_REPORT.md|WIKI-DELTA-REPORT]]
+- [[WIKI_DELTA_REPORT.md|Developer-WIKI-DELTA-REPORT]]
 
 ## Source Distribution
 
@@ -36,3 +37,8 @@ Primary (Quelle der Wahrheit): DOCUMENTATION_GOVERNANCE.md, ROADMAP.md, FUTURE_E
 4. CI-/Workflow- und Script-Metadaten
 
 Bei widerspruechlichen Aussagen wird markiert statt still ueberschrieben.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

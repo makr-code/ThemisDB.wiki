@@ -1,3 +1,4 @@
+<!-- wiki-page: Governance-RELEASE-PROMOTION-GATE-POLICY | source: docs/governance/RELEASE_PROMOTION_GATE_POLICY.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Release Promotion Gate Policy
 
 **Document:** ThemisDB Release Quality Gates  
@@ -222,3 +223,8 @@ This log is immutable (append-only) and used for compliance audits and root caus
 - **Monthly:** Security lead reviews Tier 0 security gate status
 - **Quarterly:** Full gate policy review; adjust thresholds if needed
 - **Annually:** Policy compliance audit against release tag history
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

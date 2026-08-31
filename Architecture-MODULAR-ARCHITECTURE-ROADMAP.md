@@ -1,9 +1,10 @@
+<!-- wiki-page: Architecture-MODULAR-ARCHITECTURE-ROADMAP | source: docs/architecture/MODULAR_ARCHITECTURE_ROADMAP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # CMake Modular Architecture - Implementation Roadmap
 
 **Version**: 1.0  
 **Date**: 2026-01-12  
 **Status**: 📋 Planning Phase  
-**Related**: [[CMAKE_MODULAR_ARCHITECTURE.md|CMAKE-MODULAR-ARCHITECTURE]]
+**Related**: [[CMAKE_MODULAR_ARCHITECTURE.md|Architecture-CMAKE-MODULAR-ARCHITECTURE]]
 
 ---
 
@@ -784,10 +785,10 @@ If critical issues arise during refactoring:
 
 ## Related Documentation
 
-- [[CMAKE_MODULAR_ARCHITECTURE.md|CMAKE-MODULAR-ARCHITECTURE]] - Target architecture description
-- [[FEATURE_FLAGS_REFERENCE.md|FEATURE-FLAGS-REFERENCE]] - Feature flag documentation
-- [[MIGRATION_GUIDE_v13_v14.md|MIGRATION-GUIDE-v13-v14]] - Previous migration guide
-- [[DOCUMENTATION_SOURCE_CODE_GAP_ANALYSIS.md|DOCUMENTATION-SOURCE-CODE-GAP-ANALYSIS]] - Gap analysis that identified this issue
+- [[CMAKE_MODULAR_ARCHITECTURE.md|Architecture-CMAKE-MODULAR-ARCHITECTURE]] - Target architecture description
+- [[FEATURE_FLAGS_REFERENCE.md|Architecture-FEATURE-FLAGS-REFERENCE]] - Feature flag documentation
+- [[MIGRATION_GUIDE_v13_v14.md|Architecture-MIGRATION-GUIDE-v13-v14]] - Previous migration guide
+- [DOCUMENTATION_SOURCE_CODE_GAP_ANALYSIS.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/Audit/DOCUMENTATION_SOURCE_CODE_GAP_ANALYSIS.md) - Gap analysis that identified this issue
 
 ---
 
@@ -805,3 +806,8 @@ If critical issues arise during refactoring:
 **Document Maintainer:** ThemisDB Build System Team  
 **Last Updated:** 2026-04-06  
 **Next Review:** After Phase 1 completion
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

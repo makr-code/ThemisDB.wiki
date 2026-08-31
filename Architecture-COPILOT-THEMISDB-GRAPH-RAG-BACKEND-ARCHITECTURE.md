@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-COPILOT-THEMISDB-GRAPH-RAG-BACKEND-ARCHITECTURE | source: docs/architecture/COPILOT_THEMISDB_GRAPH_RAG_BACKEND_ARCHITECTURE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # ThemisDB as Copilot Backend
 
 ## Executive Summary
@@ -453,3 +454,8 @@ Estimated total program (parallelized 3-4 engineers): 8-14 calendar weeks
 
 ## Practical Recommendation
 Implement ThemisDB as the grounded retrieval + MCP tool backend first, and keep model generation pluggable. This gives the fastest path to a production-credible Copilot coding assistant with measurable cost reduction and stronger factual grounding.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

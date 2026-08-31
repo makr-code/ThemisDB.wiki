@@ -1,3 +1,4 @@
+<!-- wiki-page: Governance-PR-VERSION-TARGETING-BACKFILL | source: docs/governance/PR_VERSION_TARGETING_BACKFILL.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # PR Version Targeting Backfill Guide
 
 > **Purpose:** Guidance for backfilling existing open PRs with version targeting metadata  
@@ -180,7 +181,7 @@ fi
    
    **Target Version:** v2.5.0-alpha1
    
-   <!-- Justify the version choice -->
+   
    This PR adds query optimization APIs planned for v2.5.0-alpha1 per ROADMAP.
    ```
 5. Save the PR description
@@ -354,12 +355,12 @@ If the version targeting policy causes issues:
 
 ## 7. Related Documents
 
-- [[docs/governance/PR_VERSION_TARGETING.md|PR-VERSION-TARGETING]] — Full version targeting policy
-- [[.github/pull_request_template.md|pull-request-template]] — PR template with Target Version field
-- [[GITHUB_MILESTONES_SETUP.md|GITHUB-MILESTONES-SETUP]] — Milestone creation and management
-- [[RELEASE_VALIDATION_CHECKLIST.md|RELEASE-VALIDATION-CHECKLIST]] — Pre-release checklist
-- [[VERSIONING.md|VERSIONING]] — Version format rules
-- [[RELEASE_STRATEGY.md|RELEASE-STRATEGY]] — Release process
+- [[docs/governance/PR_VERSION_TARGETING.md|Governance-PR-VERSION-TARGETING]] — Full version targeting policy
+- [.github/pull_request_template.md](https://github.com/makr-code/ThemisDB/blob/develop/.github/pull_request_template.md) — PR template with Target Version field
+- [[GITHUB_MILESTONES_SETUP.md|Governance-GITHUB-MILESTONES-SETUP]] — Milestone creation and management
+- [[RELEASE_VALIDATION_CHECKLIST.md|Governance-RELEASE-VALIDATION-CHECKLIST]] — Pre-release checklist
+- [VERSIONING.md](https://github.com/makr-code/ThemisDB/blob/develop/VERSIONING.md) — Version format rules
+- [RELEASE_STRATEGY.md](https://github.com/makr-code/ThemisDB/blob/develop/RELEASE_STRATEGY.md) — Release process
 
 ---
 
@@ -367,3 +368,8 @@ If the version targeting policy causes issues:
 **Expected Backfill Date:** [Fill in when completed]  
 **Backfill Completed By:** [Name]  
 **Status:** PENDING / IN PROGRESS / COMPLETE
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

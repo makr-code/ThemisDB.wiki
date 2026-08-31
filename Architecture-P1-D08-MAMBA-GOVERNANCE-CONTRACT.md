@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-P1-D08-MAMBA-GOVERNANCE-CONTRACT | source: docs/architecture/P1_D08_MAMBA_GOVERNANCE_CONTRACT.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 /**
  * @file P1_D08_MAMBA_GOVERNANCE_CONTRACT.md
  * @brief Mamba SSM State Lifecycle: Security and Governance Boundaries (Phase 1)
@@ -300,3 +301,8 @@ Testing:     ________________________  Date: ___________
 **Document Status:** PENDING HUMAN SIGN-OFF  
 **Blocking Gate:** P1-GATE-07 (Mamba Governance Contract approved)  
 **Next Phase Dependency:** P2-D04 (RocksDB backend) requires this contract to be approved
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

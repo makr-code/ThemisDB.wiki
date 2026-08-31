@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-THEMIS-CORE-GUIDE | source: docs/architecture/THEMIS_CORE_GUIDE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Themis Core Framework – Developer Guide
 
 > **Version:** 1.7.0  
@@ -577,3 +578,8 @@ jobs:
 | Class | Key Methods | Description |
 |---|---|---|
 | `LicenseClient` | `activate()`, `validate()`, `refresh()`, `getMachineFingerprint()` | License activation |
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

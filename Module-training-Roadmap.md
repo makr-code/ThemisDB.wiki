@@ -1,8 +1,5 @@
+<!-- wiki-page: Module-training-Roadmap | source: src/training/ROADMAP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Training Module Roadmap
-
-<!-- Status: [ ] open  [~] in progress  [x] done  [I] issue  [P] PR  [?] blocked  [!] unclear -->
-<!-- Status: current | validated: 2026-05-31 | issue #5678 verification: 2026-08-07 ✓ -->
-<!-- Links: README.md · ARCHITECTURE.md · FUTURE_ENHANCEMENTS.md · TRAINING_PHASE_ACCEPTANCE_CHECKLIST.md -->
 
 ## Current Status
 
@@ -106,3 +103,8 @@ Production-usable training runtime exists for labeling, enrichment, LoRA/AdaLoRA
 ## Breaking Changes
 
 No breaking training contract planned. Any contract-breaking change requires migration notes and changelog entry before merge.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

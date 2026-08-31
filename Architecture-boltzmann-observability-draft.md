@@ -1,9 +1,10 @@
+<!-- wiki-page: Architecture-boltzmann-observability-draft | source: docs/architecture/boltzmann_observability_draft.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Boltzmann-Inspired Observability Layer — Architecture Draft
 
 **Status:** ACTIVE_DRAFT v0.1
 **Date:** June 2026
 **Related research paper:** [`research/boltzmann_flare_rag_monitoring.tex`](../../research/boltzmann_flare_rag_monitoring.tex)
-**Related performance doc:** [[`docs/performance/boltzmann_observability_expectations.md`|boltzmann-observability-expectations]]
+**Related performance doc:** [`docs/performance/boltzmann_observability_expectations.md`](https://github.com/makr-code/ThemisDB/blob/develop/docs/performance/boltzmann_observability_expectations.md)
 
 ---
 
@@ -596,3 +597,8 @@ The Boltzmann observability layer is **complementary, not competitive**:
 *This document is an ACTIVE_DRAFT. All design decisions are subject to
 revision. See [research/boltzmann_flare_rag_monitoring.tex](../../research/boltzmann_flare_rag_monitoring.tex)
 for the scientific foundations and evaluation protocol.*
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

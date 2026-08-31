@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-GPU-ARCHITECTURE-REVIEW-TEMPLATE | source: docs/architecture/GPU_ARCHITECTURE_REVIEW_TEMPLATE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # GPU Architecture Review Template
 
 **Purpose:** Structured template for human architecture reviews of GPU/VRAM changes in ThemisDB.  
@@ -17,16 +18,16 @@
 | **PR / Branch** | PR #XXXX / `branch-name` |
 | **Related Issue** | #XXXX |
 | **Scope** | (e.g., Memory Manager consolidation / Kernel dispatcher / Multi-GPU) |
-| **Design Doc** | [[GPU_VRAM_REFACTORING_DESIGN.md|GPU-VRAM-REFACTORING-DESIGN]] |
-| **Architecture Diagram** | [[GPU_VRAM_ORCHESTRATION_ARCHITECTURE.md|GPU-VRAM-ORCHESTRATION-ARCHITECTURE]] |
+| **Design Doc** | [GPU_VRAM_REFACTORING_DESIGN.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/en/gpu/GPU_VRAM_REFACTORING_DESIGN.md) |
+| **Architecture Diagram** | [GPU_VRAM_ORCHESTRATION_ARCHITECTURE.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/en/gpu/GPU_VRAM_ORCHESTRATION_ARCHITECTURE.md) |
 
 ---
 
 ## 1. Scope Confirmation
 
-- [ ] The change is aligned with the target architecture in [[GPU_VRAM_ORCHESTRATION_ARCHITECTURE.md|GPU-VRAM-ORCHESTRATION-ARCHITECTURE]].
+- [ ] The change is aligned with the target architecture in [GPU_VRAM_ORCHESTRATION_ARCHITECTURE.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/en/gpu/GPU_VRAM_ORCHESTRATION_ARCHITECTURE.md).
 - [ ] The change scope is minimal and targeted (no unrelated refactoring bundled).
-- [ ] The phase gate from [[GPU_VRAM_REFACTORING_DESIGN.md|GPU-VRAM-REFACTORING-DESIGN]] applicable to this change has been completed.
+- [ ] The phase gate from [GPU_VRAM_REFACTORING_DESIGN.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/en/gpu/GPU_VRAM_REFACTORING_DESIGN.md) applicable to this change has been completed.
 
 **Notes:**
 
@@ -64,7 +65,7 @@
 - [ ] Stream/command-queue lifecycle is owned exclusively by `StreamManager`.
 - [ ] Observability (profiling, memory pressure, audit logging) is isolated in `GPUObservability` / dedicated classes.
 - [ ] OOM recovery logic is owned exclusively by `GPUSafeFail`.
-- [ ] No class has more than two primary concerns from the [[responsibility matrix|GPU-VRAM-REFACTORING-DESIGN]].
+- [ ] No class has more than two primary concerns from the [responsibility matrix](https://github.com/makr-code/ThemisDB/blob/develop/docs/en/gpu/GPU_VRAM_REFACTORING_DESIGN.md).
 
 **Outstanding issues:**
 
@@ -124,8 +125,8 @@
 ## 9. Documentation
 
 - [ ] Doxygen comments updated for all modified public API methods.
-- [ ] [[GPU_VRAM_ORCHESTRATION_ARCHITECTURE.md|GPU-VRAM-ORCHESTRATION-ARCHITECTURE]] updated if architecture changed.
-- [ ] [[GPU_VRAM_REFACTORING_DESIGN.md|GPU-VRAM-REFACTORING-DESIGN]] phase checklist items marked `[x]` for completed work.
+- [ ] [GPU_VRAM_ORCHESTRATION_ARCHITECTURE.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/en/gpu/GPU_VRAM_ORCHESTRATION_ARCHITECTURE.md) updated if architecture changed.
+- [ ] [GPU_VRAM_REFACTORING_DESIGN.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/en/gpu/GPU_VRAM_REFACTORING_DESIGN.md) phase checklist items marked `[x]` for completed work.
 - [ ] No new stubs, simulations, or legacy fallback paths without explicit human approval and marking.
 
 **Outstanding issues:**
@@ -181,9 +182,14 @@
 
 ## Appendix: Quick Reference Links
 
-- [[GPU/VRAM Orchestration Architecture|GPU-VRAM-ORCHESTRATION-ARCHITECTURE]]
-- [[GPU/VRAM Refactoring Design|GPU-VRAM-REFACTORING-DESIGN]]
-- [[GPU Master Tracking|GPU-MASTER-TRACKING]]
-- [[GPU Vector Indexing Architecture|GPU-VECTOR-INDEXING-ARCHITECTURE]]
-- [[Multi-GPU Implementation Summary V2|MULTI-GPU-IMPLEMENTATION-SUMMARY-V2]]
+- [GPU/VRAM Orchestration Architecture](https://github.com/makr-code/ThemisDB/blob/develop/docs/en/gpu/GPU_VRAM_ORCHESTRATION_ARCHITECTURE.md)
+- [GPU/VRAM Refactoring Design](https://github.com/makr-code/ThemisDB/blob/develop/docs/en/gpu/GPU_VRAM_REFACTORING_DESIGN.md)
+- [GPU Master Tracking](https://github.com/makr-code/ThemisDB/blob/develop/docs/en/gpu/GPU_MASTER_TRACKING.md)
+- [GPU Vector Indexing Architecture](https://github.com/makr-code/ThemisDB/blob/develop/docs/en/gpu/GPU_VECTOR_INDEXING_ARCHITECTURE.md)
+- [Multi-GPU Implementation Summary V2](https://github.com/makr-code/ThemisDB/blob/develop/docs/en/gpu/MULTI_GPU_IMPLEMENTATION_SUMMARY_V2.md)
 - **Main Issue:** [#5383](https://github.com/makr-code/ThemisDB/issues/5383)
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

@@ -1,3 +1,4 @@
+<!-- wiki-page: Governance-PHASE-DEPENDENCY-GRAPH | source: docs/governance/PHASE_DEPENDENCY_GRAPH.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Phase Dependency Graph
 
 **Document:** Cross-Module Phase Prerequisites and Dependencies  
@@ -283,3 +284,8 @@ None detected; all active phases have prerequisites MET.
 - `PHASE_CLOSURE_POLICY.md` — Phase advancement blocked until prerequisites met
 - `.github/scripts/module_phase_verifier.py` — Generates this document weekly
 - `ROADMAP.md` — Current phase state for all modules
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

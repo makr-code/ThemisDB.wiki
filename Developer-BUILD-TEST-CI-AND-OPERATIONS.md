@@ -1,3 +1,4 @@
+<!-- wiki-page: Developer-BUILD-TEST-CI-AND-OPERATIONS | source: ai_context/developer_llm_wiki/BUILD_TEST_CI_AND_OPERATIONS.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Developer LLM Wiki — Build/Test/CI/Operations
 
 Datum: 2026-08-31
@@ -402,3 +403,8 @@ Status: Active
 - Kategorie: build_test_ci
 - Hash: `ca9f7c7968669be6`
 - Titel: (binary or unreadable)
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

@@ -1,3 +1,4 @@
+<!-- wiki-page: Governance-GITHUB-MILESTONES-SETUP | source: docs/governance/GITHUB_MILESTONES_SETUP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # GitHub Milestones Setup & Release Manager Checklist
 
 > **Purpose:** Reference guide for creating and managing GitHub milestones aligned with version targeting policy  
@@ -83,7 +84,7 @@ Use this template when creating each milestone:
 **Planned Date:** 2026-09-30  
 
 ## Scope
-See [[ROADMAP.md — v2.5.0 Alpha Phase|ROADMAP]]
+See [ROADMAP.md — v2.5.0 Alpha Phase](https://github.com/makr-code/ThemisDB/blob/develop/ROADMAP.md)
 
 Focus areas:
 - Query optimization APIs
@@ -98,9 +99,9 @@ Focus areas:
 None planned for alpha.
 
 ## More Info
-- [[RELEASE_STRATEGY.md|RELEASE-STRATEGY]]
-- [[VERSIONING.md|VERSIONING]]
-- [[PR Version Targeting Policy|PR-VERSION-TARGETING]]
+- [RELEASE_STRATEGY.md](https://github.com/makr-code/ThemisDB/blob/develop/RELEASE_STRATEGY.md)
+- [VERSIONING.md](https://github.com/makr-code/ThemisDB/blob/develop/VERSIONING.md)
+- [[PR Version Targeting Policy|Governance-PR-VERSION-TARGETING]]
 ```
 
 #### For Stable Versions
@@ -113,7 +114,7 @@ None planned for alpha.
 **Release Date:** 2026-08-25  
 
 ## Scope
-See [[ROADMAP.md — v2.4.0 Release|ROADMAP]]
+See [ROADMAP.md — v2.4.0 Release](https://github.com/makr-code/ThemisDB/blob/develop/ROADMAP.md)
 
 Major features:
 - User storage encryption
@@ -124,8 +125,8 @@ Major features:
 [GitHub Releases — v2.4.0](https://github.com/makr-code/ThemisDB/releases/tag/v2.4.0)
 
 ## Support
-- [[SUPPORT.md|SUPPORT]]
-- [[Security Patching Policy|SECURITY]]
+- [SUPPORT.md](https://github.com/makr-code/ThemisDB/blob/develop/SUPPORT.md)
+- [Security Patching Policy](https://github.com/makr-code/ThemisDB/blob/develop/SECURITY.md)
 ```
 
 #### For Patch/Hotfix Versions
@@ -159,7 +160,7 @@ Work in this milestone is triaged quarterly by the release manager:
 - Assigned to upcoming releases (v2.5.0-alpha1, v2.6.0, etc.)
 - Or deprioritized/closed if no longer relevant
 
-See [[PR Version Targeting Policy|PR-VERSION-TARGETING]] for triage process.
+See [[PR Version Targeting Policy|Governance-PR-VERSION-TARGETING]] for triage process.
 ```
 
 ---
@@ -264,19 +265,24 @@ Currently, version targeting is **manual**. Future enhancements (Block 2):
 - [ ] Automated CHANGELOG.md entry creation from PR metadata
 - [ ] Pre-merge check: ensure PR has a valid target version milestone
 
-See [[docs/governance/PR_VERSION_TARGETING.md §3|PR-VERSION-TARGETING]] for planned automation.
+See [[docs/governance/PR_VERSION_TARGETING.md §3|Governance-PR-VERSION-TARGETING]] for planned automation.
 
 ---
 
 ## 7. Related Documents
 
-- [[docs/governance/PR_VERSION_TARGETING.md|PR-VERSION-TARGETING]] — Full PR version targeting policy
-- [[VERSIONING.md|VERSIONING]] — Version format and SemVer rules
-- [[RELEASE_STRATEGY.md|RELEASE-STRATEGY]] — Release process and gates
-- [[ROADMAP.md|ROADMAP]] — Planned features and timeline
-- [[CHANGELOG.md|CHANGELOG]] — Full release history
+- [[docs/governance/PR_VERSION_TARGETING.md|Governance-PR-VERSION-TARGETING]] — Full PR version targeting policy
+- [VERSIONING.md](https://github.com/makr-code/ThemisDB/blob/develop/VERSIONING.md) — Version format and SemVer rules
+- [RELEASE_STRATEGY.md](https://github.com/makr-code/ThemisDB/blob/develop/RELEASE_STRATEGY.md) — Release process and gates
+- [ROADMAP.md](https://github.com/makr-code/ThemisDB/blob/develop/ROADMAP.md) — Planned features and timeline
+- [CHANGELOG.md](https://github.com/makr-code/ThemisDB/blob/develop/CHANGELOG.md) — Full release history
 
 ---
 
 **Governance Status:** Active  
 **Next Review:** 2026-09-18 (post-first-release)
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

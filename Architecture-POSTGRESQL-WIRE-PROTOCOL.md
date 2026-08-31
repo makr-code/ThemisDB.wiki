@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-POSTGRESQL-WIRE-PROTOCOL | source: docs/architecture/POSTGRESQL_WIRE_PROTOCOL.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # PostgreSQL Wire Protocol Implementation Guide
 
 ## Overview
@@ -310,3 +311,8 @@ DBeaver SQL IDE:
 - [PostgreSQL Frontend/Backend Protocol](https://www.postgresql.org/docs/current/protocol.html)
 - [PostgreSQL Wire Protocol Documentation](https://www.postgresql.org/docs/current/protocol-message-formats.html)
 - [PostgreSQL Error Codes](https://www.postgresql.org/docs/current/errcodes-appendix.html)
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

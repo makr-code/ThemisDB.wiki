@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-ssm-gguf-mamba-status | source: docs/architecture/ssm-gguf-mamba-status.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # GGUF / llama.cpp SSM-Mamba Status (P0-D03)
 
 Status: current  
@@ -50,3 +51,8 @@ P0-D03 outcome: **negative for direct production Mamba enablement, positive for 
 - Bind any future state snapshot to `LLMQueryContext::snapshot_ts` for MVCC-consistent resume semantics.
 - Keep all persistent SSM state internal to ThemisDB-managed storage; no external sidecar database path.
 - Require tenant-isolated snapshot keys, auditable restore/invalidate events, and explicit fallback to the existing transformer/RAG path on state failure.
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

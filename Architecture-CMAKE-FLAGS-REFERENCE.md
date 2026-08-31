@@ -1,8 +1,9 @@
+<!-- wiki-page: Architecture-CMAKE-FLAGS-REFERENCE | source: docs/architecture/CMAKE_FLAGS_REFERENCE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # ThemisDB CMake Flags Reference
 
 **Version**: v1.3.0+  
 **Status**: Comprehensive Build System Documentation  
-**Related**: See [[FEATURE_FLAGS_REFERENCE.md|FEATURE-FLAGS-REFERENCE]] for detailed feature documentation
+**Related**: See [[FEATURE_FLAGS_REFERENCE.md|Architecture-FEATURE-FLAGS-REFERENCE]] for detailed feature documentation
 
 ## Overview
 
@@ -121,7 +122,7 @@ cmake -S . -B build -DTHEMIS_EDITION=ENTERPRISE -DTHEMIS_ENABLE_GRPC=OFF
 
 ## Core Feature Flags
 
-For detailed feature documentation, see [[FEATURE_FLAGS_REFERENCE.md|FEATURE-FLAGS-REFERENCE]].
+For detailed feature documentation, see [[FEATURE_FLAGS_REFERENCE.md|Architecture-FEATURE-FLAGS-REFERENCE]].
 
 ### THEMIS_ENABLE_LLM
 
@@ -601,8 +602,8 @@ cmake --fresh -S . -B build
 
 ## References
 
-- [[Feature Flags Reference|FEATURE-FLAGS-REFERENCE]] - Detailed feature documentation
-- [[CMake Modular Architecture|CMAKE-MODULAR-ARCHITECTURE]] - Build system design
+- [[Feature Flags Reference|Architecture-FEATURE-FLAGS-REFERENCE]] - Detailed feature documentation
+- [[CMake Modular Architecture|Architecture-CMAKE-MODULAR-ARCHITECTURE]] - Build system design
 - [vcpkg Documentation](https://vcpkg.io/) - Package manager reference
 - [OpenTelemetry](https://opentelemetry.io/) - Observability documentation
 
@@ -658,3 +659,8 @@ cmake --fresh -S . -B build
 - `VCPKG_TARGET_TRIPLET` (x64-windows | x64-linux | arm64-linux | etc.)
 
 **Total Flags**: 45+ configurable options
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

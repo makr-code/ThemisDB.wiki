@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-RAFT-CONSENSUS-DESIGN | source: docs/architecture/RAFT_CONSENSUS_DESIGN.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # Raft Consensus & Network Partition Handling Design
 
 ## Overview
@@ -377,3 +378,8 @@ config.read_quorum_size = 2;   // Strong consistency
 
 Copyright 2025 ThemisDB
 Licensed under MIT License
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)

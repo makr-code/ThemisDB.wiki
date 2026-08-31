@@ -1,3 +1,4 @@
+<!-- wiki-page: Architecture-ssm-plugin-interface-design-review | source: docs/architecture/ssm-plugin-interface-design-review.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
 # ISSMPlugin Interface Design Review (P1-D01)
 
 Status: proposed / blocked pending human approval  
@@ -78,3 +79,8 @@ Die folgende Empfehlung ist als Startpunkt für den menschlichen Review gedacht:
 
 Reviewer (human): ____________________  
 Datum: ____________________
+
+
+---
+
+_ThemisDB 1.9.0-beta_ · [[Home]] · [[Module-Index]] · [GitHub](https://github.com/makr-code/ThemisDB) · [Issues](https://github.com/makr-code/ThemisDB/issues)
