@@ -1,4 +1,4 @@
-<!-- wiki-page: Client-python | source: clients/python/README.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Client-python | source: clients/python/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 # ThemisDB Python SDK
 
 Official Python client for ThemisDB - A high-performance multi-model database.

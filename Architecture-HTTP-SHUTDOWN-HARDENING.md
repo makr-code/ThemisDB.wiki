@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-HTTP-SHUTDOWN-HARDENING | source: docs/architecture/HTTP_SHUTDOWN_HARDENING.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-HTTP-SHUTDOWN-HARDENING | source: docs/architecture/HTTP_SHUTDOWN_HARDENING.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
 # HTTP Graceful Shutdown Hardening
 
 **Module:** `server` — `http_shutdown_manager.h` / `http_shutdown_manager.cpp`  

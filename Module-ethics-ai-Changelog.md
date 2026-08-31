@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-ethics-ai-Changelog | source: src/ethics_ai/CHANGELOG.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-ethics-ai-Changelog | source: src/ethics_ai/CHANGELOG.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 > WARNING: Historical changelog entries describe implementation state at the time they were recorded.
 
 # Changelog - Ethics AI Module

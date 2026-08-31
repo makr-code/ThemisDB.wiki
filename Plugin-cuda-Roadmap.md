@@ -1,4 +1,4 @@
-<!-- wiki-page: Plugin-cuda-Roadmap | source: plugins/cuda/ROADMAP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Plugin-cuda-Roadmap | source: plugins/cuda/ROADMAP.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 # CUDA Acceleration Plugin – Roadmap
 
 ## Current Status

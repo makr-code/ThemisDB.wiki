@@ -1,4 +1,4 @@
-<!-- wiki-page: Client-ruby | source: clients/ruby/README.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Client-ruby | source: clients/ruby/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 # ThemisDB Ruby SDK
 
 Official Ruby client for ThemisDB - A high-performance multi-model database with native LLM integration.

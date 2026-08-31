@@ -1,4 +1,4 @@
-<!-- wiki-page: Governance-GITHUB-MILESTONES-SETUP | source: docs/governance/GITHUB_MILESTONES_SETUP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-GITHUB-MILESTONES-SETUP | source: docs/governance/GITHUB_MILESTONES_SETUP.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
 # GitHub Milestones Setup & Release Manager Checklist
 
 > **Purpose:** Reference guide for creating and managing GitHub milestones aligned with version targeting policy  

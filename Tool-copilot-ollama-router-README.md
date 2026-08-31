@@ -1,4 +1,4 @@
-<!-- wiki-page: Tool-copilot-ollama-router-README | source: tools/copilot-ollama-router/README.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tool-copilot-ollama-router-README | source: tools/copilot-ollama-router/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 # Copilot ↔ Ollama Router
 
 A VS Code extension that routes Copilot chat requests to a **local Ollama model** for

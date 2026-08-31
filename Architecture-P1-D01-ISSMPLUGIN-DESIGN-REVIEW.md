@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-P1-D01-ISSMPLUGIN-DESIGN-REVIEW | source: docs/architecture/P1_D01_ISSMPLUGIN_DESIGN_REVIEW.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-P1-D01-ISSMPLUGIN-DESIGN-REVIEW | source: docs/architecture/P1_D01_ISSMPLUGIN_DESIGN_REVIEW.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
 # P1-D01: ISSMPlugin Interface — Design Review and Sign-Off
 
 **Status:** Awaiting Human Architect Approval  

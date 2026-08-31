@@ -1,4 +1,4 @@
-<!-- wiki-page: Training-Doc-02-aql-referenz-kurzuebersicht | source: schulung/dokumente/02_aql_referenz_kurzuebersicht.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Training-Doc-02-aql-referenz-kurzuebersicht | source: schulung/dokumente/02_aql_referenz_kurzuebersicht.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 # AQL Referenz — Kurzübersicht
 
 > Schnellreferenz für die wichtigsten AQL-Klauseln, Operatoren und Built-in-Funktionen.

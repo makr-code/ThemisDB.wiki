@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-14-ecommerce-catalog | source: examples/14_ecommerce_catalog/README.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-14-ecommerce-catalog | source: examples/14_ecommerce_catalog/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`
 
 # E-Commerce Produktkatalog - Multi-Model Showcase mit ThemisDB

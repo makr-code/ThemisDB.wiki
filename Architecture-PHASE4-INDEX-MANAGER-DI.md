@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-PHASE4-INDEX-MANAGER-DI | source: docs/architecture/PHASE4_INDEX_MANAGER_DI.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-PHASE4-INDEX-MANAGER-DI | source: docs/architecture/PHASE4_INDEX_MANAGER_DI.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
 # Phase 4: IndexManager Refactoring - Dependency Injection Implementation
 
 ## Overview

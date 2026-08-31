@@ -1,4 +1,4 @@
-<!-- wiki-page: Branching-Strategy | source: BRANCHING_STRATEGY.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Branching-Strategy | source: BRANCHING_STRATEGY.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 # ThemisDB Branching Strategy
 
 > Status: Active

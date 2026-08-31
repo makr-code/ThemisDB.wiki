@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-10-drone-image-analysis | source: examples/10_drone_image_analysis/README.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-10-drone-image-analysis | source: examples/10_drone_image_analysis/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`
 
 # Drohnenbild-Analyse - KI-gestützte Echtzeit-Analyse mit LLM

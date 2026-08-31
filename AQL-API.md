@@ -1,4 +1,4 @@
-<!-- wiki-page: AQL-API | source: docs/aql/API.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: AQL-API | source: docs/aql/API.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
 # aql API
 
 Module placeholder for mirrored `src/aql` structure.

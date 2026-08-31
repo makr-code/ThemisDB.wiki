@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-replication-Changelog | source: src/replication/CHANGELOG.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-replication-Changelog | source: src/replication/CHANGELOG.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 > WARNING: Historical changelog entries describe implementation state at the time they were recorded.
 
 # Changelog - Replication Module

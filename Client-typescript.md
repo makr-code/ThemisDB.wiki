@@ -1,4 +1,4 @@
-<!-- wiki-page: Client-typescript | source: clients/typescript/README.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Client-typescript | source: clients/typescript/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 # ThemisDB TypeScript Binary Wire Protocol Client (Experimental)
 
 ⚠️ **EXPERIMENTAL** - This is an experimental binary wire protocol implementation for TypeScript/Node.js.

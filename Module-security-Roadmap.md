@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-security-Roadmap | source: src/security/ROADMAP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-security-Roadmap | source: src/security/ROADMAP.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 > **Roadmap-Hinweis:** Vage Bullets ohne Akzeptanzkriterien in Checkbox-Tasks ueberfuehren. Format: `- [ ] <Task> (Target: <Q/Jahr>)`.
 
 # Security Module Roadmap

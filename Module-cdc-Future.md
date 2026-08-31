@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-cdc-Future | source: src/cdc/FUTURE_ENHANCEMENTS.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-cdc-Future | source: src/cdc/FUTURE_ENHANCEMENTS.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 # CDC Module - Future Enhancements
 
 ## Scope

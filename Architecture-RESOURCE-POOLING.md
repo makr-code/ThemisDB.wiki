@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-RESOURCE-POOLING | source: docs/architecture/RESOURCE_POOLING.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-RESOURCE-POOLING | source: docs/architecture/RESOURCE_POOLING.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
 # Resource Pooling Architecture — P3-03
 
 **Version:** 1.0.0  

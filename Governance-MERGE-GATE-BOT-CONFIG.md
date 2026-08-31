@@ -1,4 +1,4 @@
-<!-- wiki-page: Governance-MERGE-GATE-BOT-CONFIG | source: docs/governance/MERGE_GATE_BOT_CONFIG.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-MERGE-GATE-BOT-CONFIG | source: docs/governance/MERGE_GATE_BOT_CONFIG.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
 # Merge Gate Bot Configuration
 
 **Document:** GitHub App & Automated Merge Gate Enforcement  

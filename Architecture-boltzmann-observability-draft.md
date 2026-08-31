@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-boltzmann-observability-draft | source: docs/architecture/boltzmann_observability_draft.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-boltzmann-observability-draft | source: docs/architecture/boltzmann_observability_draft.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
 # Boltzmann-Inspired Observability Layer — Architecture Draft
 
 **Status:** ACTIVE_DRAFT v0.1

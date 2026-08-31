@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-themis-Roadmap | source: src/themis/ROADMAP.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-themis-Roadmap | source: src/themis/ROADMAP.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 # Themis Core Module Roadmap
 
 ## Current Status

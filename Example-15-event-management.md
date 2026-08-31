@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-15-event-management | source: examples/15_event_management/README.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-15-event-management | source: examples/15_event_management/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`
 
 # Event Management System - Veranstaltungsmanagement mit ThemisDB

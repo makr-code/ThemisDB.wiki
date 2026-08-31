@@ -1,4 +1,4 @@
-<!-- wiki-page: Packaging-homebrew-Future | source: packaging/homebrew/FUTURE_ENHANCEMENTS.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Packaging-homebrew-Future | source: packaging/homebrew/FUTURE_ENHANCEMENTS.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 # FUTURE_ENHANCEMENTS
 
 ## packaging/homebrew

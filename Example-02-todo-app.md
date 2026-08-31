@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-02-todo-app | source: examples/02_todo_app/README.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-02-todo-app | source: examples/02_todo_app/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`
 
 # Todo-App - Aufgabenverwaltung mit ThemisDB

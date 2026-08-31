@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-llama-cpp-Architecture | source: src/llama_cpp/ARCHITECTURE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-llama-cpp-Architecture | source: src/llama_cpp/ARCHITECTURE.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 > **Architektur-Hinweis:** Klassen/Typen/Namespaces mit aktuellem Sourcecode abgleichen. Symbole, die nicht im Source gefunden werden, mit `` markieren.
 
 # llama_cpp Plugin — Architecture Guide

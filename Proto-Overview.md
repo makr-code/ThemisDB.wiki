@@ -1,4 +1,4 @@
-<!-- wiki-page: Proto-Overview | source: proto/README.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Proto-Overview | source: proto/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 # Protocol Buffer Definitions
 
 This directory contains Protocol Buffer (`.proto`) definitions for ThemisDB RPC communication.

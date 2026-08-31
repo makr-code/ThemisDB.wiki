@@ -1,4 +1,4 @@
-<!-- wiki-page: Security-Hardening-Guide | source: docs/security/THEMISDB_SECURITY_HARDENING_GUIDE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Security-Hardening-Guide | source: docs/security/THEMISDB_SECURITY_HARDENING_GUIDE.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 # ThemisDB Security Hardening in der Praxis
 
 **Ein sicherheitsorientierter, praxisnaher Leitfaden für Plattform- und Compliance-Teams**

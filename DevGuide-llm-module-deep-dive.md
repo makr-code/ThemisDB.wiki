@@ -1,4 +1,4 @@
-<!-- wiki-page: DevGuide-llm-module-deep-dive | source: DeveloperGuide/llm-module-deep-dive.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: DevGuide-llm-module-deep-dive | source: DeveloperGuide/llm-module-deep-dive.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 # LLM Module — Developer Guide & Contribution Standards
 
 **Status**: Active Development (Phase 6 Completed, Wave A in progress)  

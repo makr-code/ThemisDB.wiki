@@ -1,4 +1,4 @@
-<!-- wiki-page: Ops-LLM-METRICS-SCRAPE-TROUBLESHOOTING | source: docs/operations/llm/METRICS_SCRAPE_TROUBLESHOOTING.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Ops-LLM-METRICS-SCRAPE-TROUBLESHOOTING | source: docs/operations/llm/METRICS_SCRAPE_TROUBLESHOOTING.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 # Runbook: Metrics Scrape Troubleshooting
 
 **Component:** ThemisDB LLM module — Observability / Prometheus

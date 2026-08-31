@@ -1,4 +1,4 @@
-<!-- wiki-page: AQL-Reference | source: docs/aql/AQL_API_REFERENCE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: AQL-Reference | source: docs/aql/AQL_API_REFERENCE.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
 # AQL Public API Reference
 
 **Document Type:** Level 2 (Aggregated Developer Summary)  

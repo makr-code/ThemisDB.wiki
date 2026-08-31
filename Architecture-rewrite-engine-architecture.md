@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-rewrite-engine-architecture | source: docs/architecture/rewrite_engine_architecture.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-rewrite-engine-architecture | source: docs/architecture/rewrite_engine_architecture.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
 # Rewrite Engine Architecture
 
 ## Status

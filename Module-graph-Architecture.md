@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-graph-Architecture | source: src/graph/ARCHITECTURE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-graph-Architecture | source: src/graph/ARCHITECTURE.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 # Architecture - Graph Module
 
 ## ✅ L0 Verification Report (2026-06-25)

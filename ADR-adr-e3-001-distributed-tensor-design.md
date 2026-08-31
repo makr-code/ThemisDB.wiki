@@ -1,4 +1,4 @@
-<!-- wiki-page: ADR-adr-e3-001-distributed-tensor-design | source: docs/adr/adr-e3-001-distributed-tensor-design.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: ADR-adr-e3-001-distributed-tensor-design | source: docs/adr/adr-e3-001-distributed-tensor-design.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
 # ADR E3-001: Distributed tensor design
 
 ## Status

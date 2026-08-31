@@ -1,4 +1,4 @@
-<!-- wiki-page: Tool-gnn-README | source: tools/gnn/README.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tool-gnn-README | source: tools/gnn/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`
 
 # GNN Tools for ThemisDB

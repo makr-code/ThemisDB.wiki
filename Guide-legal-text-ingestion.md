@@ -1,4 +1,4 @@
-<!-- wiki-page: Guide-legal-text-ingestion | source: docs/guides/legal-text-ingestion.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Guide-legal-text-ingestion | source: docs/guides/legal-text-ingestion.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
 # Legal Text Ingestion Guide
 
 This guide explains how to configure and use ThemisDB's **LLM-driven semantic

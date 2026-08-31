@@ -1,4 +1,4 @@
-<!-- wiki-page: Ops-Runbook | source: docs/operations/OPERATIONS_RUNBOOK.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Ops-Runbook | source: docs/operations/OPERATIONS_RUNBOOK.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 # ThemisDB Operations Runbook
 
 **Version:** 1.0  

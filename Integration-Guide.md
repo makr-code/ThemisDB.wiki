@@ -1,4 +1,4 @@
-<!-- wiki-page: Integration-Guide | source: docs/INTEGRATION_GUIDE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Integration-Guide | source: docs/INTEGRATION_GUIDE.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
 # ThemisDB Integration Guide
 
 > How to integrate ThemisDB into your application, CI/CD pipeline, or existing system.

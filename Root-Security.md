@@ -1,4 +1,4 @@
-<!-- wiki-page: Root-Security | source: SECURITY.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Root-Security | source: SECURITY.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 <div align="center">
 
 # 🔐 Security Policy

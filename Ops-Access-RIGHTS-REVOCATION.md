@@ -1,4 +1,4 @@
-<!-- wiki-page: Ops-Access-RIGHTS-REVOCATION | source: docs/operations/access-management/RIGHTS_REVOCATION.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Ops-Access-RIGHTS-REVOCATION | source: docs/operations/access-management/RIGHTS_REVOCATION.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 # Rights Revocation Automation
 
 **Version:** 1.5.0  

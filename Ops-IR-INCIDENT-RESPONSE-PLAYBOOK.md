@@ -1,4 +1,4 @@
-<!-- wiki-page: Ops-IR-INCIDENT-RESPONSE-PLAYBOOK | source: docs/operations/incident-response/INCIDENT_RESPONSE_PLAYBOOK.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Ops-IR-INCIDENT-RESPONSE-PLAYBOOK | source: docs/operations/incident-response/INCIDENT_RESPONSE_PLAYBOOK.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 # Incident Response Playbook
 
 **Version:** 1.5.0  

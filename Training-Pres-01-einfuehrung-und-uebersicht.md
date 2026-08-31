@@ -1,4 +1,4 @@
-<!-- wiki-page: Training-Pres-01-einfuehrung-und-uebersicht | source: schulung/praesentation/01_einfuehrung_und_uebersicht.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Training-Pres-01-einfuehrung-und-uebersicht | source: schulung/praesentation/01_einfuehrung_und_uebersicht.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 ---
 marp: true
 theme: default

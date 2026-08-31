@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-query-Architecture | source: src/query/ARCHITECTURE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-query-Architecture | source: src/query/ARCHITECTURE.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 > **Architektur-Hinweis:** Klassen/Typen/Namespaces mit aktuellem Sourcecode abgleichen. Symbole, die nicht im Source gefunden werden, mit `` markieren.
 
 # Query Module — Architecture Guide

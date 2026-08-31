@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-core-Changelog | source: src/core/CHANGELOG.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-core-Changelog | source: src/core/CHANGELOG.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 > ⚠️ **Historisches Changelog** – Einträge beschreiben den Stand zum Zeitpunkt der Erstellung.
 
 # Changelog — Core Module

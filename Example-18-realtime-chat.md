@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-18-realtime-chat | source: examples/18_realtime_chat/README.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-18-realtime-chat | source: examples/18_realtime_chat/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`
 
 # Real-Time Chat Application - Echtzeit-Kommunikation mit ThemisDB

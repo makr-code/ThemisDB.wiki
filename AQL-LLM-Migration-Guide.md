@@ -1,4 +1,4 @@
-<!-- wiki-page: AQL-LLM-Migration-Guide | source: docs/aql/AQL_LLM_INTEGRATION_MIGRATION_GUIDE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: AQL-LLM-Migration-Guide | source: docs/aql/AQL_LLM_INTEGRATION_MIGRATION_GUIDE.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
 # AQL LLM Integration: Migration Guide for Users
 
 **Version:** 1.0  

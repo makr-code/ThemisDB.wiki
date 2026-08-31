@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-GPU-ARCHITECTURE-REVIEW-TEMPLATE | source: docs/architecture/GPU_ARCHITECTURE_REVIEW_TEMPLATE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-GPU-ARCHITECTURE-REVIEW-TEMPLATE | source: docs/architecture/GPU_ARCHITECTURE_REVIEW_TEMPLATE.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
 # GPU Architecture Review Template
 
 **Purpose:** Structured template for human architecture reviews of GPU/VRAM changes in ThemisDB.  

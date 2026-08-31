@@ -1,4 +1,4 @@
-<!-- wiki-page: AQL-Root-Overview | source: aql/README.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: AQL-Root-Overview | source: aql/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 # AQL (Advanced Query Language) - Formale Grammatik
 
 Dieses Verzeichnis enthält die formale Grammatikdefinition von ThemisDB's AQL in EBNF-Notation.

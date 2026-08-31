@@ -1,4 +1,4 @@
-<!-- wiki-page: Adapter-covina-fastapi-ingestion-Architecture | source: adapters/covina_fastapi_ingestion/ARCHITECTURE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Adapter-covina-fastapi-ingestion-Architecture | source: adapters/covina_fastapi_ingestion/ARCHITECTURE.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 # ARCHITECTURE
 
 ## Kontext

@@ -1,4 +1,4 @@
-<!-- wiki-page: Ops-LLM-QUOTA-TUNING | source: docs/operations/llm/QUOTA_TUNING.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Ops-LLM-QUOTA-TUNING | source: docs/operations/llm/QUOTA_TUNING.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 # Runbook: Quota Tuning Guide
 
 **Component:** ThemisDB LLM module — Scheduler and resource governance

@@ -1,4 +1,4 @@
-<!-- wiki-page: Governance-SOURCECODE-COMPLIANCE-GOVERNANCE | source: docs/governance/SOURCECODE_COMPLIANCE_GOVERNANCE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-SOURCECODE-COMPLIANCE-GOVERNANCE | source: docs/governance/SOURCECODE_COMPLIANCE_GOVERNANCE.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 # Sourcecode Compliance & Governance – Analysebericht
 
 **Stand:** 2026-04-21

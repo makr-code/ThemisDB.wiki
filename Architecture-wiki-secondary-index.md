@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-wiki-secondary-index | source: docs/architecture/wiki_secondary_index.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-wiki-secondary-index | source: docs/architecture/wiki_secondary_index.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
 # ADR: LLM Wiki Secondary Index — C++20 Hybrid Retrieval
 
 ## Context

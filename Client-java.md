@@ -1,4 +1,4 @@
-<!-- wiki-page: Client-java | source: clients/java/README.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Client-java | source: clients/java/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 # ThemisDB Java Client
 
 Java client library for ThemisDB multi-model database with full ACID transaction support.

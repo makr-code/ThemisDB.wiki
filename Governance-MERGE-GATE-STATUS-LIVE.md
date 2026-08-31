@@ -1,4 +1,4 @@
-<!-- wiki-page: Governance-MERGE-GATE-STATUS-LIVE | source: docs/governance/MERGE_GATE_STATUS_LIVE.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-MERGE-GATE-STATUS-LIVE | source: docs/governance/MERGE_GATE_STATUS_LIVE.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
 # Merge Gate Status Dashboard (Live)
 
 **Last Updated:** 2026-08-10T19:30:00Z  

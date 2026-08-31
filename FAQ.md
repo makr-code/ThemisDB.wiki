@@ -1,4 +1,4 @@
-<!-- wiki-page: FAQ | source: docs/FAQ.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: FAQ | source: docs/FAQ.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
 # Frequently Asked Questions (FAQ)
 
 ## Table of Contents

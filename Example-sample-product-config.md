@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-sample-product-config | source: examples/sample-product-config/README.md | generated: 2026-08-31T14:20:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-sample-product-config | source: examples/sample-product-config/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
 # Sample Product Config for GIUF
 
 This folder contains a product-agnostic sample configuration set for the generic installer framework.
