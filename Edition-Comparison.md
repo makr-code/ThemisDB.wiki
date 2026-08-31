@@ -288,7 +288,7 @@ The server will continue to work but won't provide features disabled in MINIMAL 
 
 ---
 
-**For detailed pricing and licensing information, contact sales@themisdb.com**
+**For detailed pricing and licensing information, contact sales@themisdb.org**
 
 **[[← Back to Documentation|Repository-README]]**
 
