@@ -1,4 +1,4 @@
-<!-- wiki-page: Plugin-ethics-ai-Roadmap | source: plugins/ethics_ai/ROADMAP.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Plugin-ethics-ai-Roadmap | source: plugins/ethics_ai/ROADMAP.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
 ## Wissenschaftliche Referenzen (IEEE Style)
 
 [1] S. Gehman et al., “RealToxicityPrompts: Evaluating Neural Toxic Degeneration in Language Models,” Findings of ACL: EMNLP, pp. 3356–3369, Nov. 2020, doi: 10.18653/v1/2020.findings-emnlp.301.

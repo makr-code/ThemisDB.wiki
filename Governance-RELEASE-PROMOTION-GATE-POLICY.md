@@ -1,4 +1,4 @@
-<!-- wiki-page: Governance-RELEASE-PROMOTION-GATE-POLICY | source: docs/governance/RELEASE_PROMOTION_GATE_POLICY.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-RELEASE-PROMOTION-GATE-POLICY | source: docs/governance/RELEASE_PROMOTION_GATE_POLICY.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
 # Release Promotion Gate Policy
 
 **Document:** ThemisDB Release Quality Gates  

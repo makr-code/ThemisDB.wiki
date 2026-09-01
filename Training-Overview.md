@@ -1,4 +1,4 @@
-<!-- wiki-page: Training-Overview | source: schulung/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Training-Overview | source: schulung/README.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
 # ThemisDB Schulungsunterlagen
 
 Willkommen beim ThemisDB-Schulungscurriculum. Dieses Verzeichnis enthält alle Materialien für eine strukturierte Einführung in ThemisDB — die hochperformante Multi-Model-Datenbank mit nativer KI-Integration.

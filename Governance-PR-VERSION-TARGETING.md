@@ -1,4 +1,4 @@
-<!-- wiki-page: Governance-PR-VERSION-TARGETING | source: docs/governance/PR_VERSION_TARGETING.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-PR-VERSION-TARGETING | source: docs/governance/PR_VERSION_TARGETING.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
 # PR Version Targeting Governance
 
 > **Status:** Active  

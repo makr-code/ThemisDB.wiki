@@ -1,4 +1,4 @@
-<!-- wiki-page: ADR-adr-e2-003-query-planner-routing-model | source: docs/adr/adr-e2-003-query-planner-routing-model.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: ADR-adr-e2-003-query-planner-routing-model | source: docs/adr/adr-e2-003-query-planner-routing-model.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
 # ADR E2-003: Query Planner Routing Model
 
 - Status: Accepted

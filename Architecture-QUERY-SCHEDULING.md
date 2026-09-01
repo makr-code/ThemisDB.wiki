@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-QUERY-SCHEDULING | source: docs/architecture/QUERY_SCHEDULING.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-QUERY-SCHEDULING | source: docs/architecture/QUERY_SCHEDULING.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
 # Query Scheduling & Load Balancing Architecture — P3-04
 
 **Version:** 1.0.0  

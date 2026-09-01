@@ -1,4 +1,4 @@
-<!-- wiki-page: Tool-themis-docs-builder-README | source: tools/themis_docs_builder/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tool-themis-docs-builder-README | source: tools/themis_docs_builder/README.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`
 
 # ThemisDB Third-Party Documentation Database Builder

@@ -1,4 +1,4 @@
-<!-- wiki-page: Client-Overview | source: clients/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Client-Overview | source: clients/README.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
 # ThemisDB Client SDKs
 
 This directory contains official client SDKs for ThemisDB in multiple programming languages.

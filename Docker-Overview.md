@@ -1,4 +1,4 @@
-<!-- wiki-page: Docker-Overview | source: docker/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Docker-Overview | source: docker/README.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
 # ThemisDB Docker Guide
 
 This directory contains the repository's Docker assets for builds, local execution, and release-oriented container workflows.

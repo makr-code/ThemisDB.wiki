@@ -1,4 +1,4 @@
-<!-- wiki-page: Quickstart | source: QUICKSTART.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Quickstart | source: QUICKSTART.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
 # ThemisDB — Quick Start
 
 > **Version:** 2.4.0-alpha  

@@ -1,4 +1,4 @@
-<!-- wiki-page: Client-php | source: clients/php/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Client-php | source: clients/php/README.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
 # ThemisDB PHP SDK
 
 Official PHP client for ThemisDB - A high-performance multi-model database with native LLM integration.

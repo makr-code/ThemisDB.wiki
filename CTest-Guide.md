@@ -1,4 +1,4 @@
-<!-- wiki-page: CTest-Guide | source: CTEST.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: CTest-Guide | source: CTEST.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
 # CTest Inventory — ThemisDB
 
 > Preset: `windows-release` · Stand: 2026-03-30 (Snapshot) · Build: `build-msvc-windows-release`

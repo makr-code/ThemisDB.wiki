@@ -1,12 +1,12 @@
-<!-- wiki-page: Module-Index | source: generated:Module-Index | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-Index | source: generated:Module-Index | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
 # Module Reference Index
 
 _Auto-generated overview of all ThemisDB source modules. Click a link to jump to the detailed wiki page for that module._
 
 | Module | Roadmap | Architecture | Changelog | Future | Status | Progress |
 |--------|:-------:|:------------:|:---------:|:------:|--------|:--------:|
-| **acceleration** | [[Roadmap|Module-acceleration-Roadmap]] | [[Architecture|Module-acceleration-Architecture]] | [[Changelog|Module-acceleration-Changelog]] | [[Future|Module-acceleration-Future]] | Production-grade acceleration runtime with backend selection, fallback orchestra… | 40/50 |
-| **access_model** | [[Roadmap|Module-access-model-Roadmap]] | [[Architecture|Module-access-model-Architecture]] | — | — | **Phase 1 Complete:** Unified architecture documented, core interfaces defined. | 96/96 |
+| **acceleration** | [[Roadmap|Module-acceleration-Roadmap]] | [[Architecture|Module-acceleration-Architecture]] | [[Changelog|Module-acceleration-Changelog]] | [[Future|Module-acceleration-Future]] | Production-grade acceleration runtime with backend selection, fallback orchestra… | 42/55 |
+| **access_model** | [[Roadmap|Module-access-model-Roadmap]] | [[Architecture|Module-access-model-Architecture]] | — | — | **Phase 1 Complete:** Unified architecture documented, core interfaces defined. | 100/100 |
 | **ai** | [[Roadmap|Module-ai-Roadmap]] | [[Architecture|Module-ai-Architecture]] | [[Changelog|Module-ai-Changelog]] | [[Future|Module-ai-Future]] | Production runtime exists for prompt validation, endpoint invocation, JSON mappi… | 77/77 |
 | **ai_working** | — | — | — | — | — | — |
 | **analytics** | [[Roadmap|Module-analytics-Roadmap]] | [[Architecture|Module-analytics-Architecture]] | [[Changelog|Module-analytics-Changelog]] | [[Future|Module-analytics-Future]] | Production analytics runtime exists across OLAP, streaming/CEP, forecasting, ano… | 132/134 |
@@ -60,10 +60,10 @@ _Auto-generated overview of all ThemisDB source modules. Click a link to jump to
 | **scraper** | [[Roadmap|Module-scraper-Roadmap]] | [[Architecture|Module-scraper-Architecture]] | [[Changelog|Module-scraper-Changelog]] | [[Future|Module-scraper-Future]] | Production-capable scraper runtime exists for source seeding, fetch/render, resu… | 25/25 |
 | **search** | [[Roadmap|Module-search-Roadmap]] | [[Architecture|Module-search-Architecture]] | [[Changelog|Module-search-Changelog]] | [[Future|Module-search-Future]] | Production-ready search runtime (v2.0.0 GA) with complete build configuration in… | 153/158 |
 | **security** | [[Roadmap|Module-security-Roadmap]] | [[Architecture|Module-security-Architecture]] | [[Changelog|Module-security-Changelog]] | [[Future|Module-security-Future]] | Production-grade security stack with transport/auth/access-control, encryption/k… | 77/91 |
-| **server** | [[Roadmap|Module-server-Roadmap]] | [[Architecture|Module-server-Architecture]] | [[Changelog|Module-server-Changelog]] | [[Future|Module-server-Future]] | Production-ready server stack with HTTP/1.1, HTTP/2, HTTP/3, WebSocket, MQTT, Po… | 62/68 |
+| **server** | [[Roadmap|Module-server-Roadmap]] | [[Architecture|Module-server-Architecture]] | [[Changelog|Module-server-Changelog]] | [[Future|Module-server-Future]] | Production-ready server stack with HTTP/1.1, HTTP/2, HTTP/3, WebSocket, MQTT, Po… | 66/73 |
 | **sharding** | [[Roadmap|Module-sharding-Roadmap]] | [[Architecture|Module-sharding-Architecture]] | [[Changelog|Module-sharding-Changelog]] | [[Future|Module-sharding-Future]] | Production-capable sharding runtime exists for routing/placement, distributed co… | 36/42 |
 | **stable_diffusion** | [[Roadmap|Module-stable-diffusion-Roadmap]] | [[Architecture|Module-stable-diffusion-Architecture]] | [[Changelog|Module-stable-diffusion-Changelog]] | [[Future|Module-stable-diffusion-Future]] | Core pipeline is operational in stub mode and optional real-backend mode. | 56/63 |
-| **storage** | [[Roadmap|Module-storage-Roadmap]] | [[Architecture|Module-storage-Architecture]] | [[Changelog|Module-storage-Changelog]] | [[Future|Module-storage-Future]] | Production-capable storage runtime exists for durable persistence, MVCC/WAL life… | 45/49 |
+| **storage** | [[Roadmap|Module-storage-Roadmap]] | [[Architecture|Module-storage-Architecture]] | [[Changelog|Module-storage-Changelog]] | [[Future|Module-storage-Future]] | Production-capable storage runtime exists for durable persistence, MVCC/WAL life… | 49/54 |
 | **temporal** | [[Roadmap|Module-temporal-Roadmap]] | [[Architecture|Module-temporal-Architecture]] | [[Changelog|Module-temporal-Changelog]] | [[Future|Module-temporal-Future]] | Production-capable temporal runtime exists for temporal/bitemporal querying, sys… | 14/17 |
 | **tensor** | [[Roadmap|Module-tensor-Roadmap]] | [[Architecture|Module-tensor-Architecture]] | [[Changelog|Module-tensor-Changelog]] | [[Future|Module-tensor-Future]] | Production-usable tensor runtime exists for tensor index management, hybrid brid… | 26/26 |
 | **themis** | [[Roadmap|Module-themis-Roadmap]] | [[Architecture|Module-themis-Architecture]] | [[Changelog|Module-themis-Changelog]] | [[Future|Module-themis-Future]] | Production-usable themis core runtime exists for build identity, edition/license… | 12/15 |

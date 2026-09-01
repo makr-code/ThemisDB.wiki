@@ -1,4 +1,4 @@
-<!-- wiki-page: ADR-adr-e1-005-model-switch-compatibility | source: docs/adr/adr-e1-005-model-switch-compatibility.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: ADR-adr-e1-005-model-switch-compatibility | source: docs/adr/adr-e1-005-model-switch-compatibility.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
 # ADR E1-005: Model-switch compatibility
 
 ## Status

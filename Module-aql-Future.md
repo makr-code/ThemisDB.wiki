@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-aql-Future | source: src/aql/FUTURE_ENHANCEMENTS.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-aql-Future | source: src/aql/FUTURE_ENHANCEMENTS.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
 # AQL Module - Future Enhancements
 
 ## Current Implementation Status (v1.6.0 + 2026-07-19 Sync)

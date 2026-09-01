@@ -1,4 +1,4 @@
-<!-- wiki-page: Client-javascript | source: clients/javascript/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Client-javascript | source: clients/javascript/README.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
 # ThemisDB JavaScript/TypeScript SDK
 
 Official JavaScript/TypeScript client for ThemisDB - A high-performance multi-model database.

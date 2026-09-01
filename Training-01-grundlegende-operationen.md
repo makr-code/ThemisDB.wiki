@@ -1,4 +1,4 @@
-<!-- wiki-page: Training-01-grundlegende-operationen | source: schulung/examples/01_grundlegende_operationen/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Training-01-grundlegende-operationen | source: schulung/examples/01_grundlegende_operationen/README.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
 # Grundlegende Operationen — CRUD mit ThemisDB
 
 ## Übersicht

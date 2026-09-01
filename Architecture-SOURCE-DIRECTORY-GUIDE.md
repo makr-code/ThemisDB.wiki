@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-SOURCE-DIRECTORY-GUIDE | source: docs/architecture/SOURCE_DIRECTORY_GUIDE.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-SOURCE-DIRECTORY-GUIDE | source: docs/architecture/SOURCE_DIRECTORY_GUIDE.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
 # ThemisDB Source Code Directory Guide
 
 **Version:** 1.8.0-rc1  

@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-CMAKE-ARCHITECTURE | source: docs/architecture/CMAKE_ARCHITECTURE.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-CMAKE-ARCHITECTURE | source: docs/architecture/CMAKE_ARCHITECTURE.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
 # ThemisDB CMake Architecture
 
 ## Current Build System Structure (v1.3.x+)

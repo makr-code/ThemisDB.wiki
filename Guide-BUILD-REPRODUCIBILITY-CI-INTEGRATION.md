@@ -1,4 +1,4 @@
-<!-- wiki-page: Guide-BUILD-REPRODUCIBILITY-CI-INTEGRATION | source: docs/guides/BUILD_REPRODUCIBILITY_CI_INTEGRATION.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Guide-BUILD-REPRODUCIBILITY-CI-INTEGRATION | source: docs/guides/BUILD_REPRODUCIBILITY_CI_INTEGRATION.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
 # Build Reproducibility CI/CD Integration Guide
 
 **Version:** 1.0.0  

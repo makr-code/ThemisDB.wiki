@@ -1,4 +1,4 @@
-<!-- wiki-page: Training-Pres-04-installation-und-setup | source: schulung/praesentation/04_installation_und_setup.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Training-Pres-04-installation-und-setup | source: schulung/praesentation/04_installation_und_setup.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
 ---
 marp: true
 theme: default

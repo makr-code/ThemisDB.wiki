@@ -1,4 +1,4 @@
-<!-- wiki-page: Governance-MATURITY-EVIDENCE-REGISTRY | source: docs/governance/MATURITY_EVIDENCE_REGISTRY.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-MATURITY-EVIDENCE-REGISTRY | source: docs/governance/MATURITY_EVIDENCE_REGISTRY.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
 # ThemisDB Maturity Evidence Registry
 
 **Document Type:** GA Gate Evidence Traceability Registry  

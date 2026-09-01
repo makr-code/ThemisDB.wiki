@@ -1,4 +1,4 @@
-<!-- wiki-page: Training-04-multimodell-anwendung | source: schulung/examples/04_multimodell_anwendung/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Training-04-multimodell-anwendung | source: schulung/examples/04_multimodell_anwendung/README.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
 # Multi-Model-Anwendung — Lernplattform
 
 ## Übersicht

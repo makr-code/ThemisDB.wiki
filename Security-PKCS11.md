@@ -1,4 +1,4 @@
-<!-- wiki-page: Security-PKCS11 | source: docs/security/PKCS11_INTEGRATION.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Security-PKCS11 | source: docs/security/PKCS11_INTEGRATION.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
 # PKCS#11 Integration Guide
 
 **Version:** 1.4.2  

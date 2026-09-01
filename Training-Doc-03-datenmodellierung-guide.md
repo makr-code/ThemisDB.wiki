@@ -1,4 +1,4 @@
-<!-- wiki-page: Training-Doc-03-datenmodellierung-guide | source: schulung/dokumente/03_datenmodellierung_guide.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Training-Doc-03-datenmodellierung-guide | source: schulung/dokumente/03_datenmodellierung_guide.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
 # Datenmodellierung mit ThemisDB
 
 > Ein praxisorientierter Leitfaden zum Entwerfen von Datenmodellen für ThemisDB — vom einfachen Dokumentenmodell bis hin zu komplexen Multi-Model-Architekturen.

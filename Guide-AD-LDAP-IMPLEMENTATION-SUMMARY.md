@@ -1,4 +1,4 @@
-<!-- wiki-page: Guide-AD-LDAP-IMPLEMENTATION-SUMMARY | source: docs/guides/AD_LDAP_IMPLEMENTATION_SUMMARY.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Guide-AD-LDAP-IMPLEMENTATION-SUMMARY | source: docs/guides/AD_LDAP_IMPLEMENTATION_SUMMARY.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
 # AD/LDAP Integration Implementation Summary
 
 **Status:** ✅ **Complete**  

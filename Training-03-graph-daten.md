@@ -1,4 +1,4 @@
-<!-- wiki-page: Training-03-graph-daten | source: schulung/examples/03_graph_daten/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Training-03-graph-daten | source: schulung/examples/03_graph_daten/README.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
 # Graph-Daten — Beispiele
 
 ## Übersicht

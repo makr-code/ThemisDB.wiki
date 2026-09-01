@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-ssm-hybrid-analysis | source: docs/architecture/ssm-hybrid-analysis.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-ssm-hybrid-analysis | source: docs/architecture/ssm-hybrid-analysis.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
 # SSM / Hybrid-Transformer / Infini-attention — Architekturanalyse für ThemisDB
 
 **Dokument-Typ:** Technische Architekturanalyse (kein Marketingtext)

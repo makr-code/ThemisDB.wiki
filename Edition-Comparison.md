@@ -1,4 +1,4 @@
-<!-- wiki-page: Edition-Comparison | source: docs/EDITION_COMPARISON.md | generated: 2026-08-31T14:29:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Edition-Comparison | source: docs/EDITION_COMPARISON.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
 # ThemisDB Edition Comparison
 
 **Version:** 1.5.0-dev  
@@ -288,7 +288,7 @@ The server will continue to work but won't provide features disabled in MINIMAL 
 
 ---
 
-**For detailed pricing and licensing information, contact sales@themisdb.org**
+**For detailed pricing and licensing information, contact sales@themisdb.com**
 
 **[[← Back to Documentation|Repository-README]]**
 

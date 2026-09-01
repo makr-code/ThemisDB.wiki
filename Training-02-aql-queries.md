@@ -1,4 +1,4 @@
-<!-- wiki-page: Training-02-aql-queries | source: schulung/examples/02_aql_queries/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Training-02-aql-queries | source: schulung/examples/02_aql_queries/README.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
 # AQL Queries — Beispiele
 
 ## Übersicht

@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-06-graph-social-network | source: examples/06_graph_social_network/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-06-graph-social-network | source: examples/06_graph_social_network/README.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`
 
 # Soziales Netzwerk - Graph-Visualisierung

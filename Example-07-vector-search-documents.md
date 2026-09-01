@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-07-vector-search-documents | source: examples/07_vector_search_documents/README.md | generated: 2026-08-31T14:29:08Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-07-vector-search-documents | source: examples/07_vector_search_documents/README.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`
 
 # Dokumenten-Suche - Vector Search & RAG
