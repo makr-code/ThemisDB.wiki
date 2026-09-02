@@ -1,4 +1,6 @@
-<!-- wiki-page: Packaging-winget-README | source: packaging/winget/README.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Packaging-winget-README | source: packaging/winget/README.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Operations > Packaging
+
 # WinGet Packaging
 
 Dieser Ordner enthält die WinGet-Manifeste für veröffentlichte Community-Releases von ThemisDB.

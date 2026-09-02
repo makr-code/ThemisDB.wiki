@@ -1,4 +1,6 @@
-<!-- wiki-page: Developer-INDEX | source: ai_context/developer_llm_wiki/INDEX.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Developer-INDEX | source: ai_context/developer_llm_wiki/INDEX.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Developer Resources
+
 # Developer LLM Wiki — Index
 
 Datum: 2026-08-31

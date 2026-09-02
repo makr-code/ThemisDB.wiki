@@ -1,4 +1,6 @@
-<!-- wiki-page: Audit-Production-Readiness | source: audit/PRODUCTION_READINESS_ASSESSMENT_2026-08-18.md | generated: 2026-09-02T03:14:35Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Audit-Production-Readiness | source: audit/PRODUCTION_READINESS_ASSESSMENT_2026-08-18.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Pages
+
 # Production-Readiness Assessment — ThemisDB v2.4.0-rc1
 ## 2026-08-18 Comprehensive Evaluation
 

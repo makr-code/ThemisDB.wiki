@@ -1,4 +1,6 @@
-<!-- wiki-page: Module-llm-streaming-Architecture | source: src/llm_streaming/ARCHITECTURE.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-llm-streaming-Architecture | source: src/llm_streaming/ARCHITECTURE.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Modules
+
 # LLM Streaming Module — Architecture
 
 ## Overview

@@ -1,4 +1,6 @@
-<!-- wiki-page: Demo-KICKSTARTER-VIDEO-ANLEITUNG | source: demo/KICKSTARTER_VIDEO_ANLEITUNG.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Demo-KICKSTARTER-VIDEO-ANLEITUNG | source: demo/KICKSTARTER_VIDEO_ANLEITUNG.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Demo
+
 # ThemisDB Kickstarter Demo Video - Anleitung
 
 ## Überblick

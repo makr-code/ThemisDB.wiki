@@ -1,4 +1,6 @@
-<!-- wiki-page: AQL-Overview | source: docs/aql/README.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: AQL-Overview | source: docs/aql/README.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > API & Integration > AQL
+
 # aql README
 
 Module placeholder for mirrored `src/aql` structure.

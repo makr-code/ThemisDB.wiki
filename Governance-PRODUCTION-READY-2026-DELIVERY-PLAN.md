@@ -1,4 +1,6 @@
-<!-- wiki-page: Governance-PRODUCTION-READY-2026-DELIVERY-PLAN | source: docs/governance/PRODUCTION_READY_2026_DELIVERY_PLAN.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-PRODUCTION-READY-2026-DELIVERY-PLAN | source: docs/governance/PRODUCTION_READY_2026_DELIVERY_PLAN.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Contributing > Governance
+
 # Production-Ready 2026 Delivery Plan
 
 ## Purpose

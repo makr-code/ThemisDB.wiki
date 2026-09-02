@@ -1,4 +1,6 @@
-<!-- wiki-page: Module-llm-wiki-Roadmap | source: src/llm_wiki/ROADMAP.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-llm-wiki-Roadmap | source: src/llm_wiki/ROADMAP.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Modules
+
 # LLM Wiki Plugin Module Roadmap
 
 **Version:** 2.4.0-rc2 (aligned with root ROADMAP — Phase 3-4 complete)  

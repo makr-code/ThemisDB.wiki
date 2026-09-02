@@ -1,4 +1,6 @@
-<!-- wiki-page: Tutorial-BATCH-OPERATIONS | source: docs/tutorials/BATCH_OPERATIONS.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tutorial-BATCH-OPERATIONS | source: docs/tutorials/BATCH_OPERATIONS.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Learning > Tutorials
+
 # Batch Operations Guide
 
 Learn how to efficiently handle bulk data operations in ThemisDB. Master batching strategies, performance optimization, and error handling for high-throughput scenarios.

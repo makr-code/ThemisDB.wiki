@@ -1,4 +1,6 @@
-<!-- wiki-page: Architecture-MIGRATION-GUIDE-CONCERNS | source: docs/architecture/MIGRATION_GUIDE_CONCERNS.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-MIGRATION-GUIDE-CONCERNS | source: docs/architecture/MIGRATION_GUIDE_CONCERNS.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Architecture
+
 # Migration Guide: Integrating Cross-Cutting Concerns
 
 This guide demonstrates how to migrate an existing ThemisDB component to use the new concerns abstraction layer.

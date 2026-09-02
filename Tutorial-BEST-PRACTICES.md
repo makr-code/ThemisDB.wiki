@@ -1,4 +1,6 @@
-<!-- wiki-page: Tutorial-BEST-PRACTICES | source: docs/tutorials/BEST_PRACTICES.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tutorial-BEST-PRACTICES | source: docs/tutorials/BEST_PRACTICES.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Learning > Tutorials
+
 # Best Practices Guide
 
 Production-ready patterns and best practices for ThemisDB. Learn from real-world experience to build robust, performant, and secure database applications.

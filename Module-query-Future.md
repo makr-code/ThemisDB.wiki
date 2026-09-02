@@ -1,4 +1,6 @@
-<!-- wiki-page: Module-query-Future | source: src/query/FUTURE_ENHANCEMENTS.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-query-Future | source: src/query/FUTURE_ENHANCEMENTS.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Modules
+
 > **Hinweis:** Vage Eintraege ohne messbares Ziel, Interface-Spezifikation oder Teststrategie mit `` markieren.
 
 # Query Module - Future Enhancements

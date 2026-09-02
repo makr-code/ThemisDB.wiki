@@ -1,4 +1,6 @@
-<!-- wiki-page: Ops-Maturity-Automation | source: docs/operations/MATURITY_AUTOMATION_RUNBOOK.md | generated: 2026-09-02T03:14:35Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Ops-Maturity-Automation | source: docs/operations/MATURITY_AUTOMATION_RUNBOOK.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Operations
+
 # Maturity Automation Runbook
 
 **Document:** Operations Guide for Phase 2/3 Automation Infrastructure  

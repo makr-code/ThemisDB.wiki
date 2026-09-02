@@ -1,4 +1,6 @@
-<!-- wiki-page: Module-storage-Future | source: src/storage/FUTURE_ENHANCEMENTS.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-storage-Future | source: src/storage/FUTURE_ENHANCEMENTS.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Modules
+
 # Storage Module - Future Enhancements
 
 ## Scope

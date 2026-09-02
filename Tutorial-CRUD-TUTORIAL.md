@@ -1,4 +1,6 @@
-<!-- wiki-page: Tutorial-CRUD-TUTORIAL | source: docs/tutorials/CRUD_TUTORIAL.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tutorial-CRUD-TUTORIAL | source: docs/tutorials/CRUD_TUTORIAL.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Learning > Tutorials
+
 # CRUD Operations Tutorial
 
 Master Create, Read, Update, and Delete operations in ThemisDB. This tutorial covers everything from basic operations to advanced patterns.

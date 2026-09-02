@@ -1,4 +1,6 @@
-<!-- wiki-page: AQL-Feature-Roadmap | source: docs/aql/AQL_COMPLETE_FEATURE_ROADMAP.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: AQL-Feature-Roadmap | source: docs/aql/AQL_COMPLETE_FEATURE_ROADMAP.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > API & Integration > AQL
+
 # AQL v2.0.0 Complete Feature Roadmap — Consolidated
 
 **Document Type:** Level 2 (Aggregated Developer Summary)  

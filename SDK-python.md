@@ -1,4 +1,6 @@
-<!-- wiki-page: SDK-python | source: sdks/python/README.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: SDK-python | source: sdks/python/README.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > SDKs
+
 # ThemisDB LLM Python SDK
 
 Python client library for ThemisDB LLM operations with Bearer Token authentication.

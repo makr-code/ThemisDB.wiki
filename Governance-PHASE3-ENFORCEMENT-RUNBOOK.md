@@ -1,4 +1,6 @@
-<!-- wiki-page: Governance-PHASE3-ENFORCEMENT-RUNBOOK | source: docs/governance/PHASE3_ENFORCEMENT_RUNBOOK.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-PHASE3-ENFORCEMENT-RUNBOOK | source: docs/governance/PHASE3_ENFORCEMENT_RUNBOOK.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Contributing > Governance
+
 # Phase 3 Enforcement Deployment - Integration & Operations Guide
 
 **Document:** Phase 3 Merge Gate Enforcer - Operations Runbook  

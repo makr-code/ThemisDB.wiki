@@ -1,4 +1,6 @@
-<!-- wiki-page: Ops-DR-DR-CHECKLISTS | source: docs/operations/disaster-recovery/DR_CHECKLISTS.md | generated: 2026-09-02T03:14:35Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Ops-DR-DR-CHECKLISTS | source: docs/operations/disaster-recovery/DR_CHECKLISTS.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Operations
+
 # Disaster Recovery Checklists
 
 **Version:** 1.5.0  

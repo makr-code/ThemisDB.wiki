@@ -1,4 +1,6 @@
-<!-- wiki-page: AQL-API | source: docs/aql/API.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: AQL-API | source: docs/aql/API.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > API & Integration > AQL
+
 # aql API
 
 Module placeholder for mirrored `src/aql` structure.

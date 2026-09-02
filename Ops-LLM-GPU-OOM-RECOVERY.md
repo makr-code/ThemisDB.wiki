@@ -1,4 +1,6 @@
-<!-- wiki-page: Ops-LLM-GPU-OOM-RECOVERY | source: docs/operations/llm/GPU_OOM_RECOVERY.md | generated: 2026-09-02T03:14:35Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Ops-LLM-GPU-OOM-RECOVERY | source: docs/operations/llm/GPU_OOM_RECOVERY.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Operations
+
 # Runbook: GPU Out-of-Memory (OOM) Recovery
 
 **Component:** ThemisDB LLM module

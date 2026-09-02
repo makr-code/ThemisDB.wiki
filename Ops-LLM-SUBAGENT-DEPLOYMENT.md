@@ -1,4 +1,6 @@
-<!-- wiki-page: Ops-LLM-SUBAGENT-DEPLOYMENT | source: docs/operations/llm/SUBAGENT_DEPLOYMENT.md | generated: 2026-09-02T03:14:35Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Ops-LLM-SUBAGENT-DEPLOYMENT | source: docs/operations/llm/SUBAGENT_DEPLOYMENT.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Operations
+
 # Subagent Deployment Guide - Operations & Troubleshooting
 
 ## Operational Deployment

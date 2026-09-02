@@ -1,4 +1,6 @@
-<!-- wiki-page: Architecture-README | source: docs/architecture/README.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-README | source: docs/architecture/README.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Architecture
+
 # architecture
 
 Pfad: `docs/architecture`

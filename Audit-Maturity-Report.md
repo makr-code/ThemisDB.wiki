@@ -1,4 +1,6 @@
-<!-- wiki-page: Audit-Maturity-Report | source: audit/MATURITY_REPORT_2026-08.md | generated: 2026-09-02T03:14:35Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Audit-Maturity-Report | source: audit/MATURITY_REPORT_2026-08.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Pages
+
 # ThemisDB — Maturity Report 2026-08
 
 **Erstellt:** 2026-08-10  

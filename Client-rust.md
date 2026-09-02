@@ -1,4 +1,6 @@
-<!-- wiki-page: Client-rust | source: clients/rust/README.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Client-rust | source: clients/rust/README.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > SDKs > Client
+
 # ThemisDB Rust SDK
 
 Official Rust SDK for ThemisDB - A high-performance multi-model database with ACID transaction support.

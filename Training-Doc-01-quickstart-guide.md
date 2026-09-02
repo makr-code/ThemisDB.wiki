@@ -1,4 +1,6 @@
-<!-- wiki-page: Training-Doc-01-quickstart-guide | source: schulung/dokumente/01_quickstart_guide.md | generated: 2026-09-02T03:14:35Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Training-Doc-01-quickstart-guide | source: schulung/dokumente/01_quickstart_guide.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Training
+
 # ThemisDB Quick Start Guide
 
 > **Ziel**: In 15 Minuten mit ThemisDB arbeiten — von der Installation bis zur ersten Multi-Model-Abfrage.

@@ -1,4 +1,6 @@
-<!-- wiki-page: Tutorial-SCHEMA-DESIGN | source: docs/tutorials/SCHEMA_DESIGN.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tutorial-SCHEMA-DESIGN | source: docs/tutorials/SCHEMA_DESIGN.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Learning > Tutorials
+
 # Schema Design Tutorial
 
 Master the art of designing optimal database schemas for ThemisDB. Learn multi-model design patterns, normalization strategies, and real-world examples.

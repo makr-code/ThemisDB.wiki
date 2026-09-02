@@ -1,4 +1,6 @@
-<!-- wiki-page: Ops-ThemisCtl-Admin-Guide | source: docs/operations/THEMISCTL_ADMIN_GUIDE.md | generated: 2026-09-02T03:14:35Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Ops-ThemisCtl-Admin-Guide | source: docs/operations/THEMISCTL_ADMIN_GUIDE.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Operations
+
 # themisctl — ThemisDB Unified Management CLI
 
 **Version:** 0.0.2  

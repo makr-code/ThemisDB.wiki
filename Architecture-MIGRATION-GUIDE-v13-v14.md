@@ -1,4 +1,6 @@
-<!-- wiki-page: Architecture-MIGRATION-GUIDE-v13-v14 | source: docs/architecture/MIGRATION_GUIDE_v13_v14.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-MIGRATION-GUIDE-v13-v14 | source: docs/architecture/MIGRATION_GUIDE_v13_v14.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Architecture
+
 # CMake v1.3.x → v1.4.0+ Migration Guide
 
 **Status**: Complete Migration Documentation  

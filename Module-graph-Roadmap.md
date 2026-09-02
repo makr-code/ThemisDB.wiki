@@ -1,4 +1,6 @@
-<!-- wiki-page: Module-graph-Roadmap | source: src/graph/ROADMAP.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-graph-Roadmap | source: src/graph/ROADMAP.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Modules
+
 # Graph Module Roadmap
 
 ## L0 Verification Status (2026-06-25) — **0 REAL GAPS**

@@ -1,4 +1,6 @@
-<!-- wiki-page: Setup | source: SETUP.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Setup | source: SETUP.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Getting Started
+
 # ThemisDB Development Setup
 
 > Canonical **Step 2** after [QUICKSTART.md](https://github.com/makr-code/ThemisDB/blob/develop/QUICKSTART.md).

@@ -1,4 +1,6 @@
-<!-- wiki-page: Helm-themisdb | source: helm/themisdb/README.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Helm-themisdb | source: helm/themisdb/README.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Operations > Kubernetes
+
 # ThemisDB Helm Chart
 
 A Helm chart for deploying ThemisDB - Multi-Model Database with ACID Transactions on Kubernetes.

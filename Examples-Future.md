@@ -1,4 +1,6 @@
-<!-- wiki-page: Examples-Future | source: examples/FUTURE_ENHANCEMENTS.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Examples-Future | source: examples/FUTURE_ENHANCEMENTS.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Pages
+
 > **Hinweis:** Vage Einträge ohne messbares Ziel, Interface-Spezifikation oder Teststrategie mit `` markieren.
 
 # FUTURE_ENHANCEMENTS

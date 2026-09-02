@@ -1,4 +1,6 @@
-<!-- wiki-page: Edition-Comparison | source: docs/EDITION_COMPARISON.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Edition-Comparison | source: docs/EDITION_COMPARISON.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Pages
+
 # ThemisDB Edition Comparison
 
 **Version:** 1.5.0-dev  

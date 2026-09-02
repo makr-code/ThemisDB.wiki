@@ -1,4 +1,6 @@
-<!-- wiki-page: Example-13-recipe-manager | source: examples/13_recipe_manager/README.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-13-recipe-manager | source: examples/13_recipe_manager/README.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Examples
+
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`
 
 # Rezeptverwaltung / Recipe Manager - Kulinarisches Management mit ThemisDB

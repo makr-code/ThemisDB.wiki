@@ -1,4 +1,6 @@
-<!-- wiki-page: Training-Doc-04-uebungsaufgaben | source: schulung/dokumente/04_uebungsaufgaben.md | generated: 2026-09-02T03:14:35Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Training-Doc-04-uebungsaufgaben | source: schulung/dokumente/04_uebungsaufgaben.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Training
+
 # Übungsaufgaben ThemisDB
 
 > Praktische Übungen zur Vertiefung der ThemisDB-Kenntnisse. Alle Aufgaben bauen auf den vorherigen Modulen auf.

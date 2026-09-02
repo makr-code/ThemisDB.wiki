@@ -1,4 +1,6 @@
-<!-- wiki-page: Client-TEST-SUITE-README | source: clients/TEST_SUITE_README.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Client-TEST-SUITE-README | source: clients/TEST_SUITE_README.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > SDKs > Client
+
 # ThemisDB Client Tests and Benchmarks
 
 This document describes the comprehensive test suites and benchmarks for ThemisDB REST API and wire protocol clients.

@@ -1,4 +1,6 @@
-<!-- wiki-page: Training-Doc-05-best-practices-guide | source: schulung/dokumente/05_best_practices_guide.md | generated: 2026-09-02T03:14:35Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Training-Doc-05-best-practices-guide | source: schulung/dokumente/05_best_practices_guide.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Training
+
 # ThemisDB Best Practices Guide
 
 > Bewährte Muster und Empfehlungen für den produktiven Einsatz von ThemisDB — Performance, Sicherheit, Betrieb und Datenmodellierung.

@@ -1,4 +1,6 @@
-<!-- wiki-page: Ops-Logging-LOGGING-CONFIGURATION | source: docs/operations/logging/LOGGING_CONFIGURATION.md | generated: 2026-09-02T03:14:35Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Ops-Logging-LOGGING-CONFIGURATION | source: docs/operations/logging/LOGGING_CONFIGURATION.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Operations
+
 # Logging Configuration Guide
 
 **Version:** 1.5.0  

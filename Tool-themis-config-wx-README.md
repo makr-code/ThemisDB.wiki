@@ -1,4 +1,6 @@
-<!-- wiki-page: Tool-themis-config-wx-README | source: tools/themis_config_wx/README.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tool-themis-config-wx-README | source: tools/themis_config_wx/README.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Pages
+
 # ThemisDB Config Editor (wxWidgets)
 
 Cross-platform desktop prototype for editing ThemisDB configuration files with a structured tabbed layout.

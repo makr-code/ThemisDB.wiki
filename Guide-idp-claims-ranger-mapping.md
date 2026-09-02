@@ -1,4 +1,6 @@
-<!-- wiki-page: Guide-idp-claims-ranger-mapping | source: docs/guides/idp_claims_ranger_mapping.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Guide-idp-claims-ranger-mapping | source: docs/guides/idp_claims_ranger_mapping.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Learning > Guides
+
 # IdP Claims to Ranger Policy Mapping Guide
 
 **Version:** 1.0  

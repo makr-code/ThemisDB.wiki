@@ -1,4 +1,6 @@
-<!-- wiki-page: Module-llama-cpp-Changelog | source: src/llama_cpp/CHANGELOG.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-llama-cpp-Changelog | source: src/llama_cpp/CHANGELOG.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Modules
+
 > ⚠️ **Historisches Changelog** – Einträge beschreiben den Stand zum Zeitpunkt der Erstellung.
 
 # Changelog — llama_cpp Plugin

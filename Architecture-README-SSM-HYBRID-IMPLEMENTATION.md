@@ -1,4 +1,6 @@
-<!-- wiki-page: Architecture-README-SSM-HYBRID-IMPLEMENTATION | source: docs/architecture/README_SSM_HYBRID_IMPLEMENTATION.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-README-SSM-HYBRID-IMPLEMENTATION | source: docs/architecture/README_SSM_HYBRID_IMPLEMENTATION.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Architecture
+
 /**
  * @file README_SSM_HYBRID_IMPLEMENTATION.md
  * @brief Quick Start Guide: SSM/Hybrid/Infini-attention Implementation Status

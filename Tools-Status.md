@@ -1,4 +1,6 @@
-<!-- wiki-page: Tools-Status | source: tools/STATUS.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tools-Status | source: tools/STATUS.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Pages
+
 > **Hinweis:** Inhalt mit aktuellem Modulcode und -stand abgleichen.
 
 # ThemisDB Admin Tools - Entwicklungsstand

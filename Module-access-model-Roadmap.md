@@ -1,4 +1,6 @@
-<!-- wiki-page: Module-access-model-Roadmap | source: src/access_model/ROADMAP.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-access-model-Roadmap | source: src/access_model/ROADMAP.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Modules
+
 # Access Model Module - Roadmap
 
 **Version:** 1.0.0  

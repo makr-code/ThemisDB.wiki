@@ -1,4 +1,6 @@
-<!-- wiki-page: Demo-SETUP-INSTRUCTIONS | source: demo/setup/SETUP_INSTRUCTIONS.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Demo-SETUP-INSTRUCTIONS | source: demo/setup/SETUP_INSTRUCTIONS.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Demo
+
 # ThemisDB Demo Data Setup
 
 Automatische Generierung und Import von umfassenden Demo-Daten für die Kickstarter-Video-Demo.

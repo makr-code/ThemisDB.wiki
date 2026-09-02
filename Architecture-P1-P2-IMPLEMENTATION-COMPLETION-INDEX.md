@@ -1,4 +1,6 @@
-<!-- wiki-page: Architecture-P1-P2-IMPLEMENTATION-COMPLETION-INDEX | source: docs/architecture/P1_P2_IMPLEMENTATION_COMPLETION_INDEX.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-P1-P2-IMPLEMENTATION-COMPLETION-INDEX | source: docs/architecture/P1_P2_IMPLEMENTATION_COMPLETION_INDEX.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Architecture
+
 /**
  * @file P1_P2_IMPLEMENTATION_COMPLETION_INDEX.md
  * @brief SSM/Hybrid System Implementation Status — Phase 0 Complete, Phase 1 Complete, Phase 2 Ready

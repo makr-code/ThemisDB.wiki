@@ -1,4 +1,6 @@
-<!-- wiki-page: Governance-QUERY-MODULE-STATUS | source: docs/governance/QUERY_MODULE_STATUS.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-QUERY-MODULE-STATUS | source: docs/governance/QUERY_MODULE_STATUS.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Contributing > Governance
+
 # Query Module Status (Phase 5 Consolidation & Release Readiness)
 
 **Last Updated:** 2026-08-05T17:19:39Z  

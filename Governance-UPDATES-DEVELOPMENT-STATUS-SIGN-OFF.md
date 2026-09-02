@@ -1,4 +1,6 @@
-<!-- wiki-page: Governance-UPDATES-DEVELOPMENT-STATUS-SIGN-OFF | source: docs/governance/UPDATES_DEVELOPMENT_STATUS_SIGN_OFF.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-UPDATES-DEVELOPMENT-STATUS-SIGN-OFF | source: docs/governance/UPDATES_DEVELOPMENT_STATUS_SIGN_OFF.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+> **Navigation:** [[Home|Home]] > Contributing > Governance
+
 # Updates Module — Development Status Sign-Off (2026-07-18)
 
 **Document Type:** Module Development Status Synchronization & Validation  
