@@ -1,4 +1,4 @@
-<!-- wiki-page: Tool-copilot-ollama-router-Roadmap | source: tools/copilot-ollama-router/ROADMAP.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tool-copilot-ollama-router-Roadmap | source: tools/copilot-ollama-router/ROADMAP.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # Copilot ↔ Ollama Router — ROADMAP
 
 > **Scope**: VS Code extension at `tools/copilot-ollama-router/`.

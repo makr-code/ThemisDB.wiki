@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-rag-Changelog | source: src/rag/CHANGELOG.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-rag-Changelog | source: src/rag/CHANGELOG.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 > ⚠️ **Historisches Changelog** – Einträge beschreiben den Stand zum Zeitpunkt der Erstellung.
 
 # Changelog — RAG Module

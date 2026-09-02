@@ -1,4 +1,4 @@
-<!-- wiki-page: DevGuide-ws-handler-developer-guide | source: DeveloperGuide/ws_handler_developer_guide.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: DevGuide-ws-handler-developer-guide | source: DeveloperGuide/ws_handler_developer_guide.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # ThemisDB Developer Guide: WebSocket Handler (ws_handler)
 
 This section guides developers on implementing, understanding, and extending the real-time connectivity features of ThemisDB using its dedicated `ws_handler` component.

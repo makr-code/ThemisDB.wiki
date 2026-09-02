@@ -1,4 +1,4 @@
-<!-- wiki-page: Tool-Themis.PIIManager-Roadmap | source: tools/Themis.PIIManager/ROADMAP.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tool-Themis.PIIManager-Roadmap | source: tools/Themis.PIIManager/ROADMAP.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 > **Roadmap-Hinweis:** Vage Bullets ohne Akzeptanzkriterien in Checkbox-Tasks überführen. Format: `- [ ] <Task> (Target: <Q/Jahr>)`.
 
 # ROADMAP

@@ -1,4 +1,4 @@
-<!-- wiki-page: Governance-PLUGIN-SUBMODULE-ROLLBACK | source: docs/governance/PLUGIN_SUBMODULE_ROLLBACK.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-PLUGIN-SUBMODULE-ROLLBACK | source: docs/governance/PLUGIN_SUBMODULE_ROLLBACK.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 /// @file docs/governance/PLUGIN_SUBMODULE_ROLLBACK.md
 /// @brief Wave C Batch 3: Plugin Submodule Rollback Procedure & Troubleshooting
 

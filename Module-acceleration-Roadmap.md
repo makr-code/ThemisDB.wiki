@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-acceleration-Roadmap | source: src/acceleration/ROADMAP.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-acceleration-Roadmap | source: src/acceleration/ROADMAP.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # Acceleration Module Roadmap
 
 ## Current Status
@@ -286,6 +286,15 @@ All major GPU acceleration backends are now fully implemented and integrated:
 - Hardware and driver differences can alter runtime behavior and performance envelopes.
 - Some optional backend combinations remain environment dependent.
 - Distributed and plugin-heavy scenarios need continuous hardening evidence.
+
+## Wave 3 Gap-Closure Tracking (2026-08-31)
+
+- [~] `break_even_validator.cc` — Prometheus metrics not yet emitted from
+  `BreakEvenDecision::ToString()`, `CacheEntry::IsExpired()`, and
+  `BreakEvenValidator` constructor. Wire observability counters/gauges via the
+  existing metrics registry once a Prometheus handle is available on the
+  BreakEvenValidator instance. Target: Q2 2027.
+  Tracking comment added in source at `break_even_validator.cc:180`.
 
 ## Breaking Changes
 

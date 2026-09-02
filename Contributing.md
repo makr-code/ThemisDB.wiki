@@ -1,4 +1,4 @@
-<!-- wiki-page: Contributing | source: docs/CONTRIBUTING_PLATFORM_GUIDELINES.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Contributing | source: docs/CONTRIBUTING_PLATFORM_GUIDELINES.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # Contributing: Platform Guidelines
 
 Guidelines for writing portable, cross-platform C++ code in ThemisDB.

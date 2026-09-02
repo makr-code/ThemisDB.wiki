@@ -1,4 +1,4 @@
-<!-- wiki-page: Ops-LLM-GRAMMAR-DEBUGGING | source: docs/operations/llm/GRAMMAR_DEBUGGING.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Ops-LLM-GRAMMAR-DEBUGGING | source: docs/operations/llm/GRAMMAR_DEBUGGING.md | generated: 2026-09-02T03:14:35Z | themisdb: 1.9.0-beta -->
 # Runbook: Grammar Debugging Guide
 
 **Component:** ThemisDB LLM module — Grammar subsystem

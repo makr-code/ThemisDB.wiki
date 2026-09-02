@@ -1,4 +1,4 @@
-<!-- wiki-page: Tutorial-GETTING-STARTED-TUTORIAL | source: docs/tutorials/GETTING_STARTED_TUTORIAL.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tutorial-GETTING-STARTED-TUTORIAL | source: docs/tutorials/GETTING_STARTED_TUTORIAL.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # Getting Started with ThemisDB
 
 Welcome to ThemisDB! This comprehensive tutorial will take you from zero to productive in 45 minutes. By the end, you'll understand how to install ThemisDB, connect to it, and perform basic database operations.

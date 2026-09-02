@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-gpu-Roadmap | source: src/gpu/ROADMAP.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-gpu-Roadmap | source: src/gpu/ROADMAP.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # GPU Module Roadmap
 
 ## Current Status

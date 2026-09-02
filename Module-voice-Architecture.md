@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-voice-Architecture | source: src/voice/ARCHITECTURE.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-voice-Architecture | source: src/voice/ARCHITECTURE.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # Voice Module - Architecture Guide
 
 **Version:** 1.0-production  

@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-FEATURE-FLAGS-REFERENCE | source: docs/architecture/FEATURE_FLAGS_REFERENCE.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-FEATURE-FLAGS-REFERENCE | source: docs/architecture/FEATURE_FLAGS_REFERENCE.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # ThemisDB Feature Flags Reference
 
 **Version**: v1.4.0+  

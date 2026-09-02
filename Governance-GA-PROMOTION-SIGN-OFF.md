@@ -1,4 +1,4 @@
-<!-- wiki-page: Governance-GA-PROMOTION-SIGN-OFF | source: docs/governance/GA_PROMOTION_SIGN_OFF.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-GA-PROMOTION-SIGN-OFF | source: docs/governance/GA_PROMOTION_SIGN_OFF.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # ThemisDB GA Promotion — Final Governance Sign-Off
 
 **Document Type:** GA Gate Closure — Final Governance and Promotion Sign-Off  

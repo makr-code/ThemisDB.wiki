@@ -1,4 +1,4 @@
-<!-- wiki-page: Client-go | source: clients/go/README.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Client-go | source: clients/go/README.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # ThemisDB Go Client
 
 Official Go client library for [ThemisDB](https://github.com/makr-code/ThemisDB) - A high-performance multi-model database with ACID transactions, graph capabilities, and vector search.

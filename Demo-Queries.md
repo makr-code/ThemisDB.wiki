@@ -1,4 +1,4 @@
-<!-- wiki-page: Demo-Queries | source: demo/DEMO_QUERIES.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Demo-Queries | source: demo/DEMO_QUERIES.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # ThemisDB Live Demo - Step by Step (Speaker + PowerShell + Expected Output)
 
 This is one continuous walkthrough.

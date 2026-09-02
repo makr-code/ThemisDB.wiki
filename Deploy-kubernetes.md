@@ -1,4 +1,4 @@
-<!-- wiki-page: Deploy-kubernetes | source: deploy/kubernetes/README.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Deploy-kubernetes | source: deploy/kubernetes/README.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # ThemisDB Kubernetes Operator
 
 This directory contains the Kubernetes operator and manifests for deploying

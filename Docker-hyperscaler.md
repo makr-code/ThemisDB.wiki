@@ -1,4 +1,4 @@
-<!-- wiki-page: Docker-hyperscaler | source: docker/hyperscaler/README.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Docker-hyperscaler | source: docker/hyperscaler/README.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # ThemisDB Hyperscaler Docker Images
 
 This directory contains Docker images for the **Hyperscaler Edition** of ThemisDB.

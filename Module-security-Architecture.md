@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-security-Architecture | source: src/security/ARCHITECTURE.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-security-Architecture | source: src/security/ARCHITECTURE.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 > **Architektur-Hinweis:** Klassen/Typen/Namespaces mit aktuellem Sourcecode abgleichen. Symbole, die nicht im Source gefunden werden, mit `` markieren.
 
 # Security Module - Architecture Guide

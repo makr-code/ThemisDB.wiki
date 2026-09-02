@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-geo-Roadmap | source: src/geo/ROADMAP.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-geo-Roadmap | source: src/geo/ROADMAP.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # Geo Module Roadmap
 
 ## Current Status
@@ -124,6 +124,7 @@ See [`../../ROADMAP.md`](https://github.com/makr-code/ThemisDB/blob/develop/ROAD
 
 ### Wave D Contribution for `geo`
 - [ ] Deliver or validate distributed tracing, high-cardinality stress coverage, exporter reliability, and operator remediation hints as applicable to this module (Target: Q1 2027)
+- [I] **GPU Batch Distance Kernels**: Integrate Vincenty CUDA kernel with `GeoBackendDispatch::batchVincentyDistance()` when `THEMIS_GEO_CUDA=ON`. Currently falls through to CPU path (wave4 gap-closure 2026-08-31). (Target: Q1 2027)
 - [ ] Contribute to or validate long-duration soak test coverage for this module's primary paths (Target: Q1 2027)
 - [ ] Ensure runbook coverage for operator-critical scenarios in this module (Target: Q1 2027)
 

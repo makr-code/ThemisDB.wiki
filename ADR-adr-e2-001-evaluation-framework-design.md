@@ -1,4 +1,4 @@
-<!-- wiki-page: ADR-adr-e2-001-evaluation-framework-design | source: docs/adr/adr-e2-001-evaluation-framework-design.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: ADR-adr-e2-001-evaluation-framework-design | source: docs/adr/adr-e2-001-evaluation-framework-design.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # ADR E2-001: Evaluation framework design
 
 ## Status

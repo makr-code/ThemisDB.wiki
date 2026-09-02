@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-01-hello-world | source: examples/01_hello_world/README.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-01-hello-world | source: examples/01_hello_world/README.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`
 
 # Hello World - Erste Schritte mit ThemisDB

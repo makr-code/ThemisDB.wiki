@@ -1,4 +1,4 @@
-<!-- wiki-page: Developer-GOVERNANCE-AND-ROADMAP | source: ai_context/developer_llm_wiki/GOVERNANCE_AND_ROADMAP.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Developer-GOVERNANCE-AND-ROADMAP | source: ai_context/developer_llm_wiki/GOVERNANCE_AND_ROADMAP.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # Developer LLM Wiki — Governance and Roadmap
 
 Datum: 2026-08-31

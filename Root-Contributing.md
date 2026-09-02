@@ -1,4 +1,4 @@
-<!-- wiki-page: Root-Contributing | source: CONTRIBUTING.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Root-Contributing | source: CONTRIBUTING.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # Contributing to ThemisDB
 
 Thank you for your interest in contributing to ThemisDB! This document provides guidelines and instructions for contributing.

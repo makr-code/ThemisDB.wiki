@@ -1,4 +1,4 @@
-<!-- wiki-page: Docker-community | source: docker/community/README.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Docker-community | source: docker/community/README.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # ThemisDB Community Docker Images
 
 Community Docker images are located at the **repository root** for backwards

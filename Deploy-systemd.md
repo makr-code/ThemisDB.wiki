@@ -1,4 +1,4 @@
-<!-- wiki-page: Deploy-systemd | source: deploy/systemd/README.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Deploy-systemd | source: deploy/systemd/README.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # ThemisDB systemd Deployment Files
 
 This directory contains the systemd unit file and production drop-in for running

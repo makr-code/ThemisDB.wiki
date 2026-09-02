@@ -1,4 +1,4 @@
-<!-- wiki-page: Ops-Access-Model-Runbooks | source: docs/operations/ACCESS_MODEL_RUNBOOKS.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Ops-Access-Model-Runbooks | source: docs/operations/ACCESS_MODEL_RUNBOOKS.md | generated: 2026-09-02T03:14:35Z | themisdb: 1.9.0-beta -->
 # Access Model Coordinator — Operator Runbooks
 
 **Document Version:** 1.0.0  

@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-P1-D08-MAMBA-GOVERNANCE-CONTRACT | source: docs/architecture/P1_D08_MAMBA_GOVERNANCE_CONTRACT.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-P1-D08-MAMBA-GOVERNANCE-CONTRACT | source: docs/architecture/P1_D08_MAMBA_GOVERNANCE_CONTRACT.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 /**
  * @file P1_D08_MAMBA_GOVERNANCE_CONTRACT.md
  * @brief Mamba SSM State Lifecycle: Security and Governance Boundaries (Phase 1)

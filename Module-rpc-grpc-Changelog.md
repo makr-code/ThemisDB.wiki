@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-rpc-grpc-Changelog | source: src/rpc_grpc/CHANGELOG.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-rpc-grpc-Changelog | source: src/rpc_grpc/CHANGELOG.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 > WARNING: Historical changelog entries describe implementation state at the time they were recorded.
 
 # Changelog - RPC gRPC Module

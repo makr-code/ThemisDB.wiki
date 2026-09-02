@@ -1,4 +1,4 @@
-<!-- wiki-page: Migration-Guide | source: docs/MIGRATION_GUIDE.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Migration-Guide | source: docs/MIGRATION_GUIDE.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # Migration Guide: Transitioning to Canonical Edition Branching
 
 ## Overview

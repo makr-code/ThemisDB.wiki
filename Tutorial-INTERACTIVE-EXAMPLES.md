@@ -1,4 +1,4 @@
-<!-- wiki-page: Tutorial-INTERACTIVE-EXAMPLES | source: docs/tutorials/INTERACTIVE_EXAMPLES.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tutorial-INTERACTIVE-EXAMPLES | source: docs/tutorials/INTERACTIVE_EXAMPLES.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # Interactive Examples
 
 Learn ThemisDB by doing! This guide provides hands-on code examples, try-it-yourself exercises, and real-world scenarios you can run immediately.

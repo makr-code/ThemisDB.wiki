@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-WIRE-PROTOCOL-RETRY | source: docs/architecture/WIRE_PROTOCOL_RETRY.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-WIRE-PROTOCOL-RETRY | source: docs/architecture/WIRE_PROTOCOL_RETRY.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # Wire Protocol Retry Policy
 
 **Module:** `network` — `wire_retry_policy.h` / `wire_retry_policy.cpp`  

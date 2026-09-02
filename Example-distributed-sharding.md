@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-distributed-sharding | source: examples/distributed_sharding/README.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-distributed-sharding | source: examples/distributed_sharding/README.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`
 
 # Distributed Sharding Example

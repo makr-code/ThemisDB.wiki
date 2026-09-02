@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-governance-Roadmap | source: src/governance/ROADMAP.md | generated: 2026-09-01T03:15:25Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-governance-Roadmap | source: src/governance/ROADMAP.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # Governance Module Roadmap
 
 ## Current Status
@@ -89,6 +89,8 @@ See [`../../ROADMAP.md`](https://github.com/makr-code/ThemisDB/blob/develop/ROAD
 
 ### Wave C Scope for `governance`
 - [ ] Governance: harden policy-gate completeness and integrity under concurrent and high-volume policy loads, and validate governance enforcement across all active editions (Target: Q4 2026)
+- [~] **AuditBatchWriter p95/p99 latency tracking**: Implemented rolling-window (1 000 sample) percentile computation in `audit_batch_writer.cpp::recordMetrics()` (wave4 gap-closure 2026-08-31). Monitor accuracy under production load volumes.
+- [~] **PolicyChangeManager::executeRollback()**: Wired to `PolicyManager::rollbackToVersion()` — was previously a no-op stub (wave4 gap-closure 2026-08-31). Integration test coverage needed.
 
 ### Wave C Entry Gate (prerequisite from Wave B)
 - [ ] Wave B gate is closed: retrieval chain baselines stable, ACM observability gates closed, hardware baselines confirmed (Target: Q4 2026)

@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-WAL-GRPC-MTLS-CONFIGURATION | source: docs/architecture/WAL_GRPC_MTLS_CONFIGURATION.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-WAL-GRPC-MTLS-CONFIGURATION | source: docs/architecture/WAL_GRPC_MTLS_CONFIGURATION.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # WAL gRPC mTLS Configuration Guide
 
 ## Overview

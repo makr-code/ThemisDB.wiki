@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-ssm-hybrid-rollout-plan | source: docs/architecture/ssm-hybrid-rollout-plan.md | generated: 2026-09-01T03:15:24Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-ssm-hybrid-rollout-plan | source: docs/architecture/ssm-hybrid-rollout-plan.md | generated: 2026-09-02T03:14:34Z | themisdb: 1.9.0-beta -->
 # SSM / Hybrid-Transformer / Infini-attention / Agentic Memory — Rollout-Plan
 
 **Dokument-Typ:** Phasenweiser Umsetzungsplan (technisch, nicht Marketingtext)
