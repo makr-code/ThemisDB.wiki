@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-06-graph-social-network | source: examples/06_graph_social_network/README.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-06-graph-social-network | source: examples/06_graph_social_network/README.md | generated: 2026-09-03T04:33:30Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Examples
 
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`

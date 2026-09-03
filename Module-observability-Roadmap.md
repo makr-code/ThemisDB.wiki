@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-observability-Roadmap | source: src/observability/ROADMAP.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-observability-Roadmap | source: src/observability/ROADMAP.md | generated: 2026-09-03T04:33:29Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 # Observability Module Roadmap

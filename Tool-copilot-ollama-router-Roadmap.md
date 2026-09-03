@@ -1,4 +1,4 @@
-<!-- wiki-page: Tool-copilot-ollama-router-Roadmap | source: tools/copilot-ollama-router/ROADMAP.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tool-copilot-ollama-router-Roadmap | source: tools/copilot-ollama-router/ROADMAP.md | generated: 2026-09-03T04:33:29Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Pages
 
 # Copilot ↔ Ollama Router — ROADMAP

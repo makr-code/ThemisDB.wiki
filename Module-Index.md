@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-Index | source: generated:Module-Index | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-Index | source: generated:Module-Index | generated: 2026-09-03T04:33:30Z | themisdb: 1.9.0-beta -->
 # Module Reference Index
 
 _Auto-generated overview of all ThemisDB source modules. Click a link to jump to the detailed wiki page for that module._
@@ -70,7 +70,7 @@ _Auto-generated overview of all ThemisDB source modules. Click a link to jump to
 | **timeseries** | [[Roadmap|Module-timeseries-Roadmap]] | [[Architecture|Module-timeseries-Architecture]] | [[Changelog|Module-timeseries-Changelog]] | [[Future|Module-timeseries-Future]] | Production-capable timeseries runtime exists for ingest, Gorilla compression, ad… | 18/21 |
 | **toolbox** | [[Roadmap|Module-toolbox-Roadmap]] | [[Architecture|Module-toolbox-Architecture]] | [[Changelog|Module-toolbox-Changelog]] | [[Future|Module-toolbox-Future]] | Production-usable toolbox runtime exists for ingestion-oriented extraction orche… | 63/69 |
 | **training** | [[Roadmap|Module-training-Roadmap]] | [[Architecture|Module-training-Architecture]] | [[Changelog|Module-training-Changelog]] | [[Future|Module-training-Future]] | Production-usable training runtime exists for labeling, enrichment, LoRA/AdaLoRA… | 15/19 |
-| **transaction** | [[Roadmap|Module-transaction-Roadmap]] | [[Architecture|Module-transaction-Architecture]] | [[Changelog|Module-transaction-Changelog]] | [[Future|Module-transaction-Future]] | Production-grade transaction stack with ACID lifecycle management, MVCC integrat… | 77/95 |
+| **transaction** | [[Roadmap|Module-transaction-Roadmap]] | [[Architecture|Module-transaction-Architecture]] | [[Changelog|Module-transaction-Changelog]] | [[Future|Module-transaction-Future]] | Production-grade transaction stack with ACID lifecycle management, MVCC integrat… | 79/95 |
 | **updates** | [[Roadmap|Module-updates-Roadmap]] | [[Architecture|Module-updates-Architecture]] | [[Changelog|Module-updates-Changelog]] | [[Future|Module-updates-Future]] | Production-usable updates runtime exists for state-machine orchestration, releas… | 40/42 |
 | **user_storage_encrypted** | [[Roadmap|Module-user-storage-encrypted-Roadmap]] | [[Architecture|Module-user-storage-encrypted-Architecture]] | [[Changelog|Module-user-storage-encrypted-Changelog]] | [[Future|Module-user-storage-encrypted-Future]] | Production-usable encrypted user-storage behavior exists for gocryptfs-backed ba… | 13/16 |
 | **utils** | [[Roadmap|Module-utils-Roadmap]] | [[Architecture|Module-utils-Architecture]] | [[Changelog|Module-utils-Changelog]] | [[Future|Module-utils-Future]] | Production-usable shared utility behavior exists for observability, privacy proc… | 73/75 |

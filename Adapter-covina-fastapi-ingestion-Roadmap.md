@@ -1,4 +1,4 @@
-<!-- wiki-page: Adapter-covina-fastapi-ingestion-Roadmap | source: adapters/covina_fastapi_ingestion/ROADMAP.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Adapter-covina-fastapi-ingestion-Roadmap | source: adapters/covina_fastapi_ingestion/ROADMAP.md | generated: 2026-09-03T04:33:30Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Pages
 
 # ROADMAP

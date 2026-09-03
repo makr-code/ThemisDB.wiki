@@ -1,4 +1,4 @@
-<!-- wiki-page: Client-TEST-SUITE-README | source: clients/TEST_SUITE_README.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Client-TEST-SUITE-README | source: clients/TEST_SUITE_README.md | generated: 2026-09-03T04:33:30Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > SDKs > Client
 
 # ThemisDB Client Tests and Benchmarks

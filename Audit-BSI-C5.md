@@ -1,4 +1,4 @@
-<!-- wiki-page: Audit-BSI-C5 | source: audit/BSI_C5_2026_THEMISDB_AUDIT.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Audit-BSI-C5 | source: audit/BSI_C5_2026_THEMISDB_AUDIT.md | generated: 2026-09-03T04:33:30Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Pages
 
 # ThemisDB Audit Update — BSI C5 (Stand 2026)

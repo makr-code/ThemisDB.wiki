@@ -1,4 +1,4 @@
-<!-- wiki-page: ADR-adr-e2-005-cross-layer-fallback-confidence-policy | source: docs/adr/adr-e2-005-cross-layer-fallback-confidence-policy.md | generated: 2026-09-02T15:09:14Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: ADR-adr-e2-005-cross-layer-fallback-confidence-policy | source: docs/adr/adr-e2-005-cross-layer-fallback-confidence-policy.md | generated: 2026-09-03T04:33:30Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture > ADRs
 
 # ADR E2-005: Cross-Layer Fallback, Confidence, and Fail-Closed Policy
