@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-THEMIS-CORE-GUIDE | source: docs/architecture/THEMIS_CORE_GUIDE.md | generated: 2026-09-03T04:33:30Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-THEMIS-CORE-GUIDE | source: docs/architecture/THEMIS_CORE_GUIDE.md | generated: 2026-09-04T03:17:18Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # Themis Core Framework – Developer Guide

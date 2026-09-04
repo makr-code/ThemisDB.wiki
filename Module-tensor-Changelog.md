@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-tensor-Changelog | source: src/tensor/CHANGELOG.md | generated: 2026-09-03T04:33:29Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-tensor-Changelog | source: src/tensor/CHANGELOG.md | generated: 2026-09-04T03:17:18Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 > WARNING: Historical changelog entries describe implementation state at the time they were recorded.
@@ -13,6 +13,7 @@ The format is based on Keep a Changelog.
 ### Changed
 - Documentation governance sync: README, ARCHITECTURE, SECURITY, ROADMAP, FUTURE_ENHANCEMENTS, AUDIT, and PERFORMANCE_EXPECTATIONS aligned to source-verifiable module behavior.
 - Performance expectations updated to explicit verified benchmark symbols from tensor fingerprint graph, tensor fingerprint, and tensor dedup benchmark suites.
+- Hardened `TensorCoreStorageBridge` fail-closed behavior: backend `put()` exceptions are now converted to `ERR_STORAGE_TRANSACTION_FAILED` results, and `getRaw()` now returns `nullopt` when backend `get()` throws.
 
 ## [2.1.x] - 2026
 

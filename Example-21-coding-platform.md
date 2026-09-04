@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-21-coding-platform | source: examples/21_coding_platform/README.md | generated: 2026-09-03T04:33:30Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-21-coding-platform | source: examples/21_coding_platform/README.md | generated: 2026-09-04T03:17:18Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Examples
 
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`

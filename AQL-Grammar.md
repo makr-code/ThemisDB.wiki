@@ -1,4 +1,4 @@
-<!-- wiki-page: AQL-Grammar | source: aql/AQL_GRAMMAR_EXTENDED_v1.3.1.ebnf | generated: 2026-09-03T04:33:30Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: AQL-Grammar | source: aql/AQL_GRAMMAR_EXTENDED_v1.3.1.ebnf | generated: 2026-09-04T03:17:18Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > API & Integration > AQL
 
 # AQL Grammar (EBNF)

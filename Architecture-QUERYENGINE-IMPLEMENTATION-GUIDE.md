@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-QUERYENGINE-IMPLEMENTATION-GUIDE | source: docs/architecture/QUERYENGINE_IMPLEMENTATION_GUIDE.md | generated: 2026-09-03T04:33:30Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-QUERYENGINE-IMPLEMENTATION-GUIDE | source: docs/architecture/QUERYENGINE_IMPLEMENTATION_GUIDE.md | generated: 2026-09-04T03:17:18Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # QueryEngine Implementation Migration Guide

@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-core-Architecture | source: src/core/ARCHITECTURE.md | generated: 2026-09-03T04:33:29Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-core-Architecture | source: src/core/ARCHITECTURE.md | generated: 2026-09-04T03:17:18Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 > **Architektur-Hinweis:** Klassen/Typen/Namespaces mit aktuellem Sourcecode abgleichen. Symbole, die nicht im Source gefunden werden, mit `` markieren.

@@ -1,4 +1,4 @@
-<!-- wiki-page: Tutorial-BEST-PRACTICES | source: docs/tutorials/BEST_PRACTICES.md | generated: 2026-09-03T04:33:30Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tutorial-BEST-PRACTICES | source: docs/tutorials/BEST_PRACTICES.md | generated: 2026-09-04T03:17:18Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Learning > Tutorials
 
 # Best Practices Guide

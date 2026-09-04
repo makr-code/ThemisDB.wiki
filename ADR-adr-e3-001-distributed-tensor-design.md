@@ -1,4 +1,4 @@
-<!-- wiki-page: ADR-adr-e3-001-distributed-tensor-design | source: docs/adr/adr-e3-001-distributed-tensor-design.md | generated: 2026-09-03T04:33:30Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: ADR-adr-e3-001-distributed-tensor-design | source: docs/adr/adr-e3-001-distributed-tensor-design.md | generated: 2026-09-04T03:17:18Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture > ADRs
 
 # ADR E3-001: Distributed tensor design
