@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-sample-product-config | source: examples/sample-product-config/README.md | generated: 2026-09-04T03:17:18Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-sample-product-config | source: examples/sample-product-config/README.md | generated: 2026-09-05T03:17:55Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Examples
 
 # Sample Product Config for GIUF

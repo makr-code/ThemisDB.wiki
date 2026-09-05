@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-POSTGRESQL-WIRE-PROTOCOL | source: docs/architecture/POSTGRESQL_WIRE_PROTOCOL.md | generated: 2026-09-04T03:17:18Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-POSTGRESQL-WIRE-PROTOCOL | source: docs/architecture/POSTGRESQL_WIRE_PROTOCOL.md | generated: 2026-09-05T03:17:55Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # PostgreSQL Wire Protocol Implementation Guide

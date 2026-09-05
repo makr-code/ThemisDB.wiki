@@ -1,4 +1,4 @@
-<!-- wiki-page: Governance-RELEASE-VALIDATION-CHECKLIST | source: docs/governance/RELEASE_VALIDATION_CHECKLIST.md | generated: 2026-09-04T03:17:18Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-RELEASE-VALIDATION-CHECKLIST | source: docs/governance/RELEASE_VALIDATION_CHECKLIST.md | generated: 2026-09-05T03:17:55Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Contributing > Governance
 
 # Release Manager Pre-Release Validation Checklist

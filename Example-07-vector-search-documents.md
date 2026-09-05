@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-07-vector-search-documents | source: examples/07_vector_search_documents/README.md | generated: 2026-09-04T03:17:18Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-07-vector-search-documents | source: examples/07_vector_search_documents/README.md | generated: 2026-09-05T03:17:55Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Examples
 
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`

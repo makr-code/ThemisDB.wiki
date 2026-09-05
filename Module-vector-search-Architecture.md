@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-vector-search-Architecture | source: src/vector_search/ARCHITECTURE.md | generated: 2026-09-04T03:17:18Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-vector-search-Architecture | source: src/vector_search/ARCHITECTURE.md | generated: 2026-09-05T03:17:55Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 # Vector Search Module — Architecture

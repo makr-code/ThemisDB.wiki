@@ -1,4 +1,4 @@
-<!-- wiki-page: Plugin-themisdb-ai-watermark-detector-Roadmap | source: plugins/themisdb_ai_watermark_detector/ROADMAP.md | generated: 2026-09-04T03:17:18Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Plugin-themisdb-ai-watermark-detector-Roadmap | source: plugins/themisdb_ai_watermark_detector/ROADMAP.md | generated: 2026-09-05T03:17:55Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Plugins
 
 # AI Watermark Detector Plugin — Phase 1–6 Roadmap

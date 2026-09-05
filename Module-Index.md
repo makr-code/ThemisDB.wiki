@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-Index | source: generated:Module-Index | generated: 2026-09-04T03:17:18Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-Index | source: generated:Module-Index | generated: 2026-09-05T03:17:55Z | themisdb: 1.9.0-beta -->
 # Module Reference Index
 
 _Auto-generated overview of all ThemisDB source modules. Click a link to jump to the detailed wiki page for that module._
@@ -38,9 +38,9 @@ _Auto-generated overview of all ThemisDB source modules. Click a link to jump to
 | **index** | [[Roadmap|Module-index-Roadmap]] | [[Architecture|Module-index-Architecture]] | [[Changelog|Module-index-Changelog]] | [[Future|Module-index-Future]] | Production index runtime exists across vector/secondary/spatial/graph indexing, … | 37/45 |
 | **ingestion** | [[Roadmap|Module-ingestion-Roadmap]] | [[Architecture|Module-ingestion-Architecture]] | [[Changelog|Module-ingestion-Changelog]] | [[Future|Module-ingestion-Future]] | Production ingestion runtime exists across multi-source connectors, orchestratio… | 13/16 |
 | **llama_cpp** | [[Roadmap|Module-llama-cpp-Roadmap]] | [[Architecture|Module-llama-cpp-Architecture]] | [[Changelog|Module-llama-cpp-Changelog]] | [[Future|Module-llama-cpp-Future]] | v2.2.0 — Real `LlamaWrapper` inference wired in behind `THEMIS_LLM_ENABLED`. | 75/75 |
-| **llm** | [[Roadmap|Module-llm-Roadmap]] | [[Architecture|Module-llm-Architecture]] | [[Changelog|Module-llm-Changelog]] | [[Future|Module-llm-Future]] | The module provides production-grade LLM runtime surfaces across async inference… | 150/173 |
+| **llm** | [[Roadmap|Module-llm-Roadmap]] | [[Architecture|Module-llm-Architecture]] | [[Changelog|Module-llm-Changelog]] | [[Future|Module-llm-Future]] | The module provides production-grade LLM runtime surfaces across async inference… | 153/179 |
 | **llm_streaming** | [[Roadmap|Module-llm-streaming-Roadmap]] | [[Architecture|Module-llm-streaming-Architecture]] | — | — | Production-candidate LLM streaming infrastructure with real-time token streaming… | 22/24 |
-| **llm_wiki** | [[Roadmap|Module-llm-wiki-Roadmap]] | [[Architecture|Module-llm-wiki-Architecture]] | — | [[Future|Module-llm-wiki-Future]] | - Standalone semantic/wiki module under `src/llm_wiki/` with its own roadmap, ar… | 28/35 |
+| **llm_wiki** | [[Roadmap|Module-llm-wiki-Roadmap]] | [[Architecture|Module-llm-wiki-Architecture]] | — | [[Future|Module-llm-wiki-Future]] | - Standalone semantic/wiki module under `src/llm_wiki/` with its own roadmap, ar… | 34/44 |
 | **maintenance** | [[Roadmap|Module-maintenance-Roadmap]] | [[Architecture|Module-maintenance-Architecture]] | [[Changelog|Module-maintenance-Changelog]] | [[Future|Module-maintenance-Future]] | Production maintenance runtime exists for schedule orchestration, execution coor… | 26/26 |
 | **metadata** | [[Roadmap|Module-metadata-Roadmap]] | [[Architecture|Module-metadata-Architecture]] | [[Changelog|Module-metadata-Changelog]] | [[Future|Module-metadata-Future]] | Production metadata runtime exists across schema discovery, consistency tooling,… | 27/30 |
 | **network** | [[Roadmap|Module-network-Roadmap]] | [[Architecture|Module-network-Architecture]] | [[Changelog|Module-network-Changelog]] | [[Future|Module-network-Future]] | Production-grade transport and protocol layer with TCP wire protocol, WebSocket,… | 42/44 |

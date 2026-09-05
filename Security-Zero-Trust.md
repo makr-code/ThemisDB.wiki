@@ -1,4 +1,4 @@
-<!-- wiki-page: Security-Zero-Trust | source: docs/security/zero_trust_policy_enforcer.md | generated: 2026-09-04T03:17:18Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Security-Zero-Trust | source: docs/security/zero_trust_policy_enforcer.md | generated: 2026-09-05T03:17:55Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Security
 
 # Zero-Trust Policy Enforcer

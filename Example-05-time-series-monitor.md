@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-05-time-series-monitor | source: examples/05_time_series_monitor/README.md | generated: 2026-09-04T03:17:18Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-05-time-series-monitor | source: examples/05_time_series_monitor/README.md | generated: 2026-09-05T03:17:55Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Examples
 
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`

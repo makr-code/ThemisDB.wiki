@@ -1,4 +1,4 @@
-<!-- wiki-page: Governance-PHASE-1-CLOSURE-REPORT | source: docs/governance/PHASE_1_CLOSURE_REPORT.md | generated: 2026-09-04T03:17:18Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-PHASE-1-CLOSURE-REPORT | source: docs/governance/PHASE_1_CLOSURE_REPORT.md | generated: 2026-09-05T03:17:55Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Contributing > Governance
 
 # ThemisDB Maturity Reassessment — Phase 1 Closure Report

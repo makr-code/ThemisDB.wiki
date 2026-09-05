@@ -1,4 +1,4 @@
-<!-- wiki-page: Plugin-huggingface-Roadmap | source: plugins/huggingface/ROADMAP.md | generated: 2026-09-04T03:17:18Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Plugin-huggingface-Roadmap | source: plugins/huggingface/ROADMAP.md | generated: 2026-09-05T03:17:55Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Plugins
 
 # HuggingFace Ingestion Plugin – Roadmap

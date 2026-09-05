@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-experimental-logarithmic-vector-storage | source: docs/architecture/experimental-logarithmic-vector-storage.md | generated: 2026-09-04T03:17:18Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-experimental-logarithmic-vector-storage | source: docs/architecture/experimental-logarithmic-vector-storage.md | generated: 2026-09-05T03:17:55Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # Architekturvorschlag: Experimentelle logarithmische Zahlenrepräsentation für Vektor- und KI-nahe Workloads in ThemisDB

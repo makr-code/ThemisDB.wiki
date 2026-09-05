@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-image-analysis-Architecture | source: src/image_analysis/ARCHITECTURE.md | generated: 2026-09-04T03:17:18Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-image-analysis-Architecture | source: src/image_analysis/ARCHITECTURE.md | generated: 2026-09-05T03:17:55Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 # Image Analysis Module — Architecture
