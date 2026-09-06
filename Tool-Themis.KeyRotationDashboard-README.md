@@ -1,4 +1,4 @@
-<!-- wiki-page: Tool-Themis.KeyRotationDashboard-README | source: tools/Themis.KeyRotationDashboard/README.md | generated: 2026-09-05T03:17:55Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tool-Themis.KeyRotationDashboard-README | source: tools/Themis.KeyRotationDashboard/README.md | generated: 2026-09-06T03:17:48Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Pages
 
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`

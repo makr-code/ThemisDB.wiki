@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-llm | source: examples/llm/README.md | generated: 2026-09-05T03:17:55Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-llm | source: examples/llm/README.md | generated: 2026-09-06T03:17:48Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Examples
 
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`

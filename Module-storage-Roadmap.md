@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-storage-Roadmap | source: src/storage/ROADMAP.md | generated: 2026-09-05T03:17:55Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-storage-Roadmap | source: src/storage/ROADMAP.md | generated: 2026-09-06T03:17:48Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 # Storage Module Roadmap

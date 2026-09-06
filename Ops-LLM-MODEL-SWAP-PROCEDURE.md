@@ -1,4 +1,4 @@
-<!-- wiki-page: Ops-LLM-MODEL-SWAP-PROCEDURE | source: docs/operations/llm/MODEL_SWAP_PROCEDURE.md | generated: 2026-09-05T03:17:55Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Ops-LLM-MODEL-SWAP-PROCEDURE | source: docs/operations/llm/MODEL_SWAP_PROCEDURE.md | generated: 2026-09-06T03:17:48Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Operations
 
 # Runbook: Model Swap Procedure
