@@ -1,4 +1,4 @@
-<!-- wiki-page: Governance-MERGE-GATE-BOT-CONFIG | source: docs/governance/MERGE_GATE_BOT_CONFIG.md | generated: 2026-09-06T03:17:48Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-MERGE-GATE-BOT-CONFIG | source: docs/governance/MERGE_GATE_BOT_CONFIG.md | generated: 2026-09-07T03:18:56Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Contributing > Governance
 
 # Merge Gate Bot Configuration

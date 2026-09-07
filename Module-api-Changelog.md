@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-api-Changelog | source: src/api/CHANGELOG.md | generated: 2026-09-06T03:17:48Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-api-Changelog | source: src/api/CHANGELOG.md | generated: 2026-09-07T03:18:57Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 > WARNING: Historical changelog entries describe implementation state at the time they were recorded.

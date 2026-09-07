@@ -1,4 +1,4 @@
-<!-- wiki-page: ADR-adr-e2-004-approximation-governance-rules | source: docs/adr/adr-e2-004-approximation-governance-rules.md | generated: 2026-09-06T03:17:48Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: ADR-adr-e2-004-approximation-governance-rules | source: docs/adr/adr-e2-004-approximation-governance-rules.md | generated: 2026-09-07T03:18:57Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture > ADRs
 
 # ADR E2-004: Approximation governance rules

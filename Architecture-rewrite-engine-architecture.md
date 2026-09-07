@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-rewrite-engine-architecture | source: docs/architecture/rewrite_engine_architecture.md | generated: 2026-09-06T03:17:48Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-rewrite-engine-architecture | source: docs/architecture/rewrite_engine_architecture.md | generated: 2026-09-07T03:18:57Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # Rewrite Engine Architecture
