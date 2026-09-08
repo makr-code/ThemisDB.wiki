@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-UNIFIED-ACCESS-MODEL | source: docs/architecture/UNIFIED_ACCESS_MODEL.md | generated: 2026-09-07T03:18:57Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-UNIFIED-ACCESS-MODEL | source: docs/architecture/UNIFIED_ACCESS_MODEL.md | generated: 2026-09-08T03:17:31Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # Unified Access Model Architecture

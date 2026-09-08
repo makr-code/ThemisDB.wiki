@@ -1,4 +1,4 @@
-<!-- wiki-page: AQL-Root-Overview | source: aql/README.md | generated: 2026-09-07T03:18:57Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: AQL-Root-Overview | source: aql/README.md | generated: 2026-09-08T03:17:31Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > API & Integration > AQL
 
 # AQL (Advanced Query Language) - Formale Grammatik

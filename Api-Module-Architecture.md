@@ -1,4 +1,4 @@
-<!-- wiki-page: Api-Module-Architecture | source: api/ARCHITECTURE.md | generated: 2026-09-07T03:18:57Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Api-Module-Architecture | source: api/ARCHITECTURE.md | generated: 2026-09-08T03:17:31Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Pages
 
 # ARCHITECTURE

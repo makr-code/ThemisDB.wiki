@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-COPILOT-THEMISDB-GRAPH-RAG-BACKEND-ARCHITECTURE | source: docs/architecture/COPILOT_THEMISDB_GRAPH_RAG_BACKEND_ARCHITECTURE.md | generated: 2026-09-07T03:18:57Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-COPILOT-THEMISDB-GRAPH-RAG-BACKEND-ARCHITECTURE | source: docs/architecture/COPILOT_THEMISDB_GRAPH_RAG_BACKEND_ARCHITECTURE.md | generated: 2026-09-08T03:17:31Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # ThemisDB as Copilot Backend

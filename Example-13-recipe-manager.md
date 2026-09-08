@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-13-recipe-manager | source: examples/13_recipe_manager/README.md | generated: 2026-09-07T03:18:57Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-13-recipe-manager | source: examples/13_recipe_manager/README.md | generated: 2026-09-08T03:17:30Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Examples
 
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`

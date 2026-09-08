@@ -1,4 +1,4 @@
-<!-- wiki-page: Training-Pres-01-einfuehrung-und-uebersicht | source: schulung/praesentation/01_einfuehrung_und_uebersicht.md | generated: 2026-09-07T03:18:57Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Training-Pres-01-einfuehrung-und-uebersicht | source: schulung/praesentation/01_einfuehrung_und_uebersicht.md | generated: 2026-09-08T03:17:30Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Training
 
 ---

@@ -1,4 +1,4 @@
-<!-- wiki-page: Client-javascript | source: clients/javascript/README.md | generated: 2026-09-07T03:18:57Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Client-javascript | source: clients/javascript/README.md | generated: 2026-09-08T03:17:31Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > SDKs > Client
 
 # ThemisDB JavaScript/TypeScript SDK

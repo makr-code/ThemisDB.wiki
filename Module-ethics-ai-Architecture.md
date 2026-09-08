@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-ethics-ai-Architecture | source: src/ethics_ai/ARCHITECTURE.md | generated: 2026-09-07T03:18:57Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-ethics-ai-Architecture | source: src/ethics_ai/ARCHITECTURE.md | generated: 2026-09-08T03:17:30Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 # Architecture - Ethics AI Module

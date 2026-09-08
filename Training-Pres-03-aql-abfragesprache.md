@@ -1,4 +1,4 @@
-<!-- wiki-page: Training-Pres-03-aql-abfragesprache | source: schulung/praesentation/03_aql_abfragesprache.md | generated: 2026-09-07T03:18:57Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Training-Pres-03-aql-abfragesprache | source: schulung/praesentation/03_aql_abfragesprache.md | generated: 2026-09-08T03:17:30Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Training
 
 ---

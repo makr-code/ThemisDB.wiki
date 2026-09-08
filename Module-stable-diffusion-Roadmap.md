@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-stable-diffusion-Roadmap | source: src/stable_diffusion/ROADMAP.md | generated: 2026-09-07T03:18:56Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-stable-diffusion-Roadmap | source: src/stable_diffusion/ROADMAP.md | generated: 2026-09-08T03:17:30Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 > **Roadmap-Hinweis:** Vage Bullets ohne Akzeptanzkriterien in Checkbox-Tasks überführen. Format: `- [ ] <Task> (Target: <Q/Jahr>)`.

@@ -1,4 +1,4 @@
-<!-- wiki-page: Training-Overview | source: schulung/README.md | generated: 2026-09-07T03:18:57Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Training-Overview | source: schulung/README.md | generated: 2026-09-08T03:17:30Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Training
 
 # ThemisDB Schulungsunterlagen

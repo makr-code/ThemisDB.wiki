@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-observability-Architecture | source: src/observability/ARCHITECTURE.md | generated: 2026-09-07T03:18:56Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-observability-Architecture | source: src/observability/ARCHITECTURE.md | generated: 2026-09-08T03:17:30Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 # Architecture - Observability Module

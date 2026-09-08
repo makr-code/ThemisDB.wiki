@@ -1,4 +1,4 @@
-<!-- wiki-page: Governance-PLUGIN-SUBMODULE-ROLLBACK | source: docs/governance/PLUGIN_SUBMODULE_ROLLBACK.md | generated: 2026-09-07T03:18:57Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-PLUGIN-SUBMODULE-ROLLBACK | source: docs/governance/PLUGIN_SUBMODULE_ROLLBACK.md | generated: 2026-09-08T03:17:30Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Contributing > Governance
 
 /// @file docs/governance/PLUGIN_SUBMODULE_ROLLBACK.md

@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-aql-Future | source: src/aql/FUTURE_ENHANCEMENTS.md | generated: 2026-09-07T03:18:57Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-aql-Future | source: src/aql/FUTURE_ENHANCEMENTS.md | generated: 2026-09-08T03:17:30Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 # AQL Module - Future Enhancements
