@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-whisper-Future | source: src/whisper/FUTURE_ENHANCEMENTS.md | generated: 2026-09-08T03:17:30Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-whisper-Future | source: src/whisper/FUTURE_ENHANCEMENTS.md | generated: 2026-09-09T03:18:41Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 > **Hinweis:** Vage Einträge ohne messbares Ziel, Interface-Spezifikation oder Teststrategie mit `` markieren.

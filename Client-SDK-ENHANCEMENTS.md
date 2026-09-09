@@ -1,4 +1,4 @@
-<!-- wiki-page: Client-SDK-ENHANCEMENTS | source: clients/SDK_ENHANCEMENTS.md | generated: 2026-09-08T03:17:31Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Client-SDK-ENHANCEMENTS | source: clients/SDK_ENHANCEMENTS.md | generated: 2026-09-09T03:18:42Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > SDKs > Client
 
 # ThemisDB SDK Enhancement Guide

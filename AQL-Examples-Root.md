@@ -1,4 +1,4 @@
-<!-- wiki-page: AQL-Examples-Root | source: aql/examples/README.md | generated: 2026-09-08T03:17:31Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: AQL-Examples-Root | source: aql/examples/README.md | generated: 2026-09-09T03:18:42Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > API & Integration > AQL
 
 # examples

@@ -1,4 +1,4 @@
-<!-- wiki-page: Docker-scripts | source: docker/scripts/README.md | generated: 2026-09-08T03:17:31Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Docker-scripts | source: docker/scripts/README.md | generated: 2026-09-09T03:18:41Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Operations > Docker
 
 # scripts

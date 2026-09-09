@@ -1,4 +1,4 @@
-<!-- wiki-page: ADR-adr-e1-003-tensor-summary-types | source: docs/adr/adr-e1-003-tensor-summary-types.md | generated: 2026-09-08T03:17:31Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: ADR-adr-e1-003-tensor-summary-types | source: docs/adr/adr-e1-003-tensor-summary-types.md | generated: 2026-09-09T03:18:41Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture > ADRs
 
 # ADR E1-003: Tensor summary types

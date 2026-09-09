@@ -1,4 +1,4 @@
-<!-- wiki-page: Security-Hardening-Checklist | source: docs/security/PRODUCTION_HARDENING_CHECKLIST.md | generated: 2026-09-08T03:17:30Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Security-Hardening-Checklist | source: docs/security/PRODUCTION_HARDENING_CHECKLIST.md | generated: 2026-09-09T03:18:41Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Security
 
 # ThemisDB Production Security Hardening Checklist

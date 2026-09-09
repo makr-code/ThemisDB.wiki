@@ -1,4 +1,4 @@
-<!-- wiki-page: Adapter-covina-fastapi-ingestion-Architecture | source: adapters/covina_fastapi_ingestion/ARCHITECTURE.md | generated: 2026-09-08T03:17:31Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Adapter-covina-fastapi-ingestion-Architecture | source: adapters/covina_fastapi_ingestion/ARCHITECTURE.md | generated: 2026-09-09T03:18:42Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Pages
 
 # ARCHITECTURE
