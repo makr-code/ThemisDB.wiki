@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-execution-Roadmap | source: src/execution/ROADMAP.md | generated: 2026-09-09T03:18:41Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-execution-Roadmap | source: src/execution/ROADMAP.md | generated: 2026-09-10T03:19:02Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 # Execution Module Roadmap
@@ -13,6 +13,11 @@ Production-ready execution layer with SLA-aware query scheduling, work-stealing 
 - [x] Work-stealing thread pool with adaptive scaling (Phase 3 P3-03-C) → COMPLETE
 - [x] Execution diagnostics and error reporting → COMPLETE
 - [x] Resource constraint enforcement → COMPLETE
+
+## In Progress
+
+- [~] validate `release_critical`-green CI evidence for execution-related scheduler/thread-pool paths on `develop` (Target: Q4 2026)
+- [ ] refresh representative-hardware p95/p99 baselines for queue/dequeue/steal hot paths before Wave D sign-off (Target: Q1 2027)
 
 ## Completed Initiatives
 

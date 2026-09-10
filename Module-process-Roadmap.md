@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-process-Roadmap | source: src/process/ROADMAP.md | generated: 2026-09-09T03:18:41Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-process-Roadmap | source: src/process/ROADMAP.md | generated: 2026-09-10T03:19:02Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 # Process Module Roadmap
@@ -12,6 +12,11 @@ Production-capable process modeling runtime with hardened edge-case behavior, un
 - [x] hardening process edge-case behavior across import/parsing and linking transitions (Target: Q3 2026)
 - [x] benchmark stabilization for process import/retrieval/mining hot paths (Target: Q3 2026)
 - [x] diagnostics consistency for model validation and retrieval incident classes (Target: Q3 2026)
+
+## In Progress
+
+- [~] maintain wave-gate evidence freshness (`release_critical` CI + representative-hardware baseline updates) for continued production status (Target: Q4 2026)
+- [ ] extend long-duration stress and operability runbook validation as Wave D contribution (Target: Q1 2027)
 
 ## Completed Initiatives
 

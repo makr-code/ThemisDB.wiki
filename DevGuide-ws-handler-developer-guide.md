@@ -1,4 +1,4 @@
-<!-- wiki-page: DevGuide-ws-handler-developer-guide | source: DeveloperGuide/ws_handler_developer_guide.md | generated: 2026-09-09T03:18:42Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: DevGuide-ws-handler-developer-guide | source: DeveloperGuide/ws_handler_developer_guide.md | generated: 2026-09-10T03:19:02Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Developer Resources
 
 # ThemisDB Developer Guide: WebSocket Handler (ws_handler)

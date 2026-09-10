@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-toolbox-Roadmap | source: src/toolbox/ROADMAP.md | generated: 2026-09-09T03:18:41Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-toolbox-Roadmap | source: src/toolbox/ROADMAP.md | generated: 2026-09-10T03:19:02Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 # Toolbox Module Roadmap
@@ -140,6 +140,10 @@ Production-usable toolbox runtime exists for ingestion-oriented extraction orche
 - Phase 5 documentation completed with baseline specification and gate certification (Batch 3, 2026-08-07); actual baseline measurements to be collected during Q4 2026 release run on reference hardware
 - Runtime behavior depends on ingestion/content subsystem integrations and workflow profiles
 - Selected bridge and helper edge scenarios have hardening in progress (Phase 2-3, >90% complete)
+
+## Breaking Changes
+
+No breaking toolbox contract change is planned; API or behavioral breaks require migration notes and synchronized changelog entries before merge.
 
 ## Completion Status (2026-12-31)
 

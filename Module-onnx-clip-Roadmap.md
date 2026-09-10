@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-onnx-clip-Roadmap | source: src/onnx_clip/ROADMAP.md | generated: 2026-09-09T03:18:41Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-onnx-clip-Roadmap | source: src/onnx_clip/ROADMAP.md | generated: 2026-09-10T03:19:02Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 > **Roadmap-Hinweis:** Vage Bullets ohne Akzeptanzkriterien in Checkbox-Tasks überführen. Format: `- [ ] <Task> (Target: <Q/Jahr>)`.
@@ -123,6 +123,10 @@ check (SHA-256) are all implemented.
 - Integration tests with real ViT-B/32 / ViT-L/14 ONNX model files still pending.
 - DirectML backend requires Windows; silently falls back to CPU on Linux.
 - SHA-256 model integrity check requires OpenSSL at build time (`THEMIS_HAS_OPENSSL`); skipped without it.
+
+## Breaking Changes
+
+No breaking ONNX-CLIP API changes are planned; any contract break must ship with migration guidance and changelog updates in the same change.
 
 ## Latente Symbole (Unused-Functions-Audit)
 

@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-image-analysis-Roadmap | source: src/image_analysis/ROADMAP.md | generated: 2026-09-09T03:18:41Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-image-analysis-Roadmap | source: src/image_analysis/ROADMAP.md | generated: 2026-09-10T03:19:02Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 # Image Analysis Module Roadmap
@@ -13,6 +13,11 @@ Production-ready image analysis with multi-engine support for OCR and object det
 - [x] YOLOv8 ONNX object detection plugin (Phase 3) → COMPLETE
 - [x] Feature extraction and caching layer → COMPLETE
 - [x] Multi-backend abstraction and lifecycle management → COMPLETE
+
+## In Progress
+
+- [~] keep release evidence synchronized for `release_critical` CI and representative-hardware benchmark refresh cycles (Target: Q4 2026)
+- [ ] expand regression depth for long-duration mixed OCR/object-detection workloads in Wave D operability hardening (Target: Q1 2027)
 
 ## Completed Initiatives
 

@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-20-smart-home | source: examples/20_smart_home/README.md | generated: 2026-09-09T03:18:41Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-20-smart-home | source: examples/20_smart_home/README.md | generated: 2026-09-10T03:19:02Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Examples
 
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`

@@ -1,4 +1,4 @@
-<!-- wiki-page: Client-SDK-IMPLEMENTATION-SUMMARY | source: clients/SDK_IMPLEMENTATION_SUMMARY.md | generated: 2026-09-09T03:18:42Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Client-SDK-IMPLEMENTATION-SUMMARY | source: clients/SDK_IMPLEMENTATION_SUMMARY.md | generated: 2026-09-10T03:19:02Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > SDKs > Client
 
 # SDK Enhancement Implementation Summary
