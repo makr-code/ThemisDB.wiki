@@ -1,4 +1,4 @@
-<!-- wiki-page: Migration-Guide | source: docs/MIGRATION_GUIDE.md | generated: 2026-09-10T03:19:02Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Migration-Guide | source: docs/MIGRATION_GUIDE.md | generated: 2026-09-11T03:18:33Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > API & Integration > Migration
 
 # Migration Guide: Transitioning to Canonical Edition Branching

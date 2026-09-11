@@ -1,4 +1,4 @@
-<!-- wiki-page: Tutorial-SCHEMA-DESIGN | source: docs/tutorials/SCHEMA_DESIGN.md | generated: 2026-09-10T03:19:02Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tutorial-SCHEMA-DESIGN | source: docs/tutorials/SCHEMA_DESIGN.md | generated: 2026-09-11T03:18:32Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Learning > Tutorials
 
 # Schema Design Tutorial

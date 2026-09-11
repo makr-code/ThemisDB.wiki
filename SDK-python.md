@@ -1,4 +1,4 @@
-<!-- wiki-page: SDK-python | source: sdks/python/README.md | generated: 2026-09-10T03:19:02Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: SDK-python | source: sdks/python/README.md | generated: 2026-09-11T03:18:32Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > SDKs
 
 # ThemisDB LLM Python SDK

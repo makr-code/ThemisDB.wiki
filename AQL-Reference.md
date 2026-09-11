@@ -1,4 +1,4 @@
-<!-- wiki-page: AQL-Reference | source: docs/aql/AQL_API_REFERENCE.md | generated: 2026-09-10T03:19:02Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: AQL-Reference | source: docs/aql/AQL_API_REFERENCE.md | generated: 2026-09-11T03:18:33Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > API & Integration > AQL
 
 # AQL Public API Reference

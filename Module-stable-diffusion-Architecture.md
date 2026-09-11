@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-stable-diffusion-Architecture | source: src/stable_diffusion/ARCHITECTURE.md | generated: 2026-09-10T03:19:02Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-stable-diffusion-Architecture | source: src/stable_diffusion/ARCHITECTURE.md | generated: 2026-09-11T03:18:32Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 > **Architektur-Hinweis:** Klassen/Typen/Namespaces mit aktuellem Sourcecode abgleichen. Symbole, die nicht im Source gefunden werden, mit `` markieren.
