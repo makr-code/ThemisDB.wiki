@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-REFACTORING-SUMMARY | source: docs/architecture/REFACTORING_SUMMARY.md | generated: 2026-09-11T03:18:33Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-REFACTORING-SUMMARY | source: docs/architecture/REFACTORING_SUMMARY.md | generated: 2026-09-12T03:16:07Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # ThemisDB v1.4.0 CMake Refactoring Summary

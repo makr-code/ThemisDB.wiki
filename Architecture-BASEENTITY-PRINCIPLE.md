@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-BASEENTITY-PRINCIPLE | source: docs/architecture/BASEENTITY_PRINCIPLE.md | generated: 2026-09-11T03:18:33Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-BASEENTITY-PRINCIPLE | source: docs/architecture/BASEENTITY_PRINCIPLE.md | generated: 2026-09-12T03:16:07Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # BaseEntity Principle in ThemisDB LoRA Framework

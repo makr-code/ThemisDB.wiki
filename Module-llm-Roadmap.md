@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-llm-Roadmap | source: src/llm/ROADMAP.md | generated: 2026-09-11T03:18:32Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-llm-Roadmap | source: src/llm/ROADMAP.md | generated: 2026-09-12T03:16:07Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 # LLM Module Roadmap

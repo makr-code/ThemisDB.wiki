@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-access-model-Architecture | source: src/access_model/ARCHITECTURE.md | generated: 2026-09-11T03:18:32Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-access-model-Architecture | source: src/access_model/ARCHITECTURE.md | generated: 2026-09-12T03:16:07Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 # Architecture - Access Model Module
@@ -148,6 +148,15 @@ The `access_model` module bridges cache and storage tiers through the `AccessCoo
 - [[`docs/architecture/CACHE_STORAGE_INTEGRATION.md`|Architecture-CACHE-STORAGE-INTEGRATION]] — Integration patterns
 - [[`src/cache/ARCHITECTURE.md`|Module-cache-Architecture]] — Cache module
 - [[`src/storage/ARCHITECTURE.md`|Module-storage-Architecture]] — Storage module
+
+---
+
+### Direct Downstream Consumers (modules that use this module)
+
+| Module | Via | Notes |
+|--------|-----|-------|
+| `cache` | `include/access_model/access_coordinator.h`, `include/access_model/access_tier_interface.h` | `AdaptiveQueryCache` uses `AccessCoordinator` and `AccessTier` interface for opt-in tier-transition coordination (`include/cache/adaptive_query_cache.h:12-13`) |
+| `storage` | `include/access_model/access_coordinator.h` | `TieredStorageManager` registers as an `AccessTier` for hot→warm→cold migration coordination (`include/storage/tiered_storage.h`) |
 
 
 ---

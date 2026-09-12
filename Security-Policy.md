@@ -1,4 +1,4 @@
-<!-- wiki-page: Security-Policy | source: docs/security/INFORMATION_SECURITY_POLICY.md | generated: 2026-09-11T03:18:32Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Security-Policy | source: docs/security/INFORMATION_SECURITY_POLICY.md | generated: 2026-09-12T03:16:07Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Security
 
 # Information Security Policy

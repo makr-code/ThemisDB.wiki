@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-24-moral-philosophy-debates | source: examples/24_moral_philosophy_debates/README.md | generated: 2026-09-11T03:18:32Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-24-moral-philosophy-debates | source: examples/24_moral_philosophy_debates/README.md | generated: 2026-09-12T03:16:07Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Examples
 
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`

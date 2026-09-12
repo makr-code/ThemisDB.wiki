@@ -1,4 +1,4 @@
-<!-- wiki-page: Governance-SECURITY-MODULE-5671-EVIDENCE-SUMMARY | source: docs/governance/SECURITY_MODULE_5671_EVIDENCE_SUMMARY.md | generated: 2026-09-11T03:18:32Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-SECURITY-MODULE-5671-EVIDENCE-SUMMARY | source: docs/governance/SECURITY_MODULE_5671_EVIDENCE_SUMMARY.md | generated: 2026-09-12T03:16:07Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Contributing > Governance
 
 # Security Module Development Status #5671 — Evidence Summary

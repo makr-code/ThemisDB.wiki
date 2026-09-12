@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-gpu-Architecture | source: src/gpu/ARCHITECTURE.md | generated: 2026-09-11T03:18:32Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-gpu-Architecture | source: src/gpu/ARCHITECTURE.md | generated: 2026-09-12T03:16:07Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 # Architecture - GPU Module
@@ -101,6 +101,13 @@ managers map this to `nullptr` returns or error-log paths as appropriate.
   - deterministic fallback/degraded behavior boundaries
   - module-local ownership of GPU orchestration surfaces
   - unified IVRAMPolicy hierarchy across namespaces
+---
+
+### Direct Downstream Consumers (modules that use this module)
+
+| Module | Via | Notes |
+|--------|-----|-------|
+| `themis` | `include/gpu/cuda_raii.h`, `include/gpu/gpu_backend_dispatch_diagnostics.h` | `themis/gpu/stream_manager.h` wraps CUDA RAII lifetime management; `themis/gpu/gpu_backend_dispatch_diagnostics.h` re-exports the GPU backend diagnostics surface (`include/themis/gpu/stream_manager.h`, `include/themis/gpu/gpu_backend_dispatch_diagnostics.h`) |
 
 
 ---
