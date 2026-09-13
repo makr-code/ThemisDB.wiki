@@ -1,4 +1,4 @@
-<!-- wiki-page: Ops-Handbook | source: docs/operations/OPERATIONS_HANDBOOK.md | generated: 2026-09-12T03:16:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Ops-Handbook | source: docs/operations/OPERATIONS_HANDBOOK.md | generated: 2026-09-13T03:17:37Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Operations
 
 # ThemisDB Operations Handbook

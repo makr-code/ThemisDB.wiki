@@ -1,4 +1,4 @@
-<!-- wiki-page: Governance-GA-PROMOTION-SIGN-OFF | source: docs/governance/GA_PROMOTION_SIGN_OFF.md | generated: 2026-09-12T03:16:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-GA-PROMOTION-SIGN-OFF | source: docs/governance/GA_PROMOTION_SIGN_OFF.md | generated: 2026-09-13T03:17:37Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Contributing > Governance
 
 # ThemisDB GA Promotion — Final Governance Sign-Off

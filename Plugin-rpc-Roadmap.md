@@ -1,4 +1,4 @@
-<!-- wiki-page: Plugin-rpc-Roadmap | source: plugins/rpc/ROADMAP.md | generated: 2026-09-12T03:16:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Plugin-rpc-Roadmap | source: plugins/rpc/ROADMAP.md | generated: 2026-09-13T03:17:37Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Plugins
 
 # RPC Plugins – Roadmap

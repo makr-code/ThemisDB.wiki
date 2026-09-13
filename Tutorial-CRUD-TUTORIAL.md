@@ -1,4 +1,4 @@
-<!-- wiki-page: Tutorial-CRUD-TUTORIAL | source: docs/tutorials/CRUD_TUTORIAL.md | generated: 2026-09-12T03:16:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tutorial-CRUD-TUTORIAL | source: docs/tutorials/CRUD_TUTORIAL.md | generated: 2026-09-13T03:17:37Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Learning > Tutorials
 
 # CRUD Operations Tutorial

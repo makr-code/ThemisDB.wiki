@@ -1,4 +1,4 @@
-<!-- wiki-page: Root-Changelog | source: CHANGELOG.md | generated: 2026-09-12T03:16:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Root-Changelog | source: CHANGELOG.md | generated: 2026-09-13T03:17:38Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Changelog
 
 # Changelog
@@ -11,6 +11,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 (Next release in progress)
+
+### Wave C ML — Graph Phase Gate Orchestration (2026-09-09)
+
+- Added `themis::graph::GraphPhaseGateOrchestrator` (`include/graph/graph_phase_gate_orchestrator.h`, `src/graph/graph_phase_gate_orchestrator.cpp`) for DAG-based ML pipeline phase tracking with prerequisite-aware gate evaluation, metric thresholds, structured gap reporting, deterministic topological ordering, and completion tracking.
+- Added focused graph tests in `tests/graph/test_graph_phase_gate_orchestration.cpp` covering GRAPH_PHASE_GATE-01..15 and GRAPH_PHASE_GATE-BENCH-01, plus test-source wiring in `tests/graph/CMakeLists.txt`.
+- Added formal Wave C ML exit sign-off in `docs/governance/WAVE_C_ML_EXIT_GATE_SIGN_OFF.md` and synchronized Wave C C3 status in `src/ai/ROADMAP.md` and `src/ai/FUTURE_ENHANCEMENTS.md`.
 
 ### Wave B ML Enhancements Exit-Gate Sign-Off (2026-09-09, Issue #6286)
 

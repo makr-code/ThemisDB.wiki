@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-evaluation-Architecture | source: src/evaluation/ARCHITECTURE.md | generated: 2026-09-12T03:16:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-evaluation-Architecture | source: src/evaluation/ARCHITECTURE.md | generated: 2026-09-13T03:17:37Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 # Evaluation Module Architecture

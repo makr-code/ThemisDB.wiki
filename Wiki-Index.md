@@ -1,7 +1,7 @@
-<!-- wiki-page: Wiki-Index | source: generated:Wiki-Index | generated: 2026-09-12T03:16:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Wiki-Index | source: generated:Wiki-Index | generated: 2026-09-13T03:17:38Z | themisdb: 1.9.0-beta -->
 # ThemisDB Wiki — All Pages
 
-This page lists all **657** pages in the wiki, grouped by section.
+This page lists all **659** pages in the wiki, grouped by section.
 
 
 ## 🏠 Overview
@@ -173,6 +173,7 @@ This page lists all **657** pages in the wiki, grouped by section.
 - [[Sourcecode Compliance Governance|Governance-SOURCECODE-COMPLIANCE-GOVERNANCE]]
 - [[Updates Development Status Sign Off|Governance-UPDATES-DEVELOPMENT-STATUS-SIGN-OFF]]
 - [[Wave C Implementation Complete|Governance-WAVE-C-IMPLEMENTATION-COMPLETE]]
+- [[Wave C Ml Exit Gate Sign Off|Governance-WAVE-C-ML-EXIT-GATE-SIGN-OFF]]
 
 ## 🔍 Audit
 
@@ -715,6 +716,7 @@ This page lists all **657** pages in the wiki, grouped by section.
 - [[Hyperscaler Readme|Packaging-hyperscaler-README]]
 - [[Winget Readme|Packaging-winget-README]]
 - [[Protobuf Overview|Proto-Overview]]
+- [[Architecture Overview|Root-Architecture]]
 - [[Future Enhancements|Root-Future-Enhancements]]
 - [[Governance|Root-Governance]]
 - [[Security Policy (root)|Root-Security]]

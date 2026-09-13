@@ -1,4 +1,4 @@
-<!-- wiki-page: Home | source: generated:Home | generated: 2026-09-12T03:16:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Home | source: generated:Home | generated: 2026-09-13T03:17:38Z | themisdb: 1.9.0-beta -->
 # ThemisDB
 
 > High-performance multi-model database with native AI/LLM integration
@@ -150,7 +150,7 @@ _[…see [[Root-Changelog]] for full details]_
 - 🔄 Verbleibende `[I]`/`[P]` bleiben bewusst offen, wenn aktuell kein hinreichender Abschlussnachweis di
 - 🔄 Every roadmap status claim with scientific/algorithmic relevance is linked to canonical research sou
 - 🔄 Other modules use legacy four-column format; will be expanded on next per-module roadmap sync.
-- 🔄 Core-first residual source-gap queue revalidated (2026-09-02): major reductions in Auth, LLM, GPU, a
+- 🔄 Phase 1-6 execution contract largely complete: implementation closure is broad, but representative-h
 
 ➡️ Full roadmap: [[Root-Future-Enhancements]]
 
@@ -164,7 +164,7 @@ Thank you for your interest in contributing to ThemisDB! This document provides 
 
 ---
 
-_This page is auto-generated on every wiki publish from repository sources. Last generated: 2026-09-12_
+_This page is auto-generated on every wiki publish from repository sources. Last generated: 2026-09-13_
 
 
 ---

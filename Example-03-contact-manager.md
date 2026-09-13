@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-03-contact-manager | source: examples/03_contact_manager/README.md | generated: 2026-09-12T03:16:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-03-contact-manager | source: examples/03_contact_manager/README.md | generated: 2026-09-13T03:17:37Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Examples
 
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`

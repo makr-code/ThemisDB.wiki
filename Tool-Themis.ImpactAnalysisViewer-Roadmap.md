@@ -1,4 +1,4 @@
-<!-- wiki-page: Tool-Themis.ImpactAnalysisViewer-Roadmap | source: tools/Themis.ImpactAnalysisViewer/ROADMAP.md | generated: 2026-09-12T03:16:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tool-Themis.ImpactAnalysisViewer-Roadmap | source: tools/Themis.ImpactAnalysisViewer/ROADMAP.md | generated: 2026-09-13T03:17:37Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Pages
 
 > **Roadmap-Hinweis:** Vage Bullets ohne Akzeptanzkriterien in Checkbox-Tasks überführen. Format: `- [ ] <Task> (Target: <Q/Jahr>)`.

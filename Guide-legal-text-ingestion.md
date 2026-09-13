@@ -1,4 +1,4 @@
-<!-- wiki-page: Guide-legal-text-ingestion | source: docs/guides/legal-text-ingestion.md | generated: 2026-09-12T03:16:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Guide-legal-text-ingestion | source: docs/guides/legal-text-ingestion.md | generated: 2026-09-13T03:17:37Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Learning > Guides
 
 # Legal Text Ingestion Guide

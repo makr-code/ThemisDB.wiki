@@ -1,4 +1,4 @@
-<!-- wiki-page: Training-Doc-03-datenmodellierung-guide | source: schulung/dokumente/03_datenmodellierung_guide.md | generated: 2026-09-12T03:16:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Training-Doc-03-datenmodellierung-guide | source: schulung/dokumente/03_datenmodellierung_guide.md | generated: 2026-09-13T03:17:37Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Training
 
 # Datenmodellierung mit ThemisDB

@@ -1,4 +1,4 @@
-<!-- wiki-page: Versioning | source: VERSIONING.md | generated: 2026-09-12T03:16:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Versioning | source: VERSIONING.md | generated: 2026-09-13T03:17:38Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Release > **Versioning**
 
 # ThemisDB — Versioning Policy

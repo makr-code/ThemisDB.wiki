@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-ssm-gguf-mamba-status | source: docs/architecture/ssm-gguf-mamba-status.md | generated: 2026-09-12T03:16:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-ssm-gguf-mamba-status | source: docs/architecture/ssm-gguf-mamba-status.md | generated: 2026-09-13T03:17:37Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # GGUF / llama.cpp SSM-Mamba Status (P0-D03)
