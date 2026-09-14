@@ -1,9 +1,9 @@
-<!-- wiki-page: Developer-MODULES-AND-APIS | source: ai_context/developer_llm_wiki/MODULES_AND_APIS.md | generated: 2026-09-13T03:17:38Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Developer-MODULES-AND-APIS | source: ai_context/developer_llm_wiki/MODULES_AND_APIS.md | generated: 2026-09-14T03:20:24Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Developer Resources
 
 # Developer LLM Wiki — Modules and APIs
 
-Datum: 2026-09-07
+Datum: 2026-09-14
 Status: Active
 
 ## include/acceleration/ai_hardware_dispatcher.h

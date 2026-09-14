@@ -1,4 +1,4 @@
-<!-- wiki-page: Root-Contributing | source: CONTRIBUTING.md | generated: 2026-09-13T03:17:38Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Root-Contributing | source: CONTRIBUTING.md | generated: 2026-09-14T03:20:24Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Contributing
 
 # Contributing to ThemisDB

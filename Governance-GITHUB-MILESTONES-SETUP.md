@@ -1,4 +1,4 @@
-<!-- wiki-page: Governance-GITHUB-MILESTONES-SETUP | source: docs/governance/GITHUB_MILESTONES_SETUP.md | generated: 2026-09-13T03:17:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-GITHUB-MILESTONES-SETUP | source: docs/governance/GITHUB_MILESTONES_SETUP.md | generated: 2026-09-14T03:20:24Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Contributing > Governance
 
 # GitHub Milestones Setup & Release Manager Checklist

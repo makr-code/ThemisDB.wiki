@@ -1,4 +1,4 @@
-<!-- wiki-page: Tool-themis-config-wx-README | source: tools/themis_config_wx/README.md | generated: 2026-09-13T03:17:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tool-themis-config-wx-README | source: tools/themis_config_wx/README.md | generated: 2026-09-14T03:20:24Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Pages
 
 # ThemisDB Config Editor (wxWidgets)

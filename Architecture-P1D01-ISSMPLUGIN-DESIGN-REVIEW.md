@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-P1D01-ISSMPLUGIN-DESIGN-REVIEW | source: docs/architecture/P1D01_ISSMPLUGIN_DESIGN_REVIEW.md | generated: 2026-09-13T03:17:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-P1D01-ISSMPLUGIN-DESIGN-REVIEW | source: docs/architecture/P1D01_ISSMPLUGIN_DESIGN_REVIEW.md | generated: 2026-09-14T03:20:24Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # P1-D01: ISSMPlugin Interface Design Review

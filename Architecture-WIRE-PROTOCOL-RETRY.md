@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-WIRE-PROTOCOL-RETRY | source: docs/architecture/WIRE_PROTOCOL_RETRY.md | generated: 2026-09-13T03:17:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-WIRE-PROTOCOL-RETRY | source: docs/architecture/WIRE_PROTOCOL_RETRY.md | generated: 2026-09-14T03:20:24Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # Wire Protocol Retry Policy

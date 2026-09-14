@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-rpc-grpc-Architecture | source: src/rpc_grpc/ARCHITECTURE.md | generated: 2026-09-13T03:17:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-rpc-grpc-Architecture | source: src/rpc_grpc/ARCHITECTURE.md | generated: 2026-09-14T03:20:24Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 # Architecture - RPC gRPC Module

@@ -1,4 +1,4 @@
-<!-- wiki-page: ADR-adr-e3-003-recovery-and-erasure-choice | source: docs/adr/adr-e3-003-recovery-and-erasure-choice.md | generated: 2026-09-13T03:17:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: ADR-adr-e3-003-recovery-and-erasure-choice | source: docs/adr/adr-e3-003-recovery-and-erasure-choice.md | generated: 2026-09-14T03:20:24Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture > ADRs
 
 # ADR E3-003: Recovery and erasure choice

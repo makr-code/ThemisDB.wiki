@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-llm-Changelog | source: src/llm/CHANGELOG.md | generated: 2026-09-13T03:17:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-llm-Changelog | source: src/llm/CHANGELOG.md | generated: 2026-09-14T03:20:24Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 > ⚠️ **Historisches Changelog** – Einträge beschreiben den Stand zum Zeitpunkt der Erstellung.

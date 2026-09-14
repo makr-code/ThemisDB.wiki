@@ -1,4 +1,4 @@
-<!-- wiki-page: Governance-RELEASE-PROMOTION-GATE-POLICY | source: docs/governance/RELEASE_PROMOTION_GATE_POLICY.md | generated: 2026-09-13T03:17:37Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-RELEASE-PROMOTION-GATE-POLICY | source: docs/governance/RELEASE_PROMOTION_GATE_POLICY.md | generated: 2026-09-14T03:20:24Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Contributing > Governance
 
 # Release Promotion Gate Policy
