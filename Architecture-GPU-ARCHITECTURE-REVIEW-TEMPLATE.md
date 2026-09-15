@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-GPU-ARCHITECTURE-REVIEW-TEMPLATE | source: docs/architecture/GPU_ARCHITECTURE_REVIEW_TEMPLATE.md | generated: 2026-09-14T03:20:24Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-GPU-ARCHITECTURE-REVIEW-TEMPLATE | source: docs/architecture/GPU_ARCHITECTURE_REVIEW_TEMPLATE.md | generated: 2026-09-15T01:31:01Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # GPU Architecture Review Template

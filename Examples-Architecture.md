@@ -1,4 +1,4 @@
-<!-- wiki-page: Examples-Architecture | source: examples/ARCHITECTURE.md | generated: 2026-09-14T03:20:24Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Examples-Architecture | source: examples/ARCHITECTURE.md | generated: 2026-09-15T01:31:01Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Pages
 
 > **Architektur-Hinweis:** Klassen/Typen/Namespaces mit aktuellem Sourcecode abgleichen. Symbole, die nicht im Source gefunden werden, mit `` markieren.

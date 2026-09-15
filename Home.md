@@ -1,4 +1,4 @@
-<!-- wiki-page: Home | source: generated:Home | generated: 2026-09-14T03:20:24Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Home | source: generated:Home | generated: 2026-09-15T01:31:01Z | themisdb: 1.9.0-beta -->
 # ThemisDB
 
 > High-performance multi-model database with native AI/LLM integration
@@ -8,8 +8,9 @@
 [![Status](https://img.shields.io/badge/status-ACTIVE_DEVELOPMENT-orange)](ROADMAP.md)
 [![Maturity](https://img.shields.io/badge/maturity-72_sync__19_PC__48_H__2_E__3_T-orange)](ROADMAP.md)
 [![Contributing](https://img.shields.io/badge/contributions-welcome-brightgreen)](CONTRIBUTING.md)
+[![Build Workflow](https://github.com/makr-code/ThemisDB/actions/workflows/build-mainline.yml/badge.svg?branch=develop)](https://github.com/makr-code/ThemisDB/actions/workflows/build-mainline.yml)
+[![Release Workflow](https://github.com/makr-code/ThemisDB/actions/workflows/release-mainline.yml/badge.svg?branch=develop)](https://github.com/makr-code/ThemisDB/actions/workflows/release-mainline.yml)
 [![Core LOC](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/makr-code/ThemisDB/develop/.github/badges/lines-of-code.json&query=%24.message&label=Core%20LOC&color=blue)](docs/en/badges/loc.md)
-[![Core Files](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/makr-code/ThemisDB/develop/.github/badges/file-count.json&query=%24.message&label=Core%20Files&color=green)](docs/en/badges/loc.md)
 
 ---
 
@@ -164,7 +165,7 @@ Thank you for your interest in contributing to ThemisDB! This document provides 
 
 ---
 
-_This page is auto-generated on every wiki publish from repository sources. Last generated: 2026-09-14_
+_This page is auto-generated on every wiki publish from repository sources. Last generated: 2026-09-15_
 
 
 ---

@@ -1,4 +1,4 @@
-<!-- wiki-page: ADR-adr-e3-004-tensor-fabric-infrastructure | source: docs/adr/adr-e3-004-tensor-fabric-infrastructure.md | generated: 2026-09-14T03:20:24Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: ADR-adr-e3-004-tensor-fabric-infrastructure | source: docs/adr/adr-e3-004-tensor-fabric-infrastructure.md | generated: 2026-09-15T01:31:01Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture > ADRs
 
 # ADR E3-004: Tensor fabric infrastructure

@@ -1,4 +1,4 @@
-<!-- wiki-page: ADR-adr-e1-001-layered-retrieval-design | source: docs/adr/adr-e1-001-layered-retrieval-design.md | generated: 2026-09-14T03:20:24Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: ADR-adr-e1-001-layered-retrieval-design | source: docs/adr/adr-e1-001-layered-retrieval-design.md | generated: 2026-09-15T01:31:01Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture > ADRs
 
 # ADR E1-001: Layered retrieval design

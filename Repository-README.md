@@ -1,4 +1,4 @@
-<!-- wiki-page: Repository-README | source: README.md | generated: 2026-09-14T03:20:24Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Repository-README | source: README.md | generated: 2026-09-15T01:31:01Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Getting Started
 
 <div align="center">
@@ -12,6 +12,8 @@
 [](ROADMAP.md)
 [](ROADMAP.md)
 [](CONTRIBUTING.md)
+[](https://github.com/makr-code/ThemisDB/actions/workflows/build-mainline.yml)
+[](https://github.com/makr-code/ThemisDB/actions/workflows/release-mainline.yml)
 [](docs/en/badges/loc.md)
 [](docs/en/badges/loc.md)
 

@@ -1,4 +1,4 @@
-<!-- wiki-page: FAQ | source: docs/FAQ.md | generated: 2026-09-14T03:20:24Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: FAQ | source: docs/FAQ.md | generated: 2026-09-15T01:31:01Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Getting Started
 
 # Frequently Asked Questions (FAQ)

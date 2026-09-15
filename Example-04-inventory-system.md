@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-04-inventory-system | source: examples/04_inventory_system/README.md | generated: 2026-09-14T03:20:24Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-04-inventory-system | source: examples/04_inventory_system/README.md | generated: 2026-09-15T01:31:01Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Examples
 
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`

@@ -1,4 +1,4 @@
-<!-- wiki-page: Adapter-chimera-README | source: adapters/chimera/README.md | generated: 2026-09-14T03:20:24Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Adapter-chimera-README | source: adapters/chimera/README.md | generated: 2026-09-15T01:31:01Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Pages
 
 # chimera

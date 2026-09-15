@@ -1,4 +1,4 @@
-<!-- wiki-page: Guide-ad-ldap-integration-guide | source: docs/guides/ad_ldap_integration_guide.md | generated: 2026-09-14T03:20:24Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Guide-ad-ldap-integration-guide | source: docs/guides/ad_ldap_integration_guide.md | generated: 2026-09-15T01:31:01Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Learning > Guides
 
 # Active Directory/LDAP Integration with Apache Ranger

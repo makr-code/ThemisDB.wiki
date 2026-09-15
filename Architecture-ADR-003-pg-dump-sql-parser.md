@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-ADR-003-pg-dump-sql-parser | source: docs/architecture/ADR-003-pg-dump-sql-parser.md | generated: 2026-09-14T03:20:24Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-ADR-003-pg-dump-sql-parser | source: docs/architecture/ADR-003-pg-dump-sql-parser.md | generated: 2026-09-15T01:31:01Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # ADR-003: SQL Parser Library for pg_dump Import
