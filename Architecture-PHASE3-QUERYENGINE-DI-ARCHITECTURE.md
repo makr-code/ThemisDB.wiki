@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-PHASE3-QUERYENGINE-DI-ARCHITECTURE | source: docs/architecture/PHASE3_QUERYENGINE_DI_ARCHITECTURE.md | generated: 2026-09-15T01:31:01Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-PHASE3-QUERYENGINE-DI-ARCHITECTURE | source: docs/architecture/PHASE3_QUERYENGINE_DI_ARCHITECTURE.md | generated: 2026-09-16T01:27:58Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # Phase 3: QueryEngine Refactoring - Breaking Circular Dependencies

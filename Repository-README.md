@@ -1,4 +1,4 @@
-<!-- wiki-page: Repository-README | source: README.md | generated: 2026-09-15T01:31:01Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Repository-README | source: README.md | generated: 2026-09-16T01:27:58Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Getting Started
 
 <div align="center">
@@ -200,21 +200,26 @@ curl -X POST http://localhost:8765/v2/query \
 
 ## Architecture
 
-ThemisDB is organised into tracked source modules under `src/`, grouped into four logical layers:
+ThemisDB is organised into tracked source modules under `src/`. For current source-backed navigation, use:
+
+- [ARCHITECTURE.md](https://github.com/makr-code/ThemisDB/blob/develop/ARCHITECTURE.md) — generated tier/dependency map
+- [TARGET_ARCHITECTURE.md](https://github.com/makr-code/ThemisDB/blob/develop/TARGET_ARCHITECTURE.md) — target retrieval/reasoning stack
+- [ROADMAP.md](https://github.com/makr-code/ThemisDB/blob/develop/ROADMAP.md) — source-validated module status and delivery evidence
+
+The current target retrieval/reasoning path is a five-stage stack:
 
 ```
-┌─────────────────────────────────────────────────────┐
-│  API Layer       REST · GraphQL · gRPC · Wire V2     │
-├─────────────────────────────────────────────────────┤
-│  Query Layer     AQL · Optimizer · Planner · Cache   │
-├─────────────────────────────────────────────────────┤
-│  Storage Layer   RocksDB · MVCC · WAL · Sharding     │
-├─────────────────────────────────────────────────────┤
-│  Distributed     Raft · Replication · Failover · CDC │
-└─────────────────────────────────────────────────────┘
+ANN Frontdoor
+  -> Tensor Mid-Layer
+  -> Graph Truth Layer
+  -> LLM Wiki / Knowledge Context Layer
+  -> LLM / LoRA Final Layer
 ```
 
-→ Full architecture reference: [ARCHITECTURE.md](https://github.com/makr-code/ThemisDB/blob/develop/ARCHITECTURE.md)  
+`src/llm_wiki/` is the current source-backed module for the fourth stage. The checked-in implementation exposes the enterprise `ILLMWikiPlugin` contract, workspace/wiki ingest-query flows, guardrails, edition gates, YAML process-policy control, and the optional Wikipedia dump path.
+
+→ Generated module architecture: [ARCHITECTURE.md](https://github.com/makr-code/ThemisDB/blob/develop/ARCHITECTURE.md)
+→ Target retrieval architecture: [TARGET_ARCHITECTURE.md](https://github.com/makr-code/ThemisDB/blob/develop/TARGET_ARCHITECTURE.md)
 → Module list and status: [ROADMAP.md](https://github.com/makr-code/ThemisDB/blob/develop/ROADMAP.md)
 
 ### Distributed Transactions

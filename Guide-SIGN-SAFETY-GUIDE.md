@@ -1,4 +1,4 @@
-<!-- wiki-page: Guide-SIGN-SAFETY-GUIDE | source: docs/guides/SIGN_SAFETY_GUIDE.md | generated: 2026-09-15T01:31:01Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Guide-SIGN-SAFETY-GUIDE | source: docs/guides/SIGN_SAFETY_GUIDE.md | generated: 2026-09-16T01:27:58Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Learning > Guides
 
 # Sign Safety Guide - ThemisDB

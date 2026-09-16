@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-CONTENT-MODEL | source: docs/architecture/CONTENT_MODEL.md | generated: 2026-09-15T01:31:01Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-CONTENT-MODEL | source: docs/architecture/CONTENT_MODEL.md | generated: 2026-09-16T01:27:58Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 [docs](https://github.com/makr-code/ThemisDB/blob/develop/docs/architecture/index.md) > [[CONTENT_MODEL|Architecture-CONTENT-MODEL]]

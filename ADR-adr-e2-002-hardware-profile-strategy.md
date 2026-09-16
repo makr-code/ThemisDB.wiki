@@ -1,4 +1,4 @@
-<!-- wiki-page: ADR-adr-e2-002-hardware-profile-strategy | source: docs/adr/adr-e2-002-hardware-profile-strategy.md | generated: 2026-09-15T01:31:01Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: ADR-adr-e2-002-hardware-profile-strategy | source: docs/adr/adr-e2-002-hardware-profile-strategy.md | generated: 2026-09-16T01:27:58Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture > ADRs
 
 # ADR E2-002: Hardware profile strategy

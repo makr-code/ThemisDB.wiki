@@ -1,4 +1,4 @@
-<!-- wiki-page: Training-Doc-01-quickstart-guide | source: schulung/dokumente/01_quickstart_guide.md | generated: 2026-09-15T01:31:01Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Training-Doc-01-quickstart-guide | source: schulung/dokumente/01_quickstart_guide.md | generated: 2026-09-16T01:27:58Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Training
 
 # ThemisDB Quick Start Guide

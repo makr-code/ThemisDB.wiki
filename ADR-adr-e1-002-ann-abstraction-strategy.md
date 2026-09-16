@@ -1,4 +1,4 @@
-<!-- wiki-page: ADR-adr-e1-002-ann-abstraction-strategy | source: docs/adr/adr-e1-002-ann-abstraction-strategy.md | generated: 2026-09-15T01:31:01Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: ADR-adr-e1-002-ann-abstraction-strategy | source: docs/adr/adr-e1-002-ann-abstraction-strategy.md | generated: 2026-09-16T01:27:58Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture > ADRs
 
 # ADR E1-002: ANN abstraction strategy
