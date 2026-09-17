@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-aql-Changelog | source: src/aql/CHANGELOG.md | generated: 2026-09-16T01:27:58Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-aql-Changelog | source: src/aql/CHANGELOG.md | generated: 2026-09-17T01:27:32Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 > WARNING: Historical changelog entries describe implementation state at the time they were recorded.

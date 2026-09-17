@@ -1,4 +1,4 @@
-<!-- wiki-page: Home | source: generated:Home | generated: 2026-09-16T01:27:58Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Home | source: generated:Home | generated: 2026-09-17T01:27:32Z | themisdb: 1.9.0-beta -->
 # ThemisDB
 
 > High-performance multi-model database with native AI/LLM integration
@@ -144,7 +144,7 @@ _[…see [[Root-Changelog]] for full details]_
 
 ## Roadmap & Current Focus
 
-**Wave A** — Runtime Reliability First (Q3–Q4 2026)
+**Wave A** — C COMPLETE, Wave D PLANNED** | **REMEDIATED 2026-09-16** | Wave A (runtime relia
 
 **Active work:**
 - 🔄 Weiterarbeit priorisiert nach offenem Backlog-Druck + Gate-Relevanz: `acceleration`, `llm_wiki`, `qu
@@ -165,7 +165,7 @@ Thank you for your interest in contributing to ThemisDB! This document provides 
 
 ---
 
-_This page is auto-generated on every wiki publish from repository sources. Last generated: 2026-09-16_
+_This page is auto-generated on every wiki publish from repository sources. Last generated: 2026-09-17_
 
 
 ---

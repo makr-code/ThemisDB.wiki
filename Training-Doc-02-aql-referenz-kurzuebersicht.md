@@ -1,4 +1,4 @@
-<!-- wiki-page: Training-Doc-02-aql-referenz-kurzuebersicht | source: schulung/dokumente/02_aql_referenz_kurzuebersicht.md | generated: 2026-09-16T01:27:58Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Training-Doc-02-aql-referenz-kurzuebersicht | source: schulung/dokumente/02_aql_referenz_kurzuebersicht.md | generated: 2026-09-17T01:27:32Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Training
 
 # AQL Referenz — Kurzübersicht

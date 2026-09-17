@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-railway | source: examples/railway/README.md | generated: 2026-09-16T01:27:58Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-railway | source: examples/railway/README.md | generated: 2026-09-17T01:27:32Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Examples
 
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`

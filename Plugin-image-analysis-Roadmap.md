@@ -1,4 +1,4 @@
-<!-- wiki-page: Plugin-image-analysis-Roadmap | source: plugins/image_analysis/ROADMAP.md | generated: 2026-09-16T01:27:58Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Plugin-image-analysis-Roadmap | source: plugins/image_analysis/ROADMAP.md | generated: 2026-09-17T01:27:32Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Plugins
 
 # Image Analysis Plugin – Roadmap

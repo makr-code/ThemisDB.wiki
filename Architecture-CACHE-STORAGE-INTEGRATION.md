@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-CACHE-STORAGE-INTEGRATION | source: docs/architecture/CACHE_STORAGE_INTEGRATION.md | generated: 2026-09-16T01:27:58Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-CACHE-STORAGE-INTEGRATION | source: docs/architecture/CACHE_STORAGE_INTEGRATION.md | generated: 2026-09-17T01:27:32Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # Cache-Storage Integration Guide

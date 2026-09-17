@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-transaction-Architecture | source: src/transaction/ARCHITECTURE.md | generated: 2026-09-16T01:27:58Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-transaction-Architecture | source: src/transaction/ARCHITECTURE.md | generated: 2026-09-17T01:27:32Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 > **Architektur-Hinweis:** Klassen/Typen/Namespaces mit aktuellem Sourcecode abgleichen. Symbole, die nicht im Source gefunden werden, mit `` markieren.

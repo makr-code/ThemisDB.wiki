@@ -1,4 +1,4 @@
-<!-- wiki-page: Training-Pres-04-installation-und-setup | source: schulung/praesentation/04_installation_und_setup.md | generated: 2026-09-16T01:27:58Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Training-Pres-04-installation-und-setup | source: schulung/praesentation/04_installation_und_setup.md | generated: 2026-09-17T01:27:32Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Training
 
 ---

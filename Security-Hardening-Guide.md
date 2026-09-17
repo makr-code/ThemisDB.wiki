@@ -1,4 +1,4 @@
-<!-- wiki-page: Security-Hardening-Guide | source: docs/security/THEMISDB_SECURITY_HARDENING_GUIDE.md | generated: 2026-09-16T01:27:58Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Security-Hardening-Guide | source: docs/security/THEMISDB_SECURITY_HARDENING_GUIDE.md | generated: 2026-09-17T01:27:32Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Security
 
 # ThemisDB Security Hardening in der Praxis

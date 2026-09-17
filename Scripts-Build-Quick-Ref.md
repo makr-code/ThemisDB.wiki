@@ -1,4 +1,4 @@
-<!-- wiki-page: Scripts-Build-Quick-Ref | source: scripts/BUILD_QUICK_REF.md | generated: 2026-09-16T01:27:58Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Scripts-Build-Quick-Ref | source: scripts/BUILD_QUICK_REF.md | generated: 2026-09-17T01:27:32Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Pages
 
 # ThemisDB Build Quick Reference

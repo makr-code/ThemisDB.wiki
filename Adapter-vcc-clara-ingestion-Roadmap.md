@@ -1,4 +1,4 @@
-<!-- wiki-page: Adapter-vcc-clara-ingestion-Roadmap | source: adapters/vcc_clara_ingestion/ROADMAP.md | generated: 2026-09-16T01:27:58Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Adapter-vcc-clara-ingestion-Roadmap | source: adapters/vcc_clara_ingestion/ROADMAP.md | generated: 2026-09-17T01:27:32Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Pages
 
 # ROADMAP

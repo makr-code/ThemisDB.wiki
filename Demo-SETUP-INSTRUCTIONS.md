@@ -1,4 +1,4 @@
-<!-- wiki-page: Demo-SETUP-INSTRUCTIONS | source: demo/setup/SETUP_INSTRUCTIONS.md | generated: 2026-09-16T01:27:58Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Demo-SETUP-INSTRUCTIONS | source: demo/setup/SETUP_INSTRUCTIONS.md | generated: 2026-09-17T01:27:32Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Demo
 
 # ThemisDB Demo Data Setup
