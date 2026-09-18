@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-rope-api-architecture | source: docs/architecture/rope_api_architecture.md | generated: 2026-09-17T01:27:32Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-rope-api-architecture | source: docs/architecture/rope_api_architecture.md | generated: 2026-09-18T01:28:07Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # RoPE REST API Architecture

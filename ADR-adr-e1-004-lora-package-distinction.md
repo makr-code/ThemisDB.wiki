@@ -1,4 +1,4 @@
-<!-- wiki-page: ADR-adr-e1-004-lora-package-distinction | source: docs/adr/adr-e1-004-lora-package-distinction.md | generated: 2026-09-17T01:27:32Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: ADR-adr-e1-004-lora-package-distinction | source: docs/adr/adr-e1-004-lora-package-distinction.md | generated: 2026-09-18T01:28:07Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture > ADRs
 
 # ADR E1-004: LoRAPackage distinction

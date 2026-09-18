@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-rag-Architecture | source: src/rag/ARCHITECTURE.md | generated: 2026-09-17T01:27:32Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-rag-Architecture | source: src/rag/ARCHITECTURE.md | generated: 2026-09-18T01:28:07Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 # RAG Module - Architecture Guide

@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-MIGRATION-GUIDE-CONCERNS | source: docs/architecture/MIGRATION_GUIDE_CONCERNS.md | generated: 2026-09-17T01:27:32Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-MIGRATION-GUIDE-CONCERNS | source: docs/architecture/MIGRATION_GUIDE_CONCERNS.md | generated: 2026-09-18T01:28:07Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # Migration Guide: Integrating Cross-Cutting Concerns

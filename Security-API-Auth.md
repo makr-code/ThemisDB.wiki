@@ -1,4 +1,4 @@
-<!-- wiki-page: Security-API-Auth | source: docs/security/api_authentication_authorization.md | generated: 2026-09-17T01:27:32Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Security-API-Auth | source: docs/security/api_authentication_authorization.md | generated: 2026-09-18T01:28:07Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Security
 
 # API Authentication and Authorization

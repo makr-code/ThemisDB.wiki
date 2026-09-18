@@ -1,4 +1,4 @@
-<!-- wiki-page: Governance-MATURITY-CLAIM-VERIFICATION-CHECKLIST | source: docs/governance/MATURITY_CLAIM_VERIFICATION_CHECKLIST.md | generated: 2026-09-17T01:27:32Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-MATURITY-CLAIM-VERIFICATION-CHECKLIST | source: docs/governance/MATURITY_CLAIM_VERIFICATION_CHECKLIST.md | generated: 2026-09-18T01:28:07Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Contributing > Governance
 
 # Maturity Claim Verification Checklist

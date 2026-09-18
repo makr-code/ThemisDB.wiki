@@ -1,4 +1,4 @@
-<!-- wiki-page: AQL-Geospatial-Guide | source: docs/aql/AQL_GEOSPATIAL_OPTIMIZATION_GUIDE.md | generated: 2026-09-17T01:27:32Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: AQL-Geospatial-Guide | source: docs/aql/AQL_GEOSPATIAL_OPTIMIZATION_GUIDE.md | generated: 2026-09-18T01:28:07Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > API & Integration > AQL
 
 # AQL Geospatial Optimization Guide

@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-legal-lora-training | source: examples/legal_lora_training/README.md | generated: 2026-09-17T01:27:32Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-legal-lora-training | source: examples/legal_lora_training/README.md | generated: 2026-09-18T01:28:07Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Examples
 
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`

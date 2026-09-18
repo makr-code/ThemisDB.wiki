@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-user-storage-encrypted-Architecture | source: src/user_storage_encrypted/ARCHITECTURE.md | generated: 2026-09-17T01:27:32Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-user-storage-encrypted-Architecture | source: src/user_storage_encrypted/ARCHITECTURE.md | generated: 2026-09-18T01:28:07Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 # Architecture - User Storage Encrypted Module

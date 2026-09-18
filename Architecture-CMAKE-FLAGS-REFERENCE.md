@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-CMAKE-FLAGS-REFERENCE | source: docs/architecture/CMAKE_FLAGS_REFERENCE.md | generated: 2026-09-17T01:27:32Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-CMAKE-FLAGS-REFERENCE | source: docs/architecture/CMAKE_FLAGS_REFERENCE.md | generated: 2026-09-18T01:28:07Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # ThemisDB CMake Flags Reference

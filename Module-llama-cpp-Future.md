@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-llama-cpp-Future | source: src/llama_cpp/FUTURE_ENHANCEMENTS.md | generated: 2026-09-17T01:27:32Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-llama-cpp-Future | source: src/llama_cpp/FUTURE_ENHANCEMENTS.md | generated: 2026-09-18T01:28:07Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 > **Hinweis:** Vage Einträge ohne messbares Ziel, Interface-Spezifikation oder Teststrategie mit `` markieren.
