@@ -1,4 +1,4 @@
-<!-- wiki-page: Tutorial-VIDEO-TUTORIALS | source: docs/tutorials/VIDEO_TUTORIALS.md | generated: 2026-09-18T01:28:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tutorial-VIDEO-TUTORIALS | source: docs/tutorials/VIDEO_TUTORIALS.md | generated: 2026-09-19T01:24:58Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Learning > Tutorials
 
 # Video Tutorials

@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-query-Roadmap | source: src/query/ROADMAP.md | generated: 2026-09-18T01:28:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-query-Roadmap | source: src/query/ROADMAP.md | generated: 2026-09-19T01:24:57Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 > **Roadmap-Hinweis:** Vage Bullets ohne Akzeptanzkriterien in Checkbox-Tasks ueberfuehren. Format: `- [ ] <Task> (Target: <Q/Jahr>)`.

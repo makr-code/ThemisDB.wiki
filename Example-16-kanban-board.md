@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-16-kanban-board | source: examples/16_kanban_board/README.md | generated: 2026-09-18T01:28:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-16-kanban-board | source: examples/16_kanban_board/README.md | generated: 2026-09-19T01:24:58Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Examples
 
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`

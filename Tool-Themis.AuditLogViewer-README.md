@@ -1,4 +1,4 @@
-<!-- wiki-page: Tool-Themis.AuditLogViewer-README | source: tools/Themis.AuditLogViewer/README.md | generated: 2026-09-18T01:28:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tool-Themis.AuditLogViewer-README | source: tools/Themis.AuditLogViewer/README.md | generated: 2026-09-19T01:24:57Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Pages
 
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`

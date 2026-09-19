@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-user-storage-encrypted-Changelog | source: src/user_storage_encrypted/CHANGELOG.md | generated: 2026-09-18T01:28:07Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-user-storage-encrypted-Changelog | source: src/user_storage_encrypted/CHANGELOG.md | generated: 2026-09-19T01:24:57Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 > WARNING: Historical changelog entries describe implementation state at the time they were recorded.
