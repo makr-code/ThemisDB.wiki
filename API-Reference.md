@@ -1,4 +1,4 @@
-<!-- wiki-page: API-Reference | source: docs/api/API_REFERENCE.md | generated: 2026-09-19T01:24:58Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: API-Reference | source: docs/api/API_REFERENCE.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > API & Integration > API Reference
 
 # ThemisDB LoRA Framework API Reference

@@ -1,4 +1,4 @@
-<!-- wiki-page: Tool-copilot-ollama-router-README | source: tools/copilot-ollama-router/README.md | generated: 2026-09-19T01:24:57Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tool-copilot-ollama-router-README | source: tools/copilot-ollama-router/README.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Pages
 
 # Copilot ↔ Ollama Router

@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-ACCESS-MODEL-IMPLEMENTATION-SUMMARY | source: docs/architecture/ACCESS_MODEL_IMPLEMENTATION_SUMMARY.md | generated: 2026-09-19T01:24:58Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-ACCESS-MODEL-IMPLEMENTATION-SUMMARY | source: docs/architecture/ACCESS_MODEL_IMPLEMENTATION_SUMMARY.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # Access Model Consolidation & Integration — Implementation Summary

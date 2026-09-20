@@ -58,7 +58,6 @@
 - [[Operations Handbook|Ops-Handbook]]
 - [[ThemisCtl Admin Guide|Ops-ThemisCtl-Admin-Guide]]
 - [[Pipeline E2E SOPs|Ops-Pipeline-E2E-SOPs]]
-- [[Deploy Overview|Deploy-Overview]]
 - [[Docker Overview|Docker-Overview]]
 - [[Docker Hub README|Docker-Hub-README]]
 - [[Helm Overview|Helm-Overview]]

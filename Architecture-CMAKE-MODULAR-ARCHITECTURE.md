@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-CMAKE-MODULAR-ARCHITECTURE | source: docs/architecture/CMAKE_MODULAR_ARCHITECTURE.md | generated: 2026-09-19T01:24:58Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-CMAKE-MODULAR-ARCHITECTURE | source: docs/architecture/CMAKE_MODULAR_ARCHITECTURE.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # ThemisDB CMake Modular Architecture

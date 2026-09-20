@@ -1,4 +1,4 @@
-<!-- wiki-page: Plugin-blob-storage-Roadmap | source: plugins/blob_storage/ROADMAP.md | generated: 2026-09-19T01:24:58Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Plugin-blob-storage-Roadmap | source: plugins/blob_storage/ROADMAP.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Plugins
 
 # Blob Storage Plugin – Roadmap

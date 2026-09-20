@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-HTTP-SHUTDOWN-HARDENING | source: docs/architecture/HTTP_SHUTDOWN_HARDENING.md | generated: 2026-09-19T01:24:58Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-HTTP-SHUTDOWN-HARDENING | source: docs/architecture/HTTP_SHUTDOWN_HARDENING.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # HTTP Graceful Shutdown Hardening

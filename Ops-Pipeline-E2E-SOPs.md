@@ -1,4 +1,4 @@
-<!-- wiki-page: Ops-Pipeline-E2E-SOPs | source: docs/operations/PIPELINE_E2E_SOPs.md | generated: 2026-09-19T01:24:58Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Ops-Pipeline-E2E-SOPs | source: docs/operations/PIPELINE_E2E_SOPs.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Operations
 
 [docs](https://github.com/makr-code/ThemisDB/blob/develop/docs/index.md) > [operations](https://github.com/makr-code/ThemisDB/blob/develop/docs/operations/README.md) > PIPELINE_E2E_SOPs  

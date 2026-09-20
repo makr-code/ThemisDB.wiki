@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-security-Future | source: src/security/FUTURE_ENHANCEMENTS.md | generated: 2026-09-19T01:24:57Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-security-Future | source: src/security/FUTURE_ENHANCEMENTS.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 > **Hinweis:** Vage Eintraege ohne messbares Ziel, Interface-Spezifikation oder Teststrategie mit `` markieren.

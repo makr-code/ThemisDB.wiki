@@ -1,4 +1,4 @@
-<!-- wiki-page: Governance-MATURITY-EVIDENCE-REGISTRY | source: docs/governance/MATURITY_EVIDENCE_REGISTRY.md | generated: 2026-09-19T01:24:58Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-MATURITY-EVIDENCE-REGISTRY | source: docs/governance/MATURITY_EVIDENCE_REGISTRY.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Contributing > Governance
 
 # ThemisDB Maturity Evidence Registry

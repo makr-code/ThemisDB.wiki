@@ -1,7 +1,7 @@
-<!-- wiki-page: Wiki-Index | source: generated:Wiki-Index | generated: 2026-09-19T01:24:58Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Wiki-Index | source: generated:Wiki-Index | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
 # ThemisDB Wiki — All Pages
 
-This page lists all **659** pages in the wiki, grouped by section.
+This page lists all **656** pages in the wiki, grouped by section.
 
 
 ## 🏠 Overview
@@ -55,7 +55,6 @@ This page lists all **659** pages in the wiki, grouped by section.
 
 ## ⚙️ Operations & Security
 
-- [[Deploy Overview|Deploy-Overview]]
 - [[Docker Hub README|Docker-Hub-README]]
 - [[Docker Overview|Docker-Overview]]
 - [[Helm Overview|Helm-Overview]]
@@ -403,8 +402,6 @@ This page lists all **659** pages in the wiki, grouped by section.
 - [[Kickstarter Video Anleitung|Demo-KICKSTARTER-VIDEO-ANLEITUNG]]
 - [[Demo Queries|Demo-Queries]]
 - [[Setup Instructions|Demo-SETUP-INSTRUCTIONS]]
-- [[Kubernetes|Deploy-kubernetes]]
-- [[Systemd|Deploy-systemd]]
 - [[LLM Module Deep Dive|DevGuide-llm-module-deep-dive]]
 - [[Ws Handler Developer Guide|DevGuide-ws-handler-developer-guide]]
 - [[Admin Ui|Docker-admin-ui]]

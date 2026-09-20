@@ -1,4 +1,4 @@
-<!-- wiki-page: Training-Doc-04-uebungsaufgaben | source: schulung/dokumente/04_uebungsaufgaben.md | generated: 2026-09-19T01:24:58Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Training-Doc-04-uebungsaufgaben | source: schulung/dokumente/04_uebungsaufgaben.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Training
 
 # Übungsaufgaben ThemisDB

@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-MODULARIZATION-GUIDE | source: docs/architecture/MODULARIZATION_GUIDE.md | generated: 2026-09-19T01:24:58Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-MODULARIZATION-GUIDE | source: docs/architecture/MODULARIZATION_GUIDE.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # ThemisDB Modularization Guide (v1.4.0)

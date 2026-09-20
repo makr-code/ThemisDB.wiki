@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-ssm-plugin-interface-design-review | source: docs/architecture/ssm-plugin-interface-design-review.md | generated: 2026-09-19T01:24:58Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-ssm-plugin-interface-design-review | source: docs/architecture/ssm-plugin-interface-design-review.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # ISSMPlugin Interface Design Review (P1-D01)

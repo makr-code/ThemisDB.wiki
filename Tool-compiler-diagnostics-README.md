@@ -1,4 +1,4 @@
-<!-- wiki-page: Tool-compiler-diagnostics-README | source: tools/compiler_diagnostics/README.md | generated: 2026-09-19T01:24:57Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tool-compiler-diagnostics-README | source: tools/compiler_diagnostics/README.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Pages
 
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`
