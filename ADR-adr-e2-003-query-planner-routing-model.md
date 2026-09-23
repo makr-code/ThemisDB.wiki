@@ -1,4 +1,4 @@
-<!-- wiki-page: ADR-adr-e2-003-query-planner-routing-model | source: docs/adr/adr-e2-003-query-planner-routing-model.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: ADR-adr-e2-003-query-planner-routing-model | source: docs/adr/adr-e2-003-query-planner-routing-model.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture > ADRs
 
 # ADR E2-003: Query Planner Routing Model

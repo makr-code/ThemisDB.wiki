@@ -1,4 +1,4 @@
-<!-- wiki-page: Ops-Handbook | source: docs/operations/OPERATIONS_HANDBOOK.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Ops-Handbook | source: docs/operations/OPERATIONS_HANDBOOK.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Operations
 
 # ThemisDB Operations Handbook
@@ -678,7 +678,7 @@ Disaster Recovery (DR) procedures ensure business continuity with defined Recove
 - Error rate > 1% of requests
 - Authentication failure rate > 10 per minute
 
-**See also:** [Monitoring Setup Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/operations/MONITORING_SETUP_GUIDE.md)
+**See also:** [Monitoring Setup Guide](https://github.com/makr-code/ThemisDB/blob/develop/MONITORING_SETUP_GUIDE.md)
 
 ---
 
@@ -720,7 +720,7 @@ ThemisDB operations comply with:
 
 **Dashboard URL:** `https://grafana.example.com/d/compliance`
 
-**See also:** [Metrics Dashboard Configuration](https://github.com/makr-code/ThemisDB/blob/develop/docs/observability/METRICS_DASHBOARD.md)
+**See also:** [Metrics Dashboard Configuration](https://github.com/makr-code/ThemisDB/blob/develop/observability/METRICS_DASHBOARD.md)
 
 ---
 
@@ -774,10 +774,10 @@ ThemisDB operations comply with:
 
 ## Related Documentation
 
-- [Operational Procedures](https://github.com/makr-code/ThemisDB/blob/develop/docs/operations/OPERATIONAL_PROCEDURES.md)
-- [Monitoring Setup Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/operations/MONITORING_SETUP_GUIDE.md)
-- [Troubleshooting Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/operations/TROUBLESHOOTING_GUIDE.md)
-- [Security Deployment Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/security/SECURITY_DEPLOYMENT_GUIDE.md)
+- [Operational Procedures](https://github.com/makr-code/ThemisDB/blob/develop/OPERATIONAL_PROCEDURES.md)
+- [Monitoring Setup Guide](https://github.com/makr-code/ThemisDB/blob/develop/MONITORING_SETUP_GUIDE.md)
+- [Troubleshooting Guide](https://github.com/makr-code/ThemisDB/blob/develop/TROUBLESHOOTING_GUIDE.md)
+- [Security Deployment Guide](https://github.com/makr-code/ThemisDB/blob/develop/security/SECURITY_DEPLOYMENT_GUIDE.md)
 - [Audit Findings Report](https://github.com/makr-code/ThemisDB/blob/develop/audit-reports/v1.4.1/FINDINGS_AND_RISKS.md)
 
 ---

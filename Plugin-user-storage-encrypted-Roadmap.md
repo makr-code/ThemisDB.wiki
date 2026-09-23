@@ -1,4 +1,4 @@
-<!-- wiki-page: Plugin-user-storage-encrypted-Roadmap | source: plugins/user_storage_encrypted/ROADMAP.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Plugin-user-storage-encrypted-Roadmap | source: plugins/user_storage_encrypted/ROADMAP.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Plugins
 
 # User Storage Encrypted Plugin – Roadmap

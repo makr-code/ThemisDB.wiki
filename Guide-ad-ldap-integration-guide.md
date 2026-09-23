@@ -1,4 +1,4 @@
-<!-- wiki-page: Guide-ad-ldap-integration-guide | source: docs/guides/ad_ldap_integration_guide.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Guide-ad-ldap-integration-guide | source: docs/guides/ad_ldap_integration_guide.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Learning > Guides
 
 # Active Directory/LDAP Integration with Apache Ranger
@@ -796,7 +796,7 @@ echo "AD sync completed at $(date)" >> /var/log/themisdb/ad_sync.log
 
 ## References
 
-- [ThemisDB RBAC Authorization Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/guides/guides_rbac_authorization.md)
+- [ThemisDB RBAC Authorization Guide](https://github.com/makr-code/ThemisDB/blob/develop/guides_rbac_authorization.md)
 - [API Authentication and Authorization](https://github.com/makr-code/ThemisDB/blob/develop/docs/security/api_authentication_authorization.md)
 - [Apache Ranger Documentation](https://ranger.apache.org/quick_start_guide.html)
 - [Keycloak Documentation](https://www.keycloak.org/documentation)

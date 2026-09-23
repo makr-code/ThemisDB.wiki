@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-image-analysis-Architecture | source: src/image_analysis/ARCHITECTURE.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-image-analysis-Architecture | source: src/image_analysis/ARCHITECTURE.md | source_class: primary | source_weight: 100 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 # Image Analysis Module — Architecture
@@ -220,7 +220,7 @@ Image queries can use analysis results:
 ## See Also
 
 - [[`ROADMAP.md`|Module-image-analysis-Roadmap]] — Implementation phases and deliverables
-- [`FUTURE_ENHANCEMENTS.md`](https://github.com/makr-code/ThemisDB/blob/develop/src/image_analysis/FUTURE_ENHANCEMENTS.md) — Planned features
+- [[`FUTURE_ENHANCEMENTS.md`|Module-image-analysis-Future]] — Planned features
 - [`../../include/image_analysis/image_processor.h`](../../include/image_analysis/image_processor.h) — Public API
 
 ---

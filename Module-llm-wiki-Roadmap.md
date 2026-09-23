@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-llm-wiki-Roadmap | source: src/llm_wiki/ROADMAP.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-llm-wiki-Roadmap | source: src/llm_wiki/ROADMAP.md | source_class: primary | source_weight: 100 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 # LLM Wiki Plugin Module Roadmap
@@ -385,7 +385,7 @@ See [`../../ROADMAP.md`](https://github.com/makr-code/ThemisDB/blob/develop/ROAD
 ### Wave B Scope for `llm_wiki`
 - [x] Llm Wiki: Phase B integration test suite delivered (LWP-INT-01..05, 16 tests, 2026-08-19); **RocksDB backend implemented (LW1/LW2 gap closure, 2026-08-26)** — `RocksDbWikiStore` wired into plugin via `#ifdef THEMIS_USE_ROCKSDB`; persistence tests LW-01..LW-07 delivered (`tests/llm/test_wave_next_llm_wiki_rocksdb.cpp`)
 - **STUB NOTE (AI Delivery Contract):** Phase B integration tests use an in-memory mock (hash-based score proxy); no network required. **RocksDB backend now implemented** via `RocksDbWikiStore` (Wave-Next LW1, 2026-08-26); activated when `THEMIS_USE_ROCKSDB` is defined and `rocksdb_dir` config is set. In-memory fallback is explicit test/degraded mode only (`fail_open=true`); production path fails closed when RocksDB is configured but unavailable.
-- **Closure Evidence:** See [`WAVE_B_CLOSURE_EVIDENCE_BUNDLE.md`](https://github.com/makr-code/ThemisDB/blob/develop/src/llm_wiki/WAVE_B_CLOSURE_EVIDENCE_BUNDLE.md) for full Wave B partial-closure evidence, regression audits, and hardware-gated pending items.
+- **Closure Evidence:** See [`WAVE_B_CLOSURE_EVIDENCE_BUNDLE.md`](https://github.com/makr-code/ThemisDB/blob/develop/WAVE_B_CLOSURE_EVIDENCE_BUNDLE.md) for full Wave B partial-closure evidence, regression audits, and hardware-gated pending items.
 
 ### Wave B Entry Gate (prerequisite from Wave A)
 - [ ] Wave A gate is closed: chaos evidence, fail-closed verification, `release_critical` CI green, and baselines refreshed (Target: Q4 2026)

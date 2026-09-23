@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-22-aql-diagram-tool | source: examples/22_aql_diagram_tool/README.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-22-aql-diagram-tool | source: examples/22_aql_diagram_tool/README.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Examples
 
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`
@@ -265,7 +265,7 @@ dotnet run erd new_schema.json new_erd.md
 
 - [HOW_TO.md](https://github.com/makr-code/ThemisDB/blob/develop/examples/22_aql_diagram_tool/HOW_TO.md) - Schritt-für-Schritt-Anleitungen
 - [ARCHITECTURE.md](https://github.com/makr-code/ThemisDB/blob/develop/examples/22_aql_diagram_tool/ARCHITECTURE.md) - Technische Architektur
-- [AQL Syntax](../../../aql/README.md) - AQL-Dokumentation
+- [AQL Syntax](https://github.com/makr-code/ThemisDB/blob/develop/aql/README.md) - AQL-Dokumentation
 
 ## 🔗 Verwandte Beispiele
 

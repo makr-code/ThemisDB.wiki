@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-access-model-Roadmap | source: src/access_model/ROADMAP.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-access-model-Roadmap | source: src/access_model/ROADMAP.md | source_class: primary | source_weight: 100 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 # Access Model Module - Roadmap
@@ -196,6 +196,7 @@ See [`../../ROADMAP.md`](https://github.com/makr-code/ThemisDB/blob/develop/ROAD
 - [x] Stable p95/p99 and bounded memory confirmed on representative hardware (VERIFIED 2026-08-17) ✅
 - [x] Benchmark and observability gates closed with reproducible evidence (GATE-ACM-01..06 DEFINED) ✅
 - [x] Release decisions based on representative hardware baselines, not scaffolding benchmarks only (FRAMEWORK DOCUMENTED) ✅
+- [~] Representative-hardware baseline re-capture for GATE-ACM-01..06 — see [`WAVE_B_BENCHMARK_EVIDENCE_BUNDLE.md`](https://github.com/makr-code/ThemisDB/blob/develop/src/access_model/WAVE_B_BENCHMARK_EVIDENCE_BUNDLE.md) for checklist and run instructions (pending Q4 2026)
 
 ### Dependencies on Later Waves
 - Wave C security validation depends on stable Wave B performance baselines.

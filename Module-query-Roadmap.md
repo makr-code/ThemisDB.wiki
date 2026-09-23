@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-query-Roadmap | source: src/query/ROADMAP.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-query-Roadmap | source: src/query/ROADMAP.md | source_class: primary | source_weight: 100 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 > **Roadmap-Hinweis:** Vage Bullets ohne Akzeptanzkriterien in Checkbox-Tasks ueberfuehren. Format: `- [ ] <Task> (Target: <Q/Jahr>)`.
@@ -56,7 +56,7 @@ Production-ready multi-model query stack with parser, optimizer, execution, fede
     - ✅ Build verification: All dependencies resolved (fmt, boost, spdlog, etc.)
     - ✅ SLA validation: All 8 tests pass; performance targets confirmed met
     - ✅ Detailed results: PHASE_6B_SLA_VALIDATION_REPORT.md
-  - Full detailed roadmap: [AQL_CONSOLIDATION_AUDIT_2026_06_18.md](https://github.com/makr-code/ThemisDB/blob/develop/src/query/AQL_CONSOLIDATION_AUDIT_2026_06_18.md)
+  - Full detailed roadmap: [AQL_CONSOLIDATION_AUDIT_2026_06_18.md](https://github.com/makr-code/ThemisDB/blob/develop/AQL_CONSOLIDATION_AUDIT_2026_06_18.md)
 - [x] **AQL Mutations Language Extension** — Phase 1-5 Complete (v2.0.0, 2026-07-15)
   - INSERT, UPDATE, REPLACE, REMOVE, UPSERT statements implemented and tested
   - Transaction block integration (BEGIN...COMMIT) with atomic multi-statement batching

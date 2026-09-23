@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-lora-sync | source: examples/lora_sync/README.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-lora-sync | source: examples/lora_sync/README.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Examples
 
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`
@@ -183,9 +183,9 @@ If built with Prometheus support, metrics are automatically exported:
 
 ## See Also
 
-- [Cross-Shard Sync Documentation](/docs/LORA_CROSS_SHARD_SYNC.md)
-- [RAID Implementation Report](/docs/RAID_LORA_IMPLEMENTATION_REPORT.md)
-- [LoRA Storage Testing Guide](/docs/LORA_STORAGE_TESTING_GUIDE.md)
+- [Cross-Shard Sync Documentation](https://github.com/makr-code/ThemisDB/blob/develop/docs/LORA_CROSS_SHARD_SYNC.md)
+- [RAID Implementation Report](https://github.com/makr-code/ThemisDB/blob/develop/docs/RAID_LORA_IMPLEMENTATION_REPORT.md)
+- [LoRA Storage Testing Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/LORA_STORAGE_TESTING_GUIDE.md)
 
 
 ---

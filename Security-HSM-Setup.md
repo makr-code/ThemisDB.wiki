@@ -1,4 +1,4 @@
-<!-- wiki-page: Security-HSM-Setup | source: docs/security/HSM_PRODUCTION_SETUP.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Security-HSM-Setup | source: docs/security/HSM_PRODUCTION_SETUP.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Security
 
 # HSM Production Setup Guide
@@ -691,8 +691,8 @@ For formal compliance certification:
 
 ### Documentation
 
-- [Security Best Practices](https://github.com/makr-code/ThemisDB/blob/develop/docs/security/SECURITY_BEST_PRACTICES.md)
-- [Compliance Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/security/COMPLIANCE_GUIDE.md)
+- [Security Best Practices](https://github.com/makr-code/ThemisDB/blob/develop/SECURITY_BEST_PRACTICES.md)
+- [Compliance Guide](https://github.com/makr-code/ThemisDB/blob/develop/COMPLIANCE_GUIDE.md)
 - [Audit Reports](../audit-reports/v1.4.1/)
 
 ### Vendor Documentation

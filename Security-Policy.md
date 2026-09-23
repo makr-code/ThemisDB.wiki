@@ -1,4 +1,4 @@
-<!-- wiki-page: Security-Policy | source: docs/security/INFORMATION_SECURITY_POLICY.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Security-Policy | source: docs/security/INFORMATION_SECURITY_POLICY.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Security
 
 # Information Security Policy
@@ -47,7 +47,7 @@ Multiple layers of security controls:
 
 - Security requirements defined early in development lifecycle
 - Threat modeling for new features
-- Secure coding standards enforced (see [CODING_STANDARDS.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/CODING_STANDARDS.md))
+- Secure coding standards enforced (see [CODING_STANDARDS.md](https://github.com/makr-code/ThemisDB/blob/develop/CODING_STANDARDS.md))
 - Security testing integrated into CI/CD pipeline
 
 ### 4. Continuous Monitoring
@@ -426,7 +426,7 @@ See [ENCRYPTION_KEY_MANAGEMENT_POLICY.md](https://github.com/makr-code/ThemisDB/
 - [encryption_strategy.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/security/encryption_strategy.md) - Encryption standards and procedures
 - [ENCRYPTION_KEY_MANAGEMENT_POLICY.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/security/ENCRYPTION_KEY_MANAGEMENT_POLICY.md) - Key management
 - [SECURITY.md](https://github.com/makr-code/ThemisDB/blob/develop/SECURITY.md) - Public security disclosure policy
-- [CODING_STANDARDS.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/CODING_STANDARDS.md) - Secure coding standards
+- [CODING_STANDARDS.md](https://github.com/makr-code/ThemisDB/blob/develop/CODING_STANDARDS.md) - Secure coding standards
 - [CONTRIBUTING.md](https://github.com/makr-code/ThemisDB/blob/develop/CONTRIBUTING.md) - Security in contributions
 
 ---

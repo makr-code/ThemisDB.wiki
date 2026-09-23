@@ -1,4 +1,4 @@
-<!-- wiki-page: Tutorial-SCHEMA-DESIGN | source: docs/tutorials/SCHEMA_DESIGN.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tutorial-SCHEMA-DESIGN | source: docs/tutorials/SCHEMA_DESIGN.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Learning > Tutorials
 
 # Schema Design Tutorial
@@ -812,7 +812,7 @@ Before going to production:
 ## Next Steps
 
 1. **[[Best Practices Guide|Tutorial-BEST-PRACTICES]]** - Production patterns
-2. **[Performance Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/performance/PERFORMANCE_GUIDE.md)** - Optimization techniques
+2. **[Performance Guide](https://github.com/makr-code/ThemisDB/blob/develop/performance/PERFORMANCE_GUIDE.md)** - Optimization techniques
 3. **Try Examples:** Build a [CRM](../../examples/17_crm/) or [E-Commerce](../../examples/14_ecommerce_catalog/)
 
 ---

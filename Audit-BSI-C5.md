@@ -1,6 +1,12 @@
-<!-- wiki-page: Audit-BSI-C5 | source: audit/BSI_C5_2026_THEMISDB_AUDIT.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Audit-BSI-C5 | source: audit/BSI_C5_2026_THEMISDB_AUDIT.md | source_class: metadata | source_weight: 20 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Pages
 
+---
+Author: ThemisDB Maintainers
+Created: 2026-08-31
+Last Updated: 2026-09-21
+Status: active
+---
 # ThemisDB Audit Update — BSI C5 (Stand 2026)
 
 **Datum:** 2026-04-21  

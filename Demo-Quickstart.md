@@ -1,4 +1,4 @@
-<!-- wiki-page: Demo-Quickstart | source: demo/QUICKSTART.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Demo-Quickstart | source: demo/QUICKSTART.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Demo
 
 # ThemisDB Kickstarter Demo - Quick Start
@@ -165,8 +165,8 @@ $THEMISCTL = ".\build-msvc-windows-release\bin\themisctl.exe"
 
 ## 📚 Weitere Ressourcen
 
-- **themisctl Manual**: [docs/themisctl.md](../../docs/en/tools/themisctl.md)
-- **RAG Features**: [docs/rag.md](../../docs/en/features/rag.md)
+- **themisctl Manual**: [docs/themisctl.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/en/tools/themisctl.md)
+- **RAG Features**: [docs/rag.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/en/features/rag.md)
 
 ---
 

@@ -1,4 +1,4 @@
-<!-- wiki-page: Guide-BUILD-REPRODUCIBILITY-CI-INTEGRATION | source: docs/guides/BUILD_REPRODUCIBILITY_CI_INTEGRATION.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Guide-BUILD-REPRODUCIBILITY-CI-INTEGRATION | source: docs/guides/BUILD_REPRODUCIBILITY_CI_INTEGRATION.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Learning > Guides
 
 # Build Reproducibility CI/CD Integration Guide
@@ -450,7 +450,7 @@ diff <(jq -S . manifest-a.json) <(jq -S . manifest-b.json)
 
 ## References
 
-- [Build Reproducibility Architecture](https://github.com/makr-code/ThemisDB/blob/develop/docs/build/BUILD_REPRODUCIBILITY.md)
+- [Build Reproducibility Architecture](https://github.com/makr-code/ThemisDB/blob/develop/build/BUILD_REPRODUCIBILITY.md)
 - [ThemisDB Build System Guide](../build-guide/)
 - [Reproducible Builds Organization](https://reproducible-builds.org/)
 - [CMake Build Metadata Capture](../cmake/)

@@ -1,4 +1,4 @@
-<!-- wiki-page: Ops-DR-DR-CHECKLISTS | source: docs/operations/disaster-recovery/DR_CHECKLISTS.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Ops-DR-DR-CHECKLISTS | source: docs/operations/disaster-recovery/DR_CHECKLISTS.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Operations
 
 # Disaster Recovery Checklists
@@ -370,7 +370,7 @@
 
 - [DR Testing Automation](https://github.com/makr-code/ThemisDB/blob/develop/docs/operations/disaster-recovery/DR_TESTING.md)
 - [Operations Handbook](https://github.com/makr-code/ThemisDB/blob/develop/docs/operations/OPERATIONS_HANDBOOK.md)
-- [Operational Procedures](https://github.com/makr-code/ThemisDB/blob/develop/docs/operations/OPERATIONAL_PROCEDURES.md)
+- [Operational Procedures](https://github.com/makr-code/ThemisDB/blob/develop/OPERATIONAL_PROCEDURES.md)
 - [Incident Response Playbook](https://github.com/makr-code/ThemisDB/blob/develop/docs/operations/incident-response/INCIDENT_RESPONSE_PLAYBOOK.md)
 
 ---

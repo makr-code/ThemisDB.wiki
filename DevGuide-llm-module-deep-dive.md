@@ -1,4 +1,4 @@
-<!-- wiki-page: DevGuide-llm-module-deep-dive | source: DeveloperGuide/llm-module-deep-dive.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: DevGuide-llm-module-deep-dive | source: DeveloperGuide/llm-module-deep-dive.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Developer Resources
 
 # LLM Module — Developer Guide & Contribution Standards

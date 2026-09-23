@@ -1,4 +1,4 @@
-<!-- wiki-page: Security-Access-Control | source: docs/security/access_control_framework.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Security-Access-Control | source: docs/security/access_control_framework.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Security
 
 # Access Control Framework
@@ -449,10 +449,10 @@ grpc::Status CheckAuthorization(
 ## See Also
 
 - [Zero-Trust Policy Enforcer](https://github.com/makr-code/ThemisDB/blob/develop/docs/security/zero_trust_policy_enforcer.md)
-- [RBAC Documentation](https://github.com/makr-code/ThemisDB/blob/develop/docs/security/rbac.md)
-- [Authentication Middleware](https://github.com/makr-code/ThemisDB/blob/develop/docs/security/auth_middleware.md)
+- [RBAC Documentation](https://github.com/makr-code/ThemisDB/blob/develop/rbac.md)
+- [Authentication Middleware](https://github.com/makr-code/ThemisDB/blob/develop/auth_middleware.md)
 - [Security Overview](https://github.com/makr-code/ThemisDB/blob/develop/SECURITY.md)
-- [Audit Logging](https://github.com/makr-code/ThemisDB/blob/develop/docs/features/features_audit_logging.md)
+- [Audit Logging](https://github.com/makr-code/ThemisDB/blob/develop/features/features_audit_logging.md)
 
 
 ---

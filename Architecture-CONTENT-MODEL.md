@@ -1,7 +1,7 @@
-<!-- wiki-page: Architecture-CONTENT-MODEL | source: docs/architecture/CONTENT_MODEL.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-CONTENT-MODEL | source: docs/architecture/CONTENT_MODEL.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
-[docs](https://github.com/makr-code/ThemisDB/blob/develop/docs/architecture/index.md) > [[CONTENT_MODEL|Architecture-CONTENT-MODEL]]
+[docs](https://github.com/makr-code/ThemisDB/blob/develop/index.md) > [[CONTENT_MODEL|Architecture-CONTENT-MODEL]]
 **Datum:** 2026-03-11
 **Status:** stable
 **Primary (Quelle der Wahrheit):**
@@ -96,7 +96,7 @@ python3 tools/primary_docs_indexer.py --repo-root . --output docs/_generated/pri
 **Pflicht-Header** (jede Datei in `docs/de/` und `docs/en/`):
 
 ```markdown
-[docs](https://github.com/makr-code/ThemisDB/blob/develop/index.md) > [de](https://github.com/makr-code/ThemisDB/blob/develop/docs/index.md) > [<modul>](https://github.com/makr-code/ThemisDB/blob/develop/docs/architecture/index.md) > [<doc_kind>](https://github.com/makr-code/ThemisDB/blob/develop/docs/architecture/<doc_kind>.md)
+[docs](https://github.com/makr-code/ThemisDB/blob/develop/index.md) > [de](https://github.com/makr-code/ThemisDB/blob/develop/index.md) > [<modul>](https://github.com/makr-code/ThemisDB/blob/develop/index.md) > [<doc_kind>](https://github.com/makr-code/ThemisDB/blob/develop/<doc_kind>.md)
 **Datum:** YYYY-MM-DD
 **Status:** draft | review | stable | deprecated | archived
 **Primary (Quelle der Wahrheit):**
@@ -197,7 +197,7 @@ Ergebnis: `docs/_generated/primary_index.json` enthält den neuen Eintrag.
 Datei: `docs/de/<modul>/architecture.md`
 
 ```markdown
-[docs](https://github.com/makr-code/ThemisDB/blob/develop/index.md) > [de](https://github.com/makr-code/ThemisDB/blob/develop/docs/index.md) > [<modul>](https://github.com/makr-code/ThemisDB/blob/develop/docs/architecture/index.md) > [architecture](https://github.com/makr-code/ThemisDB/blob/develop/docs/architecture/architecture.md)
+[docs](https://github.com/makr-code/ThemisDB/blob/develop/index.md) > [de](https://github.com/makr-code/ThemisDB/blob/develop/index.md) > [<modul>](https://github.com/makr-code/ThemisDB/blob/develop/index.md) > [architecture](https://github.com/makr-code/ThemisDB/blob/develop/architecture.md)
 **Datum:** 2026-03-11
 **Status:** draft
 **Primary (Quelle der Wahrheit):**
@@ -371,8 +371,8 @@ Eine Vorlage ist in `docs/_standards/DOC_TEMPLATE.md` zu finden.
 ## Links
 
 - [Sprachstruktur](https://github.com/makr-code/ThemisDB/blob/develop/docs/ARCHIVED/implementation-summaries/LANGUAGE_STRUCTURE.md)
-- [Wiki- und Archiv-Strategie (Phase 5)](https://github.com/makr-code/ThemisDB/blob/develop/docs/architecture/archive/2026-04/WIKI_ARCHIVE_STRATEGY.md)
-- [DOC_TEMPLATE](https://github.com/makr-code/ThemisDB/blob/develop/docs/architecture/`./_standards/DOC_TEMPLATE.md`)
+- [Wiki- und Archiv-Strategie (Phase 5)](https://github.com/makr-code/ThemisDB/blob/develop/archive/2026-04/WIKI_ARCHIVE_STRATEGY.md)
+- [DOC_TEMPLATE](https://github.com/makr-code/ThemisDB/blob/develop/`./_standards/DOC_TEMPLATE.md`)
 - [doc_header.schema.yml](./_standards/doc_header.schema.yml)
 - [Primary Index](./_generated/primary_index.json)
 - [MkDocs Konfiguration](../mkdocs.yml)

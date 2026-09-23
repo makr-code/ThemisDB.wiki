@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-DATA-FLOW-PATHS | source: docs/architecture/DATA_FLOW_PATHS.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-DATA-FLOW-PATHS | source: docs/architecture/DATA_FLOW_PATHS.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # Critical Data Flow Paths

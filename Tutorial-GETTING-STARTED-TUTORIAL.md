@@ -1,4 +1,4 @@
-<!-- wiki-page: Tutorial-GETTING-STARTED-TUTORIAL | source: docs/tutorials/GETTING_STARTED_TUTORIAL.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tutorial-GETTING-STARTED-TUTORIAL | source: docs/tutorials/GETTING_STARTED_TUTORIAL.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Learning > Tutorials
 
 # Getting Started with ThemisDB
@@ -685,9 +685,9 @@ Congratulations! You now know:
 3. **[[Best Practices|Tutorial-BEST-PRACTICES]]** - Production patterns
 
 ### Advanced Path
-1. **[Vector Search Tutorial](https://github.com/makr-code/ThemisDB/blob/develop/docs/features/VECTOR_SEARCH.md)** - Semantic search
-2. **[Graph Queries](https://github.com/makr-code/ThemisDB/blob/develop/docs/features/GRAPH_QUERIES.md)** - Relationship queries
-3. **[Distributed Setup](https://github.com/makr-code/ThemisDB/blob/develop/docs/deployment/DISTRIBUTED_SETUP.md)** - Scale horizontally
+1. **[Vector Search Tutorial](https://github.com/makr-code/ThemisDB/blob/develop/features/VECTOR_SEARCH.md)** - Semantic search
+2. **[Graph Queries](https://github.com/makr-code/ThemisDB/blob/develop/features/GRAPH_QUERIES.md)** - Relationship queries
+3. **[Distributed Setup](https://github.com/makr-code/ThemisDB/blob/develop/deployment/DISTRIBUTED_SETUP.md)** - Scale horizontally
 
 ---
 

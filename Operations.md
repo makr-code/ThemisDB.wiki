@@ -1,4 +1,4 @@
-<!-- wiki-page: Operations | source: docs/OPERATIONS.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Operations | source: docs/OPERATIONS.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Pages
 
 # Operations Guide
@@ -404,7 +404,7 @@ themisdb-cli support-bundle --output /tmp/support-bundle.tar.gz
 - [Architecture Overview](https://github.com/makr-code/ThemisDB/blob/develop/docs/de/architecture/README.md)
 - [API Reference](https://github.com/makr-code/ThemisDB/blob/develop/docs/de/apis/HTTP_API_REFERENCE.md)
 - [AQL Language Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/de/aql/README.md)
-- [Client SDKs](https://github.com/makr-code/ThemisDB/blob/develop/docs/clients/README.md)
+- [Client SDKs](https://github.com/makr-code/ThemisDB/blob/develop/clients/README.md)
 
 ### External Resources
 - [NVIDIA GPU Documentation](https://docs.nvidia.com/)

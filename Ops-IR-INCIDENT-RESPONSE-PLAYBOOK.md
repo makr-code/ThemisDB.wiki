@@ -1,4 +1,4 @@
-<!-- wiki-page: Ops-IR-INCIDENT-RESPONSE-PLAYBOOK | source: docs/operations/incident-response/INCIDENT_RESPONSE_PLAYBOOK.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Ops-IR-INCIDENT-RESPONSE-PLAYBOOK | source: docs/operations/incident-response/INCIDENT_RESPONSE_PLAYBOOK.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Operations
 
 # Incident Response Playbook
@@ -295,7 +295,7 @@ legal_compliance:
    - Implement enhanced monitoring
    - Notify affected parties (if required)
 
-**See also:** [Data Breach Response](https://github.com/makr-code/ThemisDB/blob/develop/docs/operations/incident-response/INCIDENT_RESPONSE_DATA_BREACH.md)
+**See also:** [Data Breach Response](https://github.com/makr-code/ThemisDB/blob/develop/INCIDENT_RESPONSE_DATA_BREACH.md)
 
 ### Scenario 2: Ransomware Attack
 
@@ -323,7 +323,7 @@ legal_compliance:
    - Deploy enhanced endpoint protection
    - Update security awareness training
 
-**See also:** [Ransomware Response](https://github.com/makr-code/ThemisDB/blob/develop/docs/operations/incident-response/INCIDENT_RESPONSE_RANSOMWARE.md)
+**See also:** [Ransomware Response](https://github.com/makr-code/ThemisDB/blob/develop/INCIDENT_RESPONSE_RANSOMWARE.md)
 
 ### Scenario 3: DDoS Attack
 
@@ -648,10 +648,10 @@ ETA: [Estimated resolution time]
 ## Related Documentation
 
 - [Incident Response Testing](https://github.com/makr-code/ThemisDB/blob/develop/docs/operations/incident-response/INCIDENT_RESPONSE_TESTING.md)
-- [Data Breach Response](https://github.com/makr-code/ThemisDB/blob/develop/docs/operations/incident-response/INCIDENT_RESPONSE_DATA_BREACH.md)
-- [Ransomware Response](https://github.com/makr-code/ThemisDB/blob/develop/docs/operations/incident-response/INCIDENT_RESPONSE_RANSOMWARE.md)
+- [Data Breach Response](https://github.com/makr-code/ThemisDB/blob/develop/INCIDENT_RESPONSE_DATA_BREACH.md)
+- [Ransomware Response](https://github.com/makr-code/ThemisDB/blob/develop/INCIDENT_RESPONSE_RANSOMWARE.md)
 - [Operations Handbook](https://github.com/makr-code/ThemisDB/blob/develop/docs/operations/OPERATIONS_HANDBOOK.md)
-- [Security Deployment Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/security/SECURITY_DEPLOYMENT_GUIDE.md)
+- [Security Deployment Guide](https://github.com/makr-code/ThemisDB/blob/develop/security/SECURITY_DEPLOYMENT_GUIDE.md)
 - [Audit Findings Report](https://github.com/makr-code/ThemisDB/blob/develop/audit-reports/v1.4.1/FINDINGS_AND_RISKS.md)
 
 ---

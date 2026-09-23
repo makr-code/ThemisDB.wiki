@@ -1,4 +1,4 @@
-<!-- wiki-page: Ops-Runbook | source: docs/operations/OPERATIONS_RUNBOOK.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Ops-Runbook | source: docs/operations/OPERATIONS_RUNBOOK.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Operations
 
 # ThemisDB Operations Runbook
@@ -689,10 +689,10 @@ done
 ## Related Documentation
 
 - [themisctl Admin Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/operations/THEMISCTL_ADMIN_GUIDE.md)
-- [Configuration Reference](https://github.com/makr-code/ThemisDB/blob/develop/docs/config/CONFIG_REFERENCE.md)
-- [Deployment Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/deployment/DEPLOYMENT.md)
-- [Security Best Practices](https://github.com/makr-code/ThemisDB/blob/develop/docs/security/SECURITY_BEST_PRACTICES.md)
-- [Performance Tuning](https://github.com/makr-code/ThemisDB/blob/develop/docs/performance/PERFORMANCE_TUNING.md)
+- [Configuration Reference](https://github.com/makr-code/ThemisDB/blob/develop/config/CONFIG_REFERENCE.md)
+- [Deployment Guide](https://github.com/makr-code/ThemisDB/blob/develop/deployment/DEPLOYMENT.md)
+- [Security Best Practices](https://github.com/makr-code/ThemisDB/blob/develop/security/SECURITY_BEST_PRACTICES.md)
+- [Performance Tuning](https://github.com/makr-code/ThemisDB/blob/develop/performance/PERFORMANCE_TUNING.md)
 
 ---
 

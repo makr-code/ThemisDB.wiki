@@ -1,4 +1,4 @@
-<!-- wiki-page: Guide-idp-claims-ranger-mapping | source: docs/guides/idp_claims_ranger_mapping.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Guide-idp-claims-ranger-mapping | source: docs/guides/idp_claims_ranger_mapping.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Learning > Guides
 
 # IdP Claims to Ranger Policy Mapping Guide
@@ -713,7 +713,7 @@ curl -H "Authorization: Bearer $TOKEN" \
 ## References
 
 - [[AD/LDAP Integration Guide|Guide-ad-ldap-integration-guide]]
-- [RBAC Authorization Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/guides/guides_rbac_authorization.md)
+- [RBAC Authorization Guide](https://github.com/makr-code/ThemisDB/blob/develop/guides_rbac_authorization.md)
 - [API Authentication Documentation](https://github.com/makr-code/ThemisDB/blob/develop/docs/security/api_authentication_authorization.md)
 - [Ranger Documentation](https://ranger.apache.org/)
 - [JWT Standard (RFC 7519)](https://tools.ietf.org/html/rfc7519)

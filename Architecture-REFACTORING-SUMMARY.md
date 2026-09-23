@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-REFACTORING-SUMMARY | source: docs/architecture/REFACTORING_SUMMARY.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-REFACTORING-SUMMARY | source: docs/architecture/REFACTORING_SUMMARY.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # ThemisDB v1.4.0 CMake Refactoring Summary
@@ -180,7 +180,7 @@ endif()
 | [[CMAKE_MODULAR_ARCHITECTURE.md|Architecture-CMAKE-MODULAR-ARCHITECTURE]] | Architecture overview + migration | ✅ COMPREHENSIVE |
 | [[FEATURE_FLAGS_REFERENCE.md|Architecture-FEATURE-FLAGS-REFERENCE]] | ALL 40+ flags documented | ✅ COMPREHENSIVE |
 | [[MIGRATION_GUIDE_v13_v14.md|Architecture-MIGRATION-GUIDE-v13-v14]] | v1.3→v1.4 migration guide | ✅ COMPLETE |
-| [BUILD_WINDOWS_NEW.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/build-guide/BUILD_WINDOWS_NEW.md) | Updated Windows guide | ✅ |
+| [BUILD_WINDOWS_NEW.md](https://github.com/makr-code/ThemisDB/blob/develop/build-guide/BUILD_WINDOWS_NEW.md) | Updated Windows guide | ✅ |
 | [QUICK_START.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/build-guide/QUICK_START.md) | 5-minute quick start | ✅ |
 | [INDEX.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/build-guide/INDEX.md) | Documentation index | ✅ |
 

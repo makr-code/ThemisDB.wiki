@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-10-drone-image-analysis | source: examples/10_drone_image_analysis/README.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-10-drone-image-analysis | source: examples/10_drone_image_analysis/README.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Examples
 
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`
@@ -118,7 +118,7 @@ python main.py
 ### Benutzer-Dokumentation
 - [README.md](https://github.com/makr-code/ThemisDB/blob/develop/examples/10_drone_image_analysis/README.md) - Übersicht und Features
 - [HOW_TO.md](https://github.com/makr-code/ThemisDB/blob/develop/examples/10_drone_image_analysis/HOW_TO.md) - Schritt-für-Schritt-Anleitung
-- [TUTORIAL.md](https://github.com/makr-code/ThemisDB/blob/develop/examples/10_drone_image_analysis/TUTORIAL.md) - Komplettes Tutorial
+- [TUTORIAL.md](https://github.com/makr-code/ThemisDB/blob/develop/TUTORIAL.md) - Komplettes Tutorial
 
 ### Technische Dokumentation
 - [ARCHITECTURE.md](https://github.com/makr-code/ThemisDB/blob/develop/examples/10_drone_image_analysis/ARCHITECTURE.md) - System-Design und Architektur

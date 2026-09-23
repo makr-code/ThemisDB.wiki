@@ -1,4 +1,4 @@
-<!-- wiki-page: Governance-WAVE-C-ML-EXIT-GATE-SIGN-OFF | source: docs/governance/WAVE_C_ML_EXIT_GATE_SIGN_OFF.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-WAVE-C-ML-EXIT-GATE-SIGN-OFF | source: docs/governance/WAVE_C_ML_EXIT_GATE_SIGN_OFF.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Contributing > Governance
 
 # Wave C ML Strategic Planning — Exit Gate Sign-Off

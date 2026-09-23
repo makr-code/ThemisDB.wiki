@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-llm-streaming-Architecture | source: src/llm_streaming/ARCHITECTURE.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-llm-streaming-Architecture | source: src/llm_streaming/ARCHITECTURE.md | source_class: primary | source_weight: 100 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 # LLM Streaming Module — Architecture
@@ -254,7 +254,7 @@ Streaming receives tokens from LLM inference as they are produced:
 ## See Also
 
 - [[`ROADMAP.md`|Module-llm-streaming-Roadmap]] — Implementation phases and deliverables
-- [`FUTURE_ENHANCEMENTS.md`](https://github.com/makr-code/ThemisDB/blob/develop/src/llm_streaming/FUTURE_ENHANCEMENTS.md) — Planned features
+- [`FUTURE_ENHANCEMENTS.md`](https://github.com/makr-code/ThemisDB/blob/develop/FUTURE_ENHANCEMENTS.md) — Planned features
 - [`../../include/llm_streaming/streaming_server.h`](../../include/llm_streaming/streaming_server.h) — Public API
 
 ## Implementation Status

@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-FEATURE-FLAGS-REFERENCE | source: docs/architecture/FEATURE_FLAGS_REFERENCE.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-FEATURE-FLAGS-REFERENCE | source: docs/architecture/FEATURE_FLAGS_REFERENCE.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # ThemisDB Feature Flags Reference
@@ -733,7 +733,7 @@ Or via command line:
 - [[CMake Modular Architecture|Architecture-CMAKE-MODULAR-ARCHITECTURE]]
 - [Windows Build Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/build-guide/BUILD_WINDOWS.md)
 - [Linux Build Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/build-guide/BUILD_LINUX.md)
-- [Feature Implementation Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/development/feature_implementation.md)
+- [Feature Implementation Guide](https://github.com/makr-code/ThemisDB/blob/develop/development/feature_implementation.md)
 
 
 ---

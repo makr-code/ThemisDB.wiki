@@ -1,4 +1,4 @@
-<!-- wiki-page: Ops-ThemisCtl-Admin-Guide | source: docs/operations/THEMISCTL_ADMIN_GUIDE.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Ops-ThemisCtl-Admin-Guide | source: docs/operations/THEMISCTL_ADMIN_GUIDE.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Operations
 
 # themisctl — ThemisDB Unified Management CLI
@@ -673,10 +673,10 @@ kubectl set probe deployment/themisdb \
 
 ## See Also
 
-- [ThemisDB REST API](https://github.com/makr-code/ThemisDB/blob/develop/docs/api/REST_API.md)
-- [gRPC API](https://github.com/makr-code/ThemisDB/blob/develop/docs/api/GRPC_API.md)
-- [AQL Query Language](https://github.com/makr-code/ThemisDB/blob/develop/docs/aql/AQL_REFERENCE.md)
-- [Configuration Reference](https://github.com/makr-code/ThemisDB/blob/develop/docs/config/CONFIG_REFERENCE.md)
+- [ThemisDB REST API](https://github.com/makr-code/ThemisDB/blob/develop/api/REST_API.md)
+- [gRPC API](https://github.com/makr-code/ThemisDB/blob/develop/api/GRPC_API.md)
+- [AQL Query Language](https://github.com/makr-code/ThemisDB/blob/develop/aql/AQL_REFERENCE.md)
+- [Configuration Reference](https://github.com/makr-code/ThemisDB/blob/develop/config/CONFIG_REFERENCE.md)
 - [Operations Runbooks](https://github.com/makr-code/ThemisDB/blob/develop/docs/operations/OPERATIONS_RUNBOOK.md)
 
 ---

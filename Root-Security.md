@@ -1,4 +1,4 @@
-<!-- wiki-page: Root-Security | source: SECURITY.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Root-Security | source: SECURITY.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Security
 
 <div align="center">
@@ -512,7 +512,7 @@ semgrep --config=auto src/ include/
 
 > [!NOTE]
 > **Archival security summary (v1.3.0 - v1.3.4):**  
-> See [Security Work Summary](/docs/de/releases/SECURITY_WORK_SUMMARY_V1.3.4.md) for detailed information about recent security improvements.
+> See [Security Work Summary](https://github.com/makr-code/ThemisDB/blob/develop/docs/de/releases/SECURITY_WORK_SUMMARY_V1.3.4.md) for detailed information about recent security improvements.
 
 ### Highlights (v1.3.4)
 
@@ -532,13 +532,13 @@ semgrep --config=auto src/ include/
 - ✅ Token masking and secure handling
 - ✅ HTTPS-only communication
 - ✅ Thread-safe implementation
-- 📖 [Update Security Summary](/docs/de/releases/updates_security_summary.md)
+- 📖 [Update Security Summary](https://github.com/makr-code/ThemisDB/blob/develop/docs/de/releases/updates_security_summary.md)
 
 **Binary Authenticity (Design):**
 - ✅ Cryptographic manifest signing architecture
 - ✅ SHA-256 hash verification
 - ✅ RSA-4096 digital signatures
-- 📖 [Manifest Security](/docs/de/releases/updates_manifest_security.md)
+- 📖 [Manifest Security](https://github.com/makr-code/ThemisDB/blob/develop/docs/de/releases/updates_manifest_security.md)
 
 ---
 

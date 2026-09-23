@@ -1,4 +1,4 @@
-<!-- wiki-page: Home | source: generated:Home | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Home | source: generated:Home | source_class: metadata | source_weight: 20 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 # ThemisDB
 
 > High-performance multi-model database with native AI/LLM integration
@@ -70,7 +70,7 @@
 | [[document|Module-document-Roadmap]] | 🟡 | Production document runtime exists across store/manager cont |
 | [[ethics_ai|Module-ethics-ai-Roadmap]] | 🟡 | Production-grade ethics_ai runtime exists for profile loadin |
 | [[evaluation|Module-evaluation-Roadmap]] | 🟡 | Issue #5643 remains open. The evaluation module is no longer |
-| [[execution|Module-execution-Roadmap]] | 🟡 | Production-ready execution layer with SLA-aware query schedu |
+| [[execution|Module-execution-Roadmap]] | 🟡 | The execution module has a working bounded scheduler and a w |
 | [[exporters|Module-exporters-Roadmap]] | 🟡 | Production exporter runtime exists across format-specific pi |
 | [[failover|Module-failover-Roadmap]] | 🟡 | Production failover runtime exists across automatic failover |
 | [[geo|Module-geo-Roadmap]] | 🟡 | Production geo runtime exists across CPU/GPU backends, spati |
@@ -104,7 +104,7 @@
 | [[whisper|Module-whisper-Roadmap]] | 🟡 | v2.3.0 — Thread-safe. MP3/OGG input via FFmpeg adapter. Stre |
 | [[llama_cpp|Module-llama-cpp-Roadmap]] | 🔴 | v2.2.0 — Real `LlamaWrapper` inference wired in behind `THEM |
 | [[stable_diffusion|Module-stable-diffusion-Roadmap]] | 🔴 | Core pipeline is operational in stub mode and optional real- |
-| `ai_working` | ⚪ | — |
+| [[ai_working|Module-ai-working-Roadmap]] | ⚪ | The `ai_working` module is a documentation-only context and  |
 | [[distributed_tensor|Module-distributed-tensor-Roadmap]] | ⚪ | <!-- Status: current | validated: 2026-07-28 --> |
 | [[retrieval|Module-retrieval-Roadmap]] | ⚪ | Phase 3 (Issue #5416) delivered: LoRAPackage and PortableAda |
 
@@ -118,6 +118,12 @@ After installation `themis_server` is available on the PATH.
 ```
 
 ➡️ Full guide: [[Demo-Quickstart]] · [[Training-Pres-04-installation-und-setup]]
+
+## Hero Articles
+
+Curated entry points for newcomers, research readers, and audit/compliance readers.
+
+➡️ Explore: [[Hero-Index]]
 
 ## Architecture Overview
 
@@ -165,7 +171,7 @@ Thank you for your interest in contributing to ThemisDB! This document provides 
 
 ---
 
-_This page is auto-generated on every wiki publish from repository sources. Last generated: 2026-09-20_
+_This page is auto-generated on every wiki publish from repository sources. Last generated: 2026-09-23_
 
 
 ---

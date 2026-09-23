@@ -1,4 +1,4 @@
-<!-- wiki-page: Tutorial-BEST-PRACTICES | source: docs/tutorials/BEST_PRACTICES.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Tutorial-BEST-PRACTICES | source: docs/tutorials/BEST_PRACTICES.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Learning > Tutorials
 
 # Best Practices Guide
@@ -877,12 +877,12 @@ Before deploying to production:
 ## Next Steps
 
 1. **Review:** [Security Documentation](../security/)
-2. **Deep Dive:** [Performance Tuning Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/performance/PERFORMANCE_GUIDE.md)
-3. **Deploy:** [Production Deployment Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/deployment/PRODUCTION_DEPLOYMENT.md)
+2. **Deep Dive:** [Performance Tuning Guide](https://github.com/makr-code/ThemisDB/blob/develop/performance/PERFORMANCE_GUIDE.md)
+3. **Deploy:** [Production Deployment Guide](https://github.com/makr-code/ThemisDB/blob/develop/deployment/PRODUCTION_DEPLOYMENT.md)
 
 ---
 
-**Ready for production?** See [Operations Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/production/OPERATIONS.md) →
+**Ready for production?** See [Operations Guide](https://github.com/makr-code/ThemisDB/blob/develop/production/OPERATIONS.md) →
 
 
 ---

@@ -1,4 +1,4 @@
-<!-- wiki-page: Security-Hardening-Checklist | source: docs/security/PRODUCTION_HARDENING_CHECKLIST.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Security-Hardening-Checklist | source: docs/security/PRODUCTION_HARDENING_CHECKLIST.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Security
 
 # ThemisDB Production Security Hardening Checklist
@@ -629,9 +629,9 @@ gitleaks detect --source .
 
 - [Security Hardening Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/de/security/security_hardening.md)
 - [Penetration Testing Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/de/security/security_pentest_guide.md)
-- [MFA Setup Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/security/mfa_setup.md)
-- [VRAM Security Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/GPU_VRAM_SECURITY_SUMMARY.md)
-- [Audit Logging Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/features/features_audit_logging.md)
+- [MFA Setup Guide](https://github.com/makr-code/ThemisDB/blob/develop/security/mfa_setup.md)
+- [VRAM Security Guide](https://github.com/makr-code/ThemisDB/blob/develop/GPU_VRAM_SECURITY_SUMMARY.md)
+- [Audit Logging Guide](https://github.com/makr-code/ThemisDB/blob/develop/features/features_audit_logging.md)
 
 ---
 

@@ -1,4 +1,4 @@
-<!-- wiki-page: Governance-README | source: docs/governance/README.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-README | source: docs/governance/README.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Contributing > Governance
 
 # governance
@@ -11,6 +11,7 @@ Dieser Ordner enthält Governance-Richtlinien und Compliance-Steuerungsdokumente
 ## Dateien nach Kategorien
 - **Dokumentation**: `DISABLED_STUB_POLICY.md`
 - **Dokumentation**: `DOCS_PR_POLICY.md`
+- **Dokumentation**: `ROOT_HYGIENE_POLICY.md`
 - **Dokumentation**: `SOURCECODE_COMPLIANCE_GOVERNANCE.md`
 
 ## Hinweise

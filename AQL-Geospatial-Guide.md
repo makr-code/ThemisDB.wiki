@@ -1,4 +1,4 @@
-<!-- wiki-page: AQL-Geospatial-Guide | source: docs/aql/AQL_GEOSPATIAL_OPTIMIZATION_GUIDE.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: AQL-Geospatial-Guide | source: docs/aql/AQL_GEOSPATIAL_OPTIMIZATION_GUIDE.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > API & Integration > AQL
 
 # AQL Geospatial Optimization Guide
@@ -442,7 +442,7 @@ If multiple spatial indexes exist:
 - [AQL Reference - ST_* Functions](/docs/aql/functions)
 - [Query Optimizer Guide](/docs/query/optimizer)
 - [Performance Tuning](/docs/performance)
-- [Phase 1 Geospatial Implementation](/src/query/AQL_GEOSPATIAL_ROADMAP.md)
+- [Phase 1 Geospatial Implementation](https://github.com/makr-code/ThemisDB/blob/develop/src/query/AQL_GEOSPATIAL_ROADMAP.md)
 
 ---
 

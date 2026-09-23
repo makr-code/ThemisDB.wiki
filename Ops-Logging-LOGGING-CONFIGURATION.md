@@ -1,4 +1,4 @@
-<!-- wiki-page: Ops-Logging-LOGGING-CONFIGURATION | source: docs/operations/logging/LOGGING_CONFIGURATION.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Ops-Logging-LOGGING-CONFIGURATION | source: docs/operations/logging/LOGGING_CONFIGURATION.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Operations
 
 # Logging Configuration Guide
@@ -581,8 +581,8 @@ tail -f /var/log/themisdb/app.log | grep query_engine
 ## Related Documentation
 
 - [Operations Handbook](https://github.com/makr-code/ThemisDB/blob/develop/docs/operations/OPERATIONS_HANDBOOK.md)
-- [Monitoring Setup Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/operations/MONITORING_SETUP_GUIDE.md)
-- [Security Deployment Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/security/SECURITY_DEPLOYMENT_GUIDE.md)
+- [Monitoring Setup Guide](https://github.com/makr-code/ThemisDB/blob/develop/MONITORING_SETUP_GUIDE.md)
+- [Security Deployment Guide](https://github.com/makr-code/ThemisDB/blob/develop/security/SECURITY_DEPLOYMENT_GUIDE.md)
 - [Audit Findings Report](https://github.com/makr-code/ThemisDB/blob/develop/audit-reports/v1.4.1/FINDINGS_AND_RISKS.md)
 
 ---

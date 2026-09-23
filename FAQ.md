@@ -1,4 +1,4 @@
-<!-- wiki-page: FAQ | source: docs/FAQ.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: FAQ | source: docs/FAQ.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Getting Started
 
 # Frequently Asked Questions (FAQ)
@@ -75,7 +75,7 @@ See the [Quick Start](https://github.com/makr-code/ThemisDB/blob/develop/docs/RE
 - `18765`: Binary Wire Protocol, gRPC
 - `4318`: OpenTelemetry/Prometheus metrics
 
-See [docs/de/deployment/PORT_REFERENCE.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/docs/de/deployment/PORT_REFERENCE.md) for complete details.
+See [docs/de/deployment/PORT_REFERENCE.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/de/deployment/PORT_REFERENCE.md) for complete details.
 
 ### Can I run ThemisDB on ARM64/Apple Silicon?
 Yes! ThemisDB supports ARM64 architecture including Apple Silicon (M1/M2/M3). Use the appropriate build configuration or Docker image for your platform.
@@ -109,7 +109,7 @@ Actual performance varies based on hardware, data size, and workload complexity.
 4. Use GPU acceleration for vector search (if available)
 5. Tune RocksDB settings in configuration
 
-See [docs/de/performance/performance_memory.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/docs/de/performance/performance_memory.md) for detailed tuning.
+See [docs/de/performance/performance_memory.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/de/performance/performance_memory.md) for detailed tuning.
 
 ### Does ThemisDB support GPU acceleration?
 Yes! ThemisDB supports GPU acceleration for:
@@ -138,7 +138,7 @@ ThemisDB uses **AQL (Advanced Query Language)**, which supports:
 - Vector similarity search
 - Document operations with JSON
 
-See [docs/de/aql/aql_syntax.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/docs/de/aql/aql_syntax.md) for syntax reference.
+See [docs/de/aql/aql_syntax.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/de/aql/aql_syntax.md) for syntax reference.
 
 ### Does ThemisDB support transactions?
 Yes! ThemisDB provides:
@@ -171,7 +171,7 @@ ThemisDB includes:
 - Audit logging with SIEM integration
 - Input validation and SQL injection prevention
 
-See [docs/de/security/security_implementation.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/docs/de/security/security_implementation.md) for details.
+See [docs/de/security/security_implementation.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/de/security/security_implementation.md) for details.
 
 ---
 
@@ -184,17 +184,17 @@ ThemisDB provides:
 - **gRPC**: Multiple language bindings
 - **Native SDKs**: C++, Python, JavaScript, Go, Java
 
-See [clients/README.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/clients/README.md) for SDK details.
+See [clients/README.md](https://github.com/makr-code/ThemisDB/blob/develop/clients/README.md) for SDK details.
 
 ### How do I contribute to ThemisDB?
 We welcome contributions! Please:
-1. Read the [Contributing Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/CONTRIBUTING.md)
+1. Read the [Contributing Guide](https://github.com/makr-code/ThemisDB/blob/develop/CONTRIBUTING.md)
 2. Check [Good First Issues](https://github.com/makr-code/ThemisDB/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
-3. Follow our [Code of Conduct](https://github.com/makr-code/ThemisDB/blob/develop/docs/CODE_OF_CONDUCT.md)
+3. Follow our [Code of Conduct](https://github.com/makr-code/ThemisDB/blob/develop/CODE_OF_CONDUCT.md)
 4. Submit a pull request
 
 ### Where can I find API documentation?
-- **REST API**: [docs/api/API_REFERENCE.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/docs/api/API_REFERENCE.md)
+- **REST API**: [[docs/api/API_REFERENCE.md|API-Reference]]
 - **GraphQL Schema**: Available at `/graphql` endpoint
 - **gRPC**: Protocol buffers in `proto/` directory
 - **Full Documentation**: [https://makr-code.github.io/ThemisDB/](https://makr-code.github.io/ThemisDB/)
@@ -267,13 +267,13 @@ curl -X POST http://localhost:8080/admin/backup
 2. Copy the entire data directory
 3. Restart server
 
-See [docs/de/guides/guides_deployment.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/docs/de/guides/guides_deployment.md) for details.
+See [docs/de/guides/guides_deployment.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/de/guides/guides_deployment.md) for details.
 
 ### Where can I get help?
 - **Documentation**: [https://makr-code.github.io/ThemisDB/](https://makr-code.github.io/ThemisDB/)
 - **GitHub Issues**: [Report bugs or request features](https://github.com/makr-code/ThemisDB/issues)
 - **GitHub Discussions**: [Community Q&A](https://github.com/makr-code/ThemisDB/discussions)
-- **Support Guide**: [SUPPORT.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/SUPPORT.md)
+- **Support Guide**: [SUPPORT.md](https://github.com/makr-code/ThemisDB/blob/develop/SUPPORT.md)
 
 ---
 
@@ -299,7 +299,7 @@ Yes! The Community Edition (MIT License) allows commercial use, modification, an
 | Multi-Region | ❌ | ✅ |
 | Support SLA | ❌ | ✅ |
 
-See [docs/reports/ENTERPRISE.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/docs/reports/ENTERPRISE.md) for Enterprise details.
+See [docs/reports/ENTERPRISE.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/reports/ENTERPRISE.md) for Enterprise details.
 
 ### How do I get an Enterprise license?
 Contact us at: sales@themisdb.com
@@ -310,9 +310,9 @@ Contact us at: sales@themisdb.com
 
 - 📚 [Full Documentation](https://makr-code.github.io/ThemisDB/)
 - 🚀 [Quick Start Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/README.md)
-- 📖 [Examples & Tutorials](https://github.com/makr-code/ThemisDB/blob/develop/docs/docs/EXAMPLES_INDEX.md)
-- 🤝 [Contributing Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/CONTRIBUTING.md)
-- 🔒 [Security Policy](https://github.com/makr-code/ThemisDB/blob/develop/docs/SECURITY.md)
+- 📖 [Examples & Tutorials](https://github.com/makr-code/ThemisDB/blob/develop/docs/EXAMPLES_INDEX.md)
+- 🤝 [Contributing Guide](https://github.com/makr-code/ThemisDB/blob/develop/CONTRIBUTING.md)
+- 🔒 [Security Policy](https://github.com/makr-code/ThemisDB/blob/develop/SECURITY.md)
 - 💬 [GitHub Discussions](https://github.com/makr-code/ThemisDB/discussions)
 
 ---

@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-wire-protocol | source: docs/architecture/wire-protocol.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-wire-protocol | source: docs/architecture/wire-protocol.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # ThemisDB Wire Protocol Documentation
@@ -386,10 +386,10 @@ The complete Protocol Buffers definition is available at:
 
 ## See Also
 
-- [Performance Tips](https://github.com/makr-code/ThemisDB/blob/develop/docs/architecture/knowledge-base/PERFORMANCE_TIPS.md) - Connection pooling optimization
-- [TLS Implementation](https://github.com/makr-code/ThemisDB/blob/develop/docs/TLS_IMPLEMENTATION_VERIFICATION.md) - TLS setup verification
-- [Security Guide](https://github.com/makr-code/ThemisDB/blob/develop/docs/SECURITY.md) - Security best practices
-- [[API Documentation|Architecture-README]] - Higher-level API reference
+- [Performance Tips](https://github.com/makr-code/ThemisDB/blob/develop/knowledge-base/PERFORMANCE_TIPS.md) - Connection pooling optimization
+- [TLS Implementation](https://github.com/makr-code/ThemisDB/blob/develop/TLS_IMPLEMENTATION_VERIFICATION.md) - TLS setup verification
+- [Security Guide](https://github.com/makr-code/ThemisDB/blob/develop/SECURITY.md) - Security best practices
+- [API Documentation](https://github.com/makr-code/ThemisDB/blob/develop/de/apis/README.md) - Higher-level API reference
 
 ## References
 

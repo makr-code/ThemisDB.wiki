@@ -1,4 +1,4 @@
-<!-- wiki-page: Demo-Overview | source: demo/README.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Demo-Overview | source: demo/README.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Demo
 
 # ThemisDB Kickstarter Demo Environment
@@ -263,7 +263,7 @@ Nach Video + Screenshots:
 
 - [Kickstarter Prototype Guide](https://www.kickstarter.com/blog/pointers-for-sharing-your-prototype)
 - [Kickstarter Creator Handbook](https://www.kickstarter.com/help/handbook)
-- ThemisDB Docs: [QUICKSTART.md](../../QUICKSTART.md)
+- ThemisDB Docs: [QUICKSTART.md](https://github.com/makr-code/ThemisDB/blob/develop/QUICKSTART.md)
 - ThemisDB Examples: [examples/](../../examples/)
 
 ## ✨ Success Checklist

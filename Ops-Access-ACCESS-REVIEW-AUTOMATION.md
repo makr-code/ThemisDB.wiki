@@ -1,4 +1,4 @@
-<!-- wiki-page: Ops-Access-ACCESS-REVIEW-AUTOMATION | source: docs/operations/access-management/ACCESS_REVIEW_AUTOMATION.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Ops-Access-ACCESS-REVIEW-AUTOMATION | source: docs/operations/access-management/ACCESS_REVIEW_AUTOMATION.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Operations
 
 # Access Review Automation

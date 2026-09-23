@@ -1,4 +1,4 @@
-<!-- wiki-page: Training-Pres-04-installation-und-setup | source: schulung/praesentation/04_installation_und_setup.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Training-Pres-04-installation-und-setup | source: schulung/praesentation/04_installation_und_setup.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Training
 
 ---
@@ -354,7 +354,7 @@ curl -X POST http://localhost:8080/api/v1/restore \
 - Dokument: `dokumente/01_quickstart_guide.md`
 - Beispiele: `examples/01_grundlegende_operationen/`
 - **Modul 5**: Anwendungsbeispiele & Best Practices
-- [Offizielles Setup-Handbuch](https://github.com/makr-code/ThemisDB/blob/develop/schulung/SETUP.md)
+- [Offizielles Setup-Handbuch](https://github.com/makr-code/ThemisDB/blob/develop/SETUP.md)
 
 
 ---

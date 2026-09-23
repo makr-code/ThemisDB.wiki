@@ -1,9 +1,9 @@
-<!-- wiki-page: Developer-AI-METADATA-AND-PROVENANCE | source: ai_context/developer_llm_wiki/AI_METADATA_AND_PROVENANCE.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Developer-AI-METADATA-AND-PROVENANCE | source: ai_context/developer_llm_wiki/AI_METADATA_AND_PROVENANCE.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Developer Resources
 
 # Developer LLM Wiki -- Canonical AI Metadata and Provenance
 
-Datum: 2026-08-21
+Datum: 2026-09-23
 Status: Active
 Bezug: ThemisDB-weites Provenienz- und Degradationsmodell fuer menschliche, hybride und LLM-synthetische Inhalte
 Primary (Quelle der Wahrheit): include/llm_wiki/llm_wiki_plugin_interface.h, ai_working/AI_WIKI_INTEGRATION_PLAYBOOK.md, plugins/themisdb_llm_wiki/FUTURE_ENHANCEMENTS.md, plugins/themisdb_llm_wiki/ROADMAP.md

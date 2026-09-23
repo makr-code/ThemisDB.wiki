@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-SOURCE-DIRECTORY-GUIDE | source: docs/architecture/SOURCE_DIRECTORY_GUIDE.md | generated: 2026-09-20T01:30:05Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-SOURCE-DIRECTORY-GUIDE | source: docs/architecture/SOURCE_DIRECTORY_GUIDE.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # ThemisDB Source Code Directory Guide
@@ -1337,8 +1337,8 @@ comm -13 <(grep "^#### src/" docs/architecture/SOURCE_DIRECTORY_GUIDE.md | cut -
 - [[CMAKE_MODULAR_ARCHITECTURE.md|Architecture-CMAKE-MODULAR-ARCHITECTURE]] - Build system architecture
 - [[FEATURE_FLAGS_REFERENCE.md|Architecture-FEATURE-FLAGS-REFERENCE]] - Complete feature flag documentation
 - [[BASEENTITY_PRINCIPLE.md|Architecture-BASEENTITY-PRINCIPLE]] - Core data model pattern
-- [../CONTRIBUTING.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/CONTRIBUTING.md) - Contribution guidelines
-- [../CODING_STANDARDS.md](https://github.com/makr-code/ThemisDB/blob/develop/docs/CODING_STANDARDS.md) - Code style standards
+- [../CONTRIBUTING.md](https://github.com/makr-code/ThemisDB/blob/develop/CONTRIBUTING.md) - Contribution guidelines
+- [../CODING_STANDARDS.md](https://github.com/makr-code/ThemisDB/blob/develop/CODING_STANDARDS.md) - Code style standards
 - [Documentation Index](https://github.com/makr-code/ThemisDB/blob/develop/docs/00_DOCUMENTATION_INDEX.md) - Complete documentation index
 
 ---
