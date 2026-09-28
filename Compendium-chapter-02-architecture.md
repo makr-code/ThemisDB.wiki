@@ -1,4 +1,4 @@
-<!-- wiki-page: Compendium-chapter-02-architecture | source: docs/compendium/docs/chapter_02_architecture.md | source_class: overview | source_weight: 120 | generated: 2026-09-23T14:02:03Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Compendium-chapter-02-architecture | source: docs/compendium/docs/chapter_02_architecture.md | source_class: overview | source_weight: 120 | generated: 2026-09-28T05:20:02Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Pages
 
 # Kapitel 2: Architektur-Überblick

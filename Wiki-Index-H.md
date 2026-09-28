@@ -1,7 +1,7 @@
-<!-- wiki-page: Wiki-Index-H | source: generated:Wiki-Index-H | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Wiki-Index-H | source: generated:Wiki-Index-H | source_class: secondary | source_weight: 60 | generated: 2026-09-28T05:20:04Z | themisdb: 1.9.0-beta -->
 # ThemisDB Wiki — H
 
-_This page covers **12** wiki pages starting with H._
+_This page covers **13** wiki pages starting with H._
 
 ## Navigation
 
@@ -13,6 +13,7 @@ _This page covers **12** wiki pages starting with H._
 
 - [[HTTP Shutdown Hardening|Architecture-HTTP-SHUTDOWN-HARDENING]]
 - [[Hyperscaler|Docker-hyperscaler]]
+- [[Hardening Phase 1 2 Summary 2026 09 23|Governance-HARDENING-PHASE-1-2-SUMMARY-2026-09-23]]
 - [[Helm Overview|Helm-Overview]]
 - [[Hero Articles|Hero-Index]]
 - [[Home|Home]]

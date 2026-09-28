@@ -1,4 +1,4 @@
-<!-- wiki-page: AQL-Examples | source: docs/aql/AQL_QUERY_EXAMPLES.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: AQL-Examples | source: docs/aql/AQL_QUERY_EXAMPLES.md | source_class: secondary | source_weight: 60 | generated: 2026-09-28T05:20:03Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > API & Integration > AQL
 
 # AQL Query Examples — Practical Usage Guide

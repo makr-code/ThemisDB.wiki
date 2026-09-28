@@ -1,7 +1,7 @@
-<!-- wiki-page: Wiki-Index-P | source: generated:Wiki-Index-P | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Wiki-Index-P | source: generated:Wiki-Index-P | source_class: secondary | source_weight: 60 | generated: 2026-09-28T05:20:04Z | themisdb: 1.9.0-beta -->
 # ThemisDB Wiki — P
 
-_This page covers **51** wiki pages starting with P._
+_This page covers **56** wiki pages starting with P._
 
 ## Navigation
 
@@ -26,6 +26,11 @@ _This page covers **51** wiki pages starting with P._
 - [[Prometheus|Docker-prometheus]]
 - [[Performance|Example-performance]]
 - [[Phase 1 Closure Report|Governance-PHASE-1-CLOSURE-REPORT]]
+- [[Phase 1 Infrastructure Deployment|Governance-PHASE-1-INFRASTRUCTURE-DEPLOYMENT]]
+- [[Phase 1 Infrastructure Deployment Complete|Governance-PHASE-1-INFRASTRUCTURE-DEPLOYMENT-COMPLETE]]
+- [[Phase 3 Baseline Capture|Governance-PHASE-3-BASELINE-CAPTURE]]
+- [[Phase 3 Refinement Spec|Governance-PHASE-3-REFINEMENT-SPEC]]
+- [[Phase 4 Sign Off And Closure|Governance-PHASE-4-SIGN-OFF-AND-CLOSURE]]
 - [[Phase Closure Policy|Governance-PHASE-CLOSURE-POLICY]]
 - [[Phase Dependency Graph|Governance-PHASE-DEPENDENCY-GRAPH]]
 - [[Phase3 Enforcement Runbook|Governance-PHASE3-ENFORCEMENT-RUNBOOK]]

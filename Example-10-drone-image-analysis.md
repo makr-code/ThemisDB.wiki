@@ -1,4 +1,4 @@
-<!-- wiki-page: Example-10-drone-image-analysis | source: examples/10_drone_image_analysis/README.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Example-10-drone-image-analysis | source: examples/10_drone_image_analysis/README.md | source_class: secondary | source_weight: 60 | generated: 2026-09-28T05:20:03Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Examples
 
 > **Build:** `cmake --preset linux-ninja-release && cmake --build --preset linux-ninja-release`

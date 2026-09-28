@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-MODULE-INTEGRATION-CONTRACTS | source: docs/architecture/MODULE_INTEGRATION_CONTRACTS.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-MODULE-INTEGRATION-CONTRACTS | source: docs/architecture/MODULE_INTEGRATION_CONTRACTS.md | source_class: secondary | source_weight: 60 | generated: 2026-09-28T05:20:03Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # Cross-Module Integration Contracts

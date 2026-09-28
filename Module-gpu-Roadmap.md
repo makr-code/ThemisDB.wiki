@@ -1,4 +1,4 @@
-<!-- wiki-page: Module-gpu-Roadmap | source: src/gpu/ROADMAP.md | source_class: primary | source_weight: 100 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Module-gpu-Roadmap | source: src/gpu/ROADMAP.md | source_class: primary | source_weight: 100 | generated: 2026-09-28T05:20:03Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Modules
 
 # GPU Module Roadmap
@@ -27,6 +27,11 @@ Production GPU runtime exists across device discovery, allocation/governance, ba
 - [~] GPU vector index HIP backend feature-parity (Target: Q4 2026)
 
 ## Planned Features
+
+> **Wave A GPU CUDA Reduction Target:** ≥40% reduction vs Wave 7 baseline (Phase C pre-requisite)  
+> **Tracking Document:** `GPU_CUDA_REDUCTION_TRACKING.md` (comprehensive progress tracking)  
+> **Infrastructure Requirements:** `docs/governance/GPU_SELF_HOSTED_RUNNER_REQUIREMENTS.md`  
+> **Baseline Evidence:** `benchmarks/wave8/GPU_BASELINES_2026_Q4.json` (template ready for execution)
 
 ### Hybrid Retrieval Rollout Gates (issue #5468)
 - [~] Phase C pre-requisite: fix 50% of unchecked CUDA calls (340 → 170) — CRITICAL (Target: Q3 2026)

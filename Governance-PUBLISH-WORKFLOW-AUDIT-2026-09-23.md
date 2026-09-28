@@ -1,4 +1,4 @@
-<!-- wiki-page: Governance-PUBLISH-WORKFLOW-AUDIT-2026-09-23 | source: docs/governance/PUBLISH_WORKFLOW_AUDIT_2026-09-23.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-PUBLISH-WORKFLOW-AUDIT-2026-09-23 | source: docs/governance/PUBLISH_WORKFLOW_AUDIT_2026-09-23.md | source_class: secondary | source_weight: 60 | generated: 2026-09-28T05:20:03Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Contributing > Governance
 
 # Publish Workflow Audit — 2026-09-23

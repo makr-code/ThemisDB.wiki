@@ -1,4 +1,4 @@
-<!-- wiki-page: Hero-Index | source: generated:Hero-Index | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Hero-Index | source: generated:Hero-Index | source_class: secondary | source_weight: 60 | generated: 2026-09-28T05:20:03Z | themisdb: 1.9.0-beta -->
 # Hero Articles
 
 Curated entry points for different reader groups. The list favors readability, overview value, and audience fit over raw source proximity.

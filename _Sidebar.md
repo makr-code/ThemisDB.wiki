@@ -224,11 +224,18 @@
 - [[GA Promotion Sign Off|Governance-GA-PROMOTION-SIGN-OFF]]
 - [[Github Milestones Setup|Governance-GITHUB-MILESTONES-SETUP]]
 - [[Governance Policies Phase1|Governance-GOVERNANCE-POLICIES-PHASE1]]
+- [[GPU Self Hosted Runner Requirements|Governance-GPU-SELF-HOSTED-RUNNER-REQUIREMENTS]]
+- [[Hardening Phase 1 2 Summary 2026 09 23|Governance-HARDENING-PHASE-1-2-SUMMARY-2026-09-23]]
 - [[Maturity Claim Verification Checklist|Governance-MATURITY-CLAIM-VERIFICATION-CHECKLIST]]
 - [[Maturity Evidence Registry|Governance-MATURITY-EVIDENCE-REGISTRY]]
 - [[Merge Gate Bot Config|Governance-MERGE-GATE-BOT-CONFIG]]
 - [[Merge Gate Status Live|Governance-MERGE-GATE-STATUS-LIVE]]
 - [[Phase 1 Closure Report|Governance-PHASE-1-CLOSURE-REPORT]]
+- [[Phase 1 Infrastructure Deployment|Governance-PHASE-1-INFRASTRUCTURE-DEPLOYMENT]]
+- [[Phase 1 Infrastructure Deployment Complete|Governance-PHASE-1-INFRASTRUCTURE-DEPLOYMENT-COMPLETE]]
+- [[Phase 3 Baseline Capture|Governance-PHASE-3-BASELINE-CAPTURE]]
+- [[Phase 3 Refinement Spec|Governance-PHASE-3-REFINEMENT-SPEC]]
+- [[Phase 4 Sign Off And Closure|Governance-PHASE-4-SIGN-OFF-AND-CLOSURE]]
 - [[Phase Closure Policy|Governance-PHASE-CLOSURE-POLICY]]
 - [[Phase Dependency Graph|Governance-PHASE-DEPENDENCY-GRAPH]]
 - [[Phase3 Enforcement Runbook|Governance-PHASE3-ENFORCEMENT-RUNBOOK]]
@@ -254,6 +261,7 @@
 - [[Wave C Implementation Plan|Governance-WAVE-C-IMPLEMENTATION-PLAN]]
 - [[Wave C Ml Exit Gate Sign Off|Governance-WAVE-C-ML-EXIT-GATE-SIGN-OFF]]
 - [[Wave C Policy Gate Evidence|Governance-WAVE-C-POLICY-GATE-EVIDENCE]]
+- [[Wiki Publish Tracking Guide|Governance-WIKI-PUBLISH-TRACKING-GUIDE]]
 
 ## 🔍 Audit
 

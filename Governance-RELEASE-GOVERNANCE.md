@@ -1,10 +1,13 @@
-<!-- wiki-page: Governance-RELEASE-GOVERNANCE | source: docs/governance/RELEASE_GOVERNANCE.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-RELEASE-GOVERNANCE | source: docs/governance/RELEASE_GOVERNANCE.md | source_class: secondary | source_weight: 60 | generated: 2026-09-28T05:20:03Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Contributing > Governance
 
 # Release Publishing Approval Governance
 
-> Status: Active (2026)
-> Purpose: Centralized reference for all release publishing approval workflows, keywords, and tracking
+Author: ThemisDB Contributors
+Created: 2026-09-23
+Last Updated: 2026-09-23
+Status: active
+Purpose: Centralized reference for all release publishing approval workflows, keywords, and tracking
 
 This document is the single source of truth for:
 - All approval gate workflows and their triggers
@@ -31,17 +34,18 @@ This document is the single source of truth for:
 | Trigger Labels | `release-review` |
 | Trigger Keywords | `/publish-release`, `/approve-release`, `@publish-release` |
 | Requires Permission | `admin` or `maintain` |
-| Action | Publishes draft release to GitHub + creates tracking issues for downstream registries |
+| Action | Ensures the GitHub Release is public and creates tracking issues for downstream registries |
 | Downstream | Creates 4 tracking issues for independent approval of each registry (WinGet, Docker, Linux Distro, Windows Distro) |
 | Auto-close Issue | No - issue stays open as central release coordination point |
 
 **Workflow Steps:**
 1. Validate maintainer permission via GitHub API
 2. Extract version from issue body (pattern: `## Release Version: X.Y.Z`)
-3. Verify release tag exists
-4. Publish release (calls `gh release edit <tag> --draft=false`)
-5. Comment approval status with next-steps
-6. Close tracking issue with success status
+3. Fetch existing release by tag
+4. Create tracking issues for downstream registries (WinGet, Docker, Linux Distro, Windows Distro)
+5. Ensure the release is public (`gh release edit <tag> --draft=false`; safe no-op if already public)
+6. Comment approval status with next-steps
+7. Close tracking issue with success status
 
 **Tracking Issue Template:**
 ```markdown
@@ -483,7 +487,7 @@ A: GitHub Release publication triggers creation of separate tracking issues for 
 A: Yes. Each approval gate is independent. Post `/publish-docker` alone without `/publish-winget`.
 
 **Q: What's the difference between `/publish-release` and `/publish-docker`?**
-A: `/publish-release` publishes the GitHub Release (makes it public). Each downstream registry (Docker, WinGet, Linux/Windows distro) has its own independent approval gate. No automatic triggering of downstream workflows; maintainers must explicitly approve each registry via its own gate.
+A: `/publish-release` ensures the GitHub Release is public and opens the downstream tracking issues. Each downstream registry (Docker, WinGet, Linux/Windows distro) has its own independent approval gate; maintainers must explicitly approve each registry via its own gate.
 
 **Q: Who should approve releases?**
 A: Typically the release manager or project lead. Must have `maintain` or `admin` permission.

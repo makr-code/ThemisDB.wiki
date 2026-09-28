@@ -1,4 +1,4 @@
-<!-- wiki-page: Home | source: generated:Home | source_class: metadata | source_weight: 20 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Home | source: generated:Home | source_class: metadata | source_weight: 20 | generated: 2026-09-28T05:20:03Z | themisdb: 1.9.0-beta -->
 # ThemisDB
 
 > High-performance multi-model database with native AI/LLM integration
@@ -171,7 +171,7 @@ Thank you for your interest in contributing to ThemisDB! This document provides 
 
 ---
 
-_This page is auto-generated on every wiki publish from repository sources. Last generated: 2026-09-23_
+_This page is auto-generated on every wiki publish from repository sources. Last generated: 2026-09-28_
 
 
 ---

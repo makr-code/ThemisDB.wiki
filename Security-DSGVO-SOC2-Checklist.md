@@ -1,4 +1,4 @@
-<!-- wiki-page: Security-DSGVO-SOC2-Checklist | source: security/DSGVO_SOC2_COMPLIANCE_CHECKLIST.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Security-DSGVO-SOC2-Checklist | source: security/DSGVO_SOC2_COMPLIANCE_CHECKLIST.md | source_class: secondary | source_weight: 60 | generated: 2026-09-28T05:20:03Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Security
 
 # ThemisDB – DSGVO / SOC 2 Compliance Checklist

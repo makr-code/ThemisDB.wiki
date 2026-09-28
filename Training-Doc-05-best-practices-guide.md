@@ -1,4 +1,4 @@
-<!-- wiki-page: Training-Doc-05-best-practices-guide | source: schulung/dokumente/05_best_practices_guide.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Training-Doc-05-best-practices-guide | source: schulung/dokumente/05_best_practices_guide.md | source_class: secondary | source_weight: 60 | generated: 2026-09-28T05:20:03Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Training
 
 # ThemisDB Best Practices Guide

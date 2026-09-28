@@ -1,4 +1,4 @@
-<!-- wiki-page: Wiki-Index-I | source: generated:Wiki-Index-I | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Wiki-Index-I | source: generated:Wiki-Index-I | source_class: secondary | source_weight: 60 | generated: 2026-09-28T05:20:04Z | themisdb: 1.9.0-beta -->
 # ThemisDB Wiki — I
 
 _This page covers **29** wiki pages starting with I._

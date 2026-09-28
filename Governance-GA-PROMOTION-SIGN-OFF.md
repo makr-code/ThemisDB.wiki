@@ -1,20 +1,32 @@
-<!-- wiki-page: Governance-GA-PROMOTION-SIGN-OFF | source: docs/governance/GA_PROMOTION_SIGN_OFF.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-GA-PROMOTION-SIGN-OFF | source: docs/governance/GA_PROMOTION_SIGN_OFF.md | source_class: secondary | source_weight: 60 | generated: 2026-09-28T05:20:03Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Contributing > Governance
 
+---
+Author: platform-release@themisdb
+Created: 2026-07-20
+Last Updated: 2026-09-23
+Status: review
+---
+
 # ThemisDB GA Promotion — Final Governance Sign-Off
+
+**Author:** ThemisDB Contributors  
+**Created:** 2026-07-20  
+**Last Updated:** 2026-08-18  
+**Status:** review  
 
 **Document Type:** GA Gate Closure — Final Governance and Promotion Sign-Off  
 **Scope:** v2.4.0-rc1 → v2.4.0 GA — Batch D (Final)  
 **Date Opened:** 2026-07-20  
-**Last Updated:** 2026-08-18  
-**Status:** 🟢 BATCH E COMPLETE — All technical gates D-1..D-10 + E-1..E-5 PASS (2026-08-07); Module Phase 5-6 closure complete; **Wave D D4-00 CI fixes shipped 2026-08-18** (libfmt-dev + benchmark CI unblocked); Section 9 human sign-off required for final promotion
+**Last Updated:** 2026-09-23  
+**Promotion Status:** BATCH E COMPLETE — All technical gates D-1..D-10 + E-1..E-5 PASS (2026-08-07); Module Phase 5-6 closure complete; Wave D D4-00 CI fixes shipped 2026-08-18 (libfmt-dev + benchmark CI unblocked); Wave-B Transaction & Wave-A GPU tracker issues created 2026-09-23; Section 9 human sign-off required for final promotion
 **Owner:** platform-release@themisdb
 
 ---
 
-## Wave D D4-00 — Build Verification & Evidence Status (2026-08-18 Update)
+## Wave D D4-00 — Build Verification & Evidence Status (2026-09-28 Update)
 
-### Current Status: 🟡 CI FIXES SHIPPED — AWAITING RUN COMPLETION
+### Current Status: 🟡 CI FIXES SHIPPED — WAVE-B EVIDENCE AUTOMATION READY / RE-RUN REQUIRED
 
 **Root-Cause Analysis & Actions (2026-08-18):**
 
@@ -23,7 +35,7 @@ Three specific evidence blockers identified, root-caused, and addressed:
 #### Evidence Item 1 — Completed `develop` CI-build proof point
 - **Root cause:** `libfmt-dev` and companion system packages missing from `ci-build.yml` `setup-cpp-build` action, causing Build step to fail immediately (0 compile requests, configure succeeds in 34s then build exits non-zero).
 - **Fix:** PR #5999 (merged 2026-08-18 19:12 UTC) added full package list to the CI setup action.
-- **Status:** 🟡 CI run `32175323929` triggered on `develop` (commit `450e74c`) is pending. On successful completion this evidence item **closes**.
+- **Status:** 🟡 Historical CI run `32175323929` on `develop` (commit `450e74c`) is **cancelled**, not pending. The dependency fix shipped, but the run did not produce final evidence because later build/reporting failures interrupted closure capture. Current governance relies on a fresh `develop` re-run.
 
 #### Evidence Item 2 — Successful production-like benchmark binary builds
 - **Root cause 1 (nightly sweep):** `cmake --preset nightly-bench-sweep` uses `vcpkg-base` (sets `CMAKE_TOOLCHAIN_FILE` to `vcpkg/scripts/buildsystems/vcpkg.cmake`) but the CI job never checks out the vcpkg submodule — configure fails at `CMakeLists.txt:214 (include cmake/Dependencies.cmake)`.
@@ -33,17 +45,41 @@ Three specific evidence blockers identified, root-caused, and addressed:
   - gpu-bench-cpu-fallback: added `libboost-system-dev libboost-filesystem-dev libpugixml-dev zlib1g-dev`.
 - **Status:** 🟡 Next nightly ci-benchmarks run (02:00 UTC) or manual `workflow_dispatch` will validate. Green Voice + Nightly-Sweep = evidence item **closes** (CPU/OS-level; GPU hardware is separate).
 
+#### Evidence Item 2b — Wave-B transaction representative-hardware manifest
+- **Root cause:** the dedicated `build-wave-b-transaction.yml` lane did not publish a canonical representative-hardware manifest in `benchmarks/wave8/`, and its `publish-results` job attempted to call repository scripts without checking out the repository first.
+- **Fix (2026-09-28):**
+  - `publish-results` now checks out the repository before generating reports.
+  - Successful Phase-4 runs now emit `benchmarks/wave8/TRANSACTION_BASELINES_LATEST.json` + `.md` and upload them as the `transaction-baseline-evidence` artifact.
+  - The Wave-B closure manifest now records the representative baseline artifact and canonical JSON path.
+- **Status:** 🟡 Awaiting fresh `develop` execution of `build-wave-b-transaction.yml` to capture run-specific latency/throughput/recovery values and release sign-off metadata.
+
 #### Evidence Item 3 — Benchmark execution on representative hardware (GPU)
 - **Status:** 🔴 OPEN — requires self-hosted GPU runner.
 - GPU jobs (`CUDA sm_80/sm_89/sm_90`, `HIP/ROCm`) have been **cancelled** every nightly run since 2026-08-15; no `gpu-cuda`/`gpu-hip` self-hosted runners are online.
 - **Action required (human):** Bring up ≥1 `self-hosted gpu-cuda` runner with CUDA 12.x for Wave A GPU baseline capture (`bench_gpu_a8_baselines`, `bench_voice_a8_baselines` p95/p99 latency baselines).
 - **Scope note:** GPU evidence is required only for Wave A GPU/Voice Q4 2026 items — it is **not a blocker for v2.4.0 GA CPU-path promotion** (Transaction, Sharding, Replication modules).
 
-**Pending CI Runs (2026-08-18 19:30 UTC):**
-| Run ID | Workflow | Branch | Commit | Status |
-|--------|---------|--------|--------|--------|
-| 32175323929 | ci-build | develop | 450e74c | 🟡 pending |
-| 32098439614 | ci-benchmarks | develop | 3655b79 | 🟡 pending (nightly queue) |
+**Wave A GPU CUDA Reduction Tracking (2026-09-23):**
+- **Target:** ≥40% CUDA kernel call reduction vs Wave 7 baseline
+- **Status:** Audit complete (2026-08-24); wrapper infrastructure deployed; pending representative hardware execution
+- **Documentation:**
+  - CUDA Reduction Tracking: `src/gpu/GPU_CUDA_REDUCTION_TRACKING.md` (comprehensive progress tracking)
+  - Infrastructure Requirements: `docs/governance/GPU_SELF_HOSTED_RUNNER_REQUIREMENTS.md` (runner configuration guide)
+  - Baseline Template: `benchmarks/wave8/GPU_BASELINES_2026_Q4.json` (evidence structure ready for execution)
+- **Infrastructure Requirement:** `gpu-cuda` self-hosted runner with NVIDIA A100/H100 (A8-class), CUDA 12.x, ≥40 GB VRAM
+- **Expected Execution:** Q4 2026 (after infrastructure deployment)
+
+**Pending / Corrected CI Runs (2026-09-28 Updated Status):**
+| Run ID | Workflow | Branch | Commit | Status | Last Check |
+|--------|---------|--------|--------|--------|------------|
+| 32175323929 | ci-build | develop | 450e74c | ⚠️ cancelled | 2026-09-28 audit correction |
+| 32098439614 | ci-benchmarks | develop | 3655b79 | ⚠️ cancelled | 2026-09-28 audit correction |
+| next `build-wave-b-transaction.yml` run | Build: Wave B Transaction | develop | auto-recorded in `benchmarks/wave8/TRANSACTION_BASELINES_LATEST.json` | 🟡 pending re-run after evidence automation fix | 2026-09-28 |
+| TBD | wave-a-gpu-ci | develop | pending | awaiting Wave-A-GPU-001 execution + hw availability | 2026-09-23 |
+
+**Tracker Issues (Hardening Phase 1 — 2026-09-23):**
+1. **[Wave-B-TX-001 (CRITICAL)](https://github.com/makr-code/ThemisDB/issues/6576):** Transaction `release_critical` CI lane + representative-hardware baseline evidence (latency/throughput/failover). Blocks v2.4.0 GA CPU-path promotion. Issue: makr-code/ThemisDB#6576
+2. **[Wave-A-GPU-001 (HIGH)](https://github.com/makr-code/ThemisDB/issues/6575):** GPU CUDA reduction + representative-hardware baseline (sm_80/sm_89/sm_90). Required for Q4 2026 Wave A delivery; deferred if GPU infrastructure unavailable. Issue: makr-code/ThemisDB#6575
 
 ---
 

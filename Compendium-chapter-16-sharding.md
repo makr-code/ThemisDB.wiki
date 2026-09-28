@@ -1,4 +1,4 @@
-<!-- wiki-page: Compendium-chapter-16-sharding | source: docs/compendium/docs/chapter_16_sharding.md | source_class: overview | source_weight: 120 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Compendium-chapter-16-sharding | source: docs/compendium/docs/chapter_16_sharding.md | source_class: overview | source_weight: 120 | generated: 2026-09-28T05:20:02Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Pages
 
 # Kapitel 16: Horizontal Scaling mit Sharding

@@ -1,7 +1,7 @@
-<!-- wiki-page: Wiki-Index-W | source: generated:Wiki-Index-W | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Wiki-Index-W | source: generated:Wiki-Index-W | source_class: secondary | source_weight: 60 | generated: 2026-09-28T05:20:04Z | themisdb: 1.9.0-beta -->
 # ThemisDB Wiki — W
 
-_This page covers **16** wiki pages starting with W._
+_This page covers **17** wiki pages starting with W._
 
 ## Navigation
 
@@ -21,6 +21,7 @@ _This page covers **16** wiki pages starting with W._
 - [[Wave C Implementation Plan|Governance-WAVE-C-IMPLEMENTATION-PLAN]]
 - [[Wave C Ml Exit Gate Sign Off|Governance-WAVE-C-ML-EXIT-GATE-SIGN-OFF]]
 - [[Wave C Policy Gate Evidence|Governance-WAVE-C-POLICY-GATE-EVIDENCE]]
+- [[Wiki Publish Tracking Guide|Governance-WIKI-PUBLISH-TRACKING-GUIDE]]
 - [[Whisper Architecture|Module-whisper-Architecture]]
 - [[Whisper Changelog|Module-whisper-Changelog]]
 - [[Whisper Future|Module-whisper-Future]]

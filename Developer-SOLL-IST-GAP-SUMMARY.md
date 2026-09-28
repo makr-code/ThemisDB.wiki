@@ -1,4 +1,4 @@
-<!-- wiki-page: Developer-SOLL-IST-GAP-SUMMARY | source: ai_context/developer_llm_wiki/SOLL_IST_GAP_SUMMARY.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Developer-SOLL-IST-GAP-SUMMARY | source: ai_context/developer_llm_wiki/SOLL_IST_GAP_SUMMARY.md | source_class: secondary | source_weight: 60 | generated: 2026-09-28T05:20:03Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Developer Resources
 
 Datum: 2026-09-23

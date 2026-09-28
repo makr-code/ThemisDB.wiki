@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-CRYPTO-AND-KEYS | source: docs/architecture/CRYPTO_AND_KEYS.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-CRYPTO-AND-KEYS | source: docs/architecture/CRYPTO_AND_KEYS.md | source_class: secondary | source_weight: 60 | generated: 2026-09-28T05:20:03Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 # Crypto and Key Management Cross-Module Architecture

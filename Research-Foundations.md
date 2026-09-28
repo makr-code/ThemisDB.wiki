@@ -1,4 +1,4 @@
-<!-- wiki-page: Research-Foundations | source: research/LLM_INTEGRATION_SCIENTIFIC_FOUNDATIONS.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Research-Foundations | source: research/LLM_INTEGRATION_SCIENTIFIC_FOUNDATIONS.md | source_class: secondary | source_weight: 60 | generated: 2026-09-28T05:20:03Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Pages
 
 # LLM Integration Scientific Foundations for ThemisDB

@@ -1,4 +1,4 @@
-<!-- wiki-page: Architecture-P1-D08-MAMBA-GOVERNANCE-CONTRACT | source: docs/architecture/P1_D08_MAMBA_GOVERNANCE_CONTRACT.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Architecture-P1-D08-MAMBA-GOVERNANCE-CONTRACT | source: docs/architecture/P1_D08_MAMBA_GOVERNANCE_CONTRACT.md | source_class: secondary | source_weight: 60 | generated: 2026-09-28T05:20:03Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Architecture
 
 /**

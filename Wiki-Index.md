@@ -1,7 +1,7 @@
-<!-- wiki-page: Wiki-Index | source: generated:Wiki-Index | source_class: metadata | source_weight: 20 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Wiki-Index | source: generated:Wiki-Index | source_class: metadata | source_weight: 20 | generated: 2026-09-28T05:20:04Z | themisdb: 1.9.0-beta -->
 # ThemisDB Wiki — All Pages
 
-This page lists all **778** wiki pages. The directory is split into A-Z pages so GitHub can render it reliably.
+This page lists all **786** wiki pages. The directory is split into A-Z pages so GitHub can render it reliably.
 
 ## Page Navigation
 

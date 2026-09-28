@@ -1,4 +1,4 @@
-<!-- wiki-page: Compendium-chapter-08-storage-layer | source: docs/compendium/docs/chapter_08_storage_layer.md | source_class: overview | source_weight: 120 | generated: 2026-09-23T14:02:03Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Compendium-chapter-08-storage-layer | source: docs/compendium/docs/chapter_08_storage_layer.md | source_class: overview | source_weight: 120 | generated: 2026-09-28T05:20:02Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Pages
 
 # Chapter 8: Storage Layer Deep-Dive

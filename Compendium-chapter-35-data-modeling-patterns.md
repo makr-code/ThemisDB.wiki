@@ -1,4 +1,4 @@
-<!-- wiki-page: Compendium-chapter-35-data-modeling-patterns | source: docs/compendium/docs/chapter_35_data_modeling_patterns.md | source_class: overview | source_weight: 120 | generated: 2026-09-23T14:02:03Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Compendium-chapter-35-data-modeling-patterns | source: docs/compendium/docs/chapter_35_data_modeling_patterns.md | source_class: overview | source_weight: 120 | generated: 2026-09-28T05:20:02Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Pages
 
 # Kapitel 35: Data Modeling Patterns & Anti-Patterns {#chapter_35_data-modeling-patterns-anti-patterns}

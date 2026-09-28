@@ -1,7 +1,7 @@
-<!-- wiki-page: Wiki-Index-G | source: generated:Wiki-Index-G | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Wiki-Index-G | source: generated:Wiki-Index-G | source_class: secondary | source_weight: 60 | generated: 2026-09-28T05:20:04Z | themisdb: 1.9.0-beta -->
 # ThemisDB Wiki — G
 
-_This page covers **33** wiki pages starting with G._
+_This page covers **34** wiki pages starting with G._
 
 ## Navigation
 
@@ -22,6 +22,7 @@ _This page covers **33** wiki pages starting with G._
 - [[GA Promotion Sign Off|Governance-GA-PROMOTION-SIGN-OFF]]
 - [[Github Milestones Setup|Governance-GITHUB-MILESTONES-SETUP]]
 - [[Governance Policies Phase1|Governance-GOVERNANCE-POLICIES-PHASE1]]
+- [[GPU Self Hosted Runner Requirements|Governance-GPU-SELF-HOSTED-RUNNER-REQUIREMENTS]]
 - [[Geo Architecture|Module-geo-Architecture]]
 - [[Geo Changelog|Module-geo-Changelog]]
 - [[Geo Future|Module-geo-Future]]

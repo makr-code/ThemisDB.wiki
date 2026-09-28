@@ -1,4 +1,4 @@
-<!-- wiki-page: Research-Landscape-Search-Plan | source: research/RESEARCH_LANDSCAPE_BASELINE_AND_SEARCH_PLAN_2026-08-12.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Research-Landscape-Search-Plan | source: research/RESEARCH_LANDSCAPE_BASELINE_AND_SEARCH_PLAN_2026-08-12.md | source_class: secondary | source_weight: 60 | generated: 2026-09-28T05:20:03Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Pages
 
 # Research Landscape Baseline + Search Plan (2026-08-12)

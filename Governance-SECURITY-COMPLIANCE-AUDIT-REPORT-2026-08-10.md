@@ -1,4 +1,4 @@
-<!-- wiki-page: Governance-SECURITY-COMPLIANCE-AUDIT-REPORT-2026-08-10 | source: docs/governance/SECURITY_COMPLIANCE_AUDIT_REPORT_2026_08_10.md | source_class: secondary | source_weight: 60 | generated: 2026-09-23T14:02:04Z | themisdb: 1.9.0-beta -->
+<!-- wiki-page: Governance-SECURITY-COMPLIANCE-AUDIT-REPORT-2026-08-10 | source: docs/governance/SECURITY_COMPLIANCE_AUDIT_REPORT_2026_08_10.md | source_class: secondary | source_weight: 60 | generated: 2026-09-28T05:20:03Z | themisdb: 1.9.0-beta -->
 > **Navigation:** [[Home|Home]] > Contributing > Governance
 
 # ThemisDB Security & Compliance Audit Report — Phase 1 (2026-08-10)
